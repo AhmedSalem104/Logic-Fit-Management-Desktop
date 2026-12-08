@@ -31,6 +31,9 @@
 ## Contents
 
 - [What it includes](#what-it-includes)
+- [Screens and routes](#screens-and-routes)
+- [Screen-led operating flows](#screen-led-operating-flows)
+- [Assistant-guided workflows](#assistant-guided-workflows)
 - [Architecture and data safety](#architecture-and-data-safety)
 - [Technology](#technology)
 - [Get started](#get-started)
@@ -52,6 +55,187 @@
 - **Desktop experience:** Arabic RTL and English LTR, light and dark themes, responsive dialogs, and the Cairo font bundled with the app.
 
 The exact operations available to a user depend on their account role, effective permissions, branch access, and the application's current configuration.
+
+## Screens and routes
+
+The following is the complete primary-screen list from the current [`AppRouteRegistry`](lib/app/navigation/app_route_registry.dart). Dialogs, editors, tabs, and detail panels are opened from their owning screen and are not separate top-level routes.
+
+### Workspace and membership
+
+| Screen | Route | Main purpose |
+|---|---|---|
+| Dashboard — لوحة التحكم | `/dashboard` | Daily operational and financial overview, indicators, and quick actions. |
+| Members — المشتركون | `/members` | Search and manage member profiles, registration, member details, and related subscription actions. |
+| Attendance — الحضور والانصراف | `/attendance` | Find a member, record check-in, close an open visit, and review attendance activity. |
+| Active subscriptions — الاشتراكات النشطة | `/subscriptions/active` | Browse current subscriptions and open supported subscription actions. |
+| Packages — الباقات | `/packages` | Maintain subscription packages and their active/archive state. |
+| Membership types — أنواع العضويات | `/membership-types` | Maintain membership durations and their active/archive state. |
+| Prices — الأسعار | `/prices` | Manage package/type prices and active price selection. |
+| Sessions — إدارة الحصص | `/sessions` | Register sessions and manage session pricing. |
+| Expenses — المصروفات | `/expenses` | Record, inspect, edit, and void supported expenses. |
+| Reports — التقارير والماليات | `/reports` | Review branch-scoped operational and financial reports and their records. |
+
+### Store and inventory
+
+| Screen | Route | Main purpose |
+|---|---|---|
+| Store overview — نظرة المتجر | `/store` | Entry point for store activity and summary. |
+| Products — المنتجات | `/store/products` | Manage products and inspect product details. |
+| Sales and point of sale — المبيعات ونقطة البيع | `/store/sales` | Create and review store sales and receipts. |
+| Purchases — المشتريات | `/store/purchases` | Register and review supplier purchases and received quantities. |
+| Suppliers — الموردون | `/store/suppliers` | Manage supplier records used by purchase workflows. |
+| Inventory — المخزون | `/store/inventory` | Review stock and supported inventory operations. |
+| Customers and accounts — العملاء والحسابات | `/store/customers` | Manage store customer records and account information. |
+| Returns — المرتجعات | `/store/returns` | Review and process supported store returns. |
+| Store reports — تقارير المتجر | `/store/reports` | Review store-specific reporting. |
+
+### Administration and training
+
+| Screen | Route | Main purpose |
+|---|---|---|
+| Branches and sections — الفروع والأقسام | `/branches` | Manage branch setup, access grants, and supported section classifications. |
+| Settings — الإعدادات | `/settings` | Configure application appearance, display, and supported system preferences. |
+| Users and access — المستخدمون والصلاحيات | `/users-access` | Owner-controlled employee accounts, role/branch access, permissions, and audit review. |
+| Exercises — التمارين | `/training/exercises` | Search and manage exercise reference records. |
+| Muscles — العضلات | `/training/muscles` | Search and manage muscle reference records. |
+| Nutrition foods — المواد الغذائية | `/training/foods` | Search and manage food reference records and nutrition values. |
+| Workout plans — أنظمة التدريب | `/programs/workout` | Create, edit, review, change status, archive, preview, and export supported training plans. |
+| Nutrition plans — الأنظمة الغذائية | `/programs/nutrition` | Create, edit, review, change status, archive, preview, and export supported nutrition plans. |
+
+### Tabs and editor stages inside routes
+
+These are real application views, but they open inside their owning route rather than using separate primary route paths:
+
+- **Settings:** Appearance & identity; Club details; Language & display; General preferences; Synchronization status; AI Assistant.
+- **Reports:** Members; Subscriptions & renewals; Collections; Refunds; Adjustments; Outstanding balances; Freezes; Attendance; Catalog; Audit; Sessions; Expenses. The report kind controls its applicable date meaning, filters, columns, and totals.
+- **Users & access:** Employee accounts, permission review, and audit history. Account and permission administration is owner-restricted.
+- **Workout editor:** Beneficiary → plan details → weekly training schedule → review and save/activate.
+- **Nutrition editor:** Beneficiary → plan details and measurements → energy calculation → macro distribution → meals and foods → review/PDF preview → save/activate.
+- **Store:** Store functions are separated into the nine routes above; sale, purchase, invoice, payment, return, and inventory documents open from those workspaces.
+
+## Screen-led operating flows
+
+The following are important in-app flows even when they are not registered as assistant walkthroughs. They use the existing screen, repository, validation, permission, and confirmation behavior.
+
+### Dashboard and member operations
+
+1. Choose an authorized branch from the persistent workspace context.
+2. Review daily/current KPIs and alerts. Dashboard period filters apply to period analytics; current-state indicators such as live attendance remain current.
+3. Use a permitted quick action or open Members, Attendance, Sessions, or the relevant financial screen.
+4. Search/select the record, review its details/history, then use the available authorized action. Route visibility alone does not grant write access.
+
+### Branches and settings
+
+- An authorized owner creates or edits a branch, changes its active state, and can archive or restore it without deleting branch history. The owner also grants or revokes employee branch access.
+- Supported section classifications can be enabled/disabled and assigned to members where applicable. A branch preference only selects a working context; it does not grant access.
+- In Settings, select one of the six sections listed above, edit supported values, and choose **Save** to persist. **Cancel** restores the persisted state; restoring defaults previews the defaults until Save is selected. Assistant/sidebar preferences are local UI preferences.
+
+### Reports
+
+Select one of the 12 report categories, set its date range and available filters, search and page through matching records, then use PDF preview/save/print when authorized. Export uses the report query and its full matching filter, rather than only the currently visible page. Financial reports have stricter access than operational reports.
+
+### Training and nutrition reference catalogs
+
+From Exercises, Muscles, or Nutrition Foods, search/filter the reference list, open a record's details, and use the available create/edit/status/archive actions. The repository validates writes and linked-record rules; for example, a muscle referenced by an exercise is retained through archival rather than invalidating that exercise. Supported nutrition values are entered per serving. These reference records are local catalog data.
+
+### Store daily operating flow
+
+1. Select the authorized branch. Create the required categories/products and sellable SKUs in Products.
+2. Add a supplier, then record a purchase with its item quantities, unit costs, any shipping, and actual manually confirmed payment. A posted purchase increases MAIN stock.
+3. Transfer stock from MAIN to RETAIL when needed; transfers create equal opposite ledger entries.
+4. In Sales/POS, search or scan an SKU/barcode, choose quantities and permitted discounts, and confirm the amount actually received. A walk-in sale must be paid in full; deferred/partial payment uses a named customer and due date.
+5. Open the posted invoice to review immutable lines, payment history, amount due, attachment, PDF, return, and audit actions. Later collections use the existing customer-account flow.
+6. Create returns against the original remaining quantities and discounted values. Select the actual settlement (refund, debt reduction, and/or named-party credit) and stock destination; damaged items enter quarantine.
+7. Owner-only stock counts require the actual quantity, reason, and unchanged stock revision. Review the resulting history and Store reports.
+
+Store payments are manually recorded as cash, transfer, or wallet; the application does not connect to a bank, card gateway, or wallet provider. Posted documents are corrected through the supported return/reversal flows rather than silently edited or deleted.
+
+## Assistant-guided workflows
+
+The local guided workflow registry currently contains **49 registered flows**. The tables below enumerate them all, with the main user path for each. Existing forms, validation, confirmations, and services remain authoritative; a guide does not bypass them. The live definitions and target IDs are in [`guided_workflow_engine.dart`](lib/app/navigation/guided_workflow_engine.dart).
+
+### Members, subscriptions, and payments
+
+| Workflow | Typical flow |
+|---|---|
+| Register a member | Open registration → enter identity/contact details → optionally choose the initial package, membership type, and start date → review validation → save and verify the result. |
+| Edit a member profile | Select the member → edit supported profile fields → validate → save and verify. |
+| Renew a subscription | Select the member → choose package and membership type → review start date and price → save renewal and verify. |
+| Freeze a membership | Select the member → choose freeze start/end dates → review and confirm. |
+| Unfreeze a membership | Open freeze history → choose the applicable freeze → resume through the existing action. |
+| Cancel a subscription | Select the subscription → enter the supported cancellation reason → review and confirm. Cancellation does not itself create a refund. |
+| Restore a canceled subscription | Select an eligible canceled subscription → review and confirm restoration. |
+| Record a payment | Select member and subscription → enter amount, method, and date → validate → save and verify. |
+| Refund a payment | Select member and eligible payment → enter amount and reason → validate the refundable balance → confirm and verify. |
+
+### Attendance, sessions, and expenses
+
+| Workflow | Typical flow |
+|---|---|
+| Check in | Find a member → verify the matched member → confirm check-in → verify the repository result. |
+| Check out | Find the member with an open visit → select the correct visit → confirm checkout → verify closure. |
+| Register a session | Open the session form → enter session and visitor details as applicable → review collected amount and visit choice → save and verify. |
+| Configure a session price | Open the session price controls → review amount, active state, and default selection → save through the existing permission-checked service. |
+| Register an expense | Open the form → enter description, amount, payment method, and date → validate → save and verify. |
+| Edit an expense | Select the expense → update supported description or amount → validate → save and verify. |
+| Void an expense | Select the expense → enter the required reason → review and confirm the void operation. |
+
+### Packages, membership types, and prices
+
+| Workflow | Typical flow |
+|---|---|
+| Create a package | Open the package form → enter the name, unique code, and optional description → validate → save and verify. |
+| Edit a package | Select the package → update its name or code → validate → save and verify. |
+| Activate or deactivate a package | Select the package → choose its supported status action → verify completion. |
+| Archive a package | Select the package → review archive confirmation and historical-subscription impact → confirm. |
+| Create a membership type | Enter its name, unique code, duration, and duration unit → validate → save and verify. |
+| Edit a membership type | Select the type → update its name, code, or duration → validate → save and verify. |
+| Activate or deactivate a membership type | Select the type → choose its supported status action → verify completion. |
+| Archive a membership type | Select the type → review the confirmation and existing historical references → confirm. |
+| Create a subscription price | Select an active package and membership type → enter the EGP amount → validate the unique active price rules → save and verify. |
+| Edit a subscription price | Select the price → enter the new EGP amount → validate the active-price rules → save and verify. |
+| Activate or deactivate a price | Select the price → use its supported status action → verify completion. |
+| Archive a price | Select the price → review confirmation and historical references → confirm. |
+
+### Store operations
+
+| Workflow | Typical flow |
+|---|---|
+| Register a product | Open the product form → enter its required name and supported details → validate → save and verify. |
+| Register a customer | Open the customer form → enter the required name and supported details → validate → save and verify. |
+| Register a supplier | Open the supplier form → enter the required name and supported details → validate → save and verify. |
+| Create a sale | Open point of sale → choose items and quantities → review totals and payment → confirm receipt options → save and verify. |
+| Record a purchase | Open the purchase form → choose supplier and items/quantities → review totals and payment/receipt details → save and verify. |
+
+### Workout and nutrition plans
+
+| Workflow | Typical flow |
+|---|---|
+| Create a workout plan | Choose a beneficiary → enter plan details and training goal → set duration and weekly schedule → add training/rest days and exercises → review exercise parameters and order → preview → save as draft or active and verify. |
+| Edit a workout plan | Select the exact plan → review beneficiary, plan details, and schedule stages → update supported exercises and parameters → validate → save and verify. |
+| Change workout-plan status | Find the plan → choose an available status (draft, active, completed, or stopped) → save and verify. |
+| Archive a workout plan | Find and confirm the intended plan → review archive confirmation → confirm and verify. |
+| Preview/export a workout plan | Select the plan → open PDF preview → review pages and details → save or print → verify the export result. |
+| Create a nutrition plan | Choose a beneficiary → enter plan details and measurements → review energy calculation and target → distribute macronutrients → build meals, add foods and portions, and order content → review/PDF preview → save as draft or active and verify. |
+| Edit a nutrition plan | Select the exact plan → review beneficiary, details, energy, macros, meals/foods, and preview stages → update and validate → save and verify. |
+| Change nutrition-plan status | Find the plan → choose an available status → save and verify. |
+| Archive a nutrition plan | Find and confirm the intended plan → review archive confirmation → confirm and verify. |
+| Preview/export a nutrition plan | Select the plan → open PDF preview → review pages and details → save or print → verify the export result. |
+
+### Employee accounts and audit
+
+| Workflow | Typical flow |
+|---|---|
+| Create an employee account | Enter display name and unique username → optionally enter phone → choose role and allowed branches/default branch → review temporary credential behavior → save and verify. Owner-only. |
+| Edit an employee account | Select an account → open its editor → review identity and access → update supported values → save and verify. Owner-only. |
+| Change account status | Select an account → choose the supported status action → review and confirm. Owner-only. |
+| Reset an employee password | Select an eligible account → request the existing secure reset → show the generated temporary password once and require change at next sign-in. Owner-only. |
+| Update permissions | Open the permissions view → select an account → review the effective permission matrix → save through the existing owner-authorized flow. |
+| Review account audit | Open audit history → inspect available actor, event, branch, and timestamp details. Credential material is not shown. |
+
+The assistant offers only flows permitted by the current account and effective permissions. A flow being listed here does not grant access. Some operations—such as refunds, account administration, archiving, printing, and exports—are restricted by their specific existing permissions and confirmation rules.
+
+For a screen-by-screen explanation of the current UI, use the assistant's **Explain this screen** action where available. This README documents the primary route registry and registered guided workflows; it does not claim that every secondary control has a separate guide.
 
 ## Architecture and data safety
 
