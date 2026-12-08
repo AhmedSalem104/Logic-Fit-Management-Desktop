@@ -1,0 +1,55 @@
+﻿{
+  "runDateLocal": "2026-12-03 Africa/Cairo",
+  "capturedAtUtc": "2026-12-02T23:28:42.760765Z",
+  "command": "flutter drive --profile --no-pub -d windows --driver=test_driver/integration_test.dart --target=integration_test/profile_motion_test.dart",
+  "device": {
+    "manufacturer": "HP",
+    "model": "HP ProBook 445 G8 Notebook PC",
+    "os": "Windows 11 Pro",
+    "cpu": "AMD Ryzen 7 5800U with Radeon Graphics",
+    "gpu": "AMD Radeon(TM) Graphics",
+    "physicalMemoryBytes": 33622659072,
+    "logicalResolution": "1920x1080",
+    "devicePixelRatio": 1
+  },
+  "summary": {
+    "testsPassed": 2,
+    "productionDatabaseOpened": false,
+    "actualAppDatabase": "in-memory SQLite",
+    "syntheticShellRssStartBytes": 157384704,
+    "syntheticShellRssEndBytes": 168742912,
+    "syntheticShellRssDeltaBytes": 11358208,
+    "pageBuildsDuringHover": 0,
+    "limitations": [
+      "This is an isolated profile harness with one synthetic member and synthetic scroll content, not a production-scale dataset.",
+      "Some measured p95 total frame spans exceed 16.67ms, so a stable 60 FPS claim is not supported.",
+      "Windows raster callbacks report near-zero durations in this harness and are not a complete GPU timeline.",
+      "RSS uses a short start/end sample; it does not establish long-session leak behavior."
+    ]
+  },
+  "shellStages": {
+    "initialization": {"frames":76,"buildP50Us":278,"buildP95Us":799,"buildMaxUs":53792,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":78599,"totalP50Us":8709,"totalP95Us":16218,"totalMaxUs":78807,"framesOver16_67ms":3},
+    "sidebar_pin_expand_collapse": {"frames":49,"buildP50Us":511,"buildP95Us":6464,"buildMaxUs":6777,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":9023,"totalP95Us":15378,"totalMaxUs":20586,"framesOver16_67ms":1},
+    "sidebar_hover_expand_collapse": {"frames":90,"buildP50Us":775,"buildP95Us":5745,"buildMaxUs":7403,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":10199,"totalP95Us":19037,"totalMaxUs":20837,"framesOver16_67ms":14},
+    "route_navigation": {"frames":68,"buildP50Us":1157,"buildP95Us":2310,"buildMaxUs":13281,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":10327,"totalP95Us":16548,"totalMaxUs":23248,"framesOver16_67ms":3},
+    "command_palette_open_search_close": {"frames":63,"buildP50Us":377,"buildP95Us":1380,"buildMaxUs":14371,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":9482,"totalP95Us":15822,"totalMaxUs":17411,"framesOver16_67ms":2},
+    "assistant_open_close": {"frames":98,"buildP50Us":651,"buildP95Us":2857,"buildMaxUs":6845,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":9187,"totalP95Us":16442,"totalMaxUs":18274,"framesOver16_67ms":3},
+    "assistant_chat_scroll": {"frames":63,"buildP50Us":328,"buildP95Us":1016,"buildMaxUs":3965,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":8127,"totalP95Us":16122,"totalMaxUs":19737,"framesOver16_67ms":2},
+    "guided_spotlight_show_hide": {"frames":46,"buildP50Us":503,"buildP95Us":842,"buildMaxUs":2361,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":8161,"totalP95Us":16063,"totalMaxUs":16874,"framesOver16_67ms":1},
+    "launcher_attention_cycle": {"frames":319,"buildP50Us":237,"buildP95Us":694,"buildMaxUs":1882,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":2,"totalP50Us":8951,"totalP95Us":16017,"totalMaxUs":19161,"framesOver16_67ms":3}
+  },
+  "actualApp": {
+    "fixture": "TopGymApp shell, dashboard widgets, Reports/Members, AssistantRecordSearchService, one synthetic member",
+    "recordSearchLatencyMs": 1,
+    "searchedRecordId": "9a880507-6ead-4a4f-90a0-f08a8829f6e1",
+    "stages": {
+      "actual_app_initialization": {"frames":41,"buildP50Us":614,"buildP95Us":15557,"buildMaxUs":34601,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":8791,"totalP95Us":23202,"totalMaxUs":49176,"framesOver16_67ms":4},
+      "actual_dashboard_chart_render_scroll": {"frames":84,"buildP50Us":257,"buildP95Us":415,"buildMaxUs":2620,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":9389,"totalP95Us":15942,"totalMaxUs":16590,"framesOver16_67ms":0},
+      "actual_route_members": {"frames":24,"buildP50Us":899,"buildP95Us":1655,"buildMaxUs":12224,"rasterP50Us":0,"rasterP95Us":0,"rasterMaxUs":1,"totalP50Us":10254,"totalP95Us":15791,"totalMaxUs":17096,"framesOver16_67ms":1},
+      "actual_route_reports": {"frames":26,"buildP50Us":866,"buildP95Us":10367,"buildMaxUs":11929,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":7041,"totalP95Us":25799,"totalMaxUs":26847,"framesOver16_67ms":3},
+      "actual_route_dashboard": {"frames":48,"buildP50Us":403,"buildP95Us":12614,"buildMaxUs":15321,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":11296,"totalP95Us":24316,"totalMaxUs":28386,"framesOver16_67ms":8},
+      "actual_global_record_search": {"frames":33,"buildP50Us":560,"buildP95Us":2591,"buildMaxUs":9331,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":9615,"totalP95Us":14955,"totalMaxUs":20336,"framesOver16_67ms":1},
+      "actual_record_selection_navigation": {"frames":25,"buildP50Us":369,"buildP95Us":14938,"buildMaxUs":21902,"rasterP50Us":0,"rasterP95Us":1,"rasterMaxUs":1,"totalP50Us":10200,"totalP95Us":25456,"totalMaxUs":34954,"framesOver16_67ms":4}
+    }
+  }
+}

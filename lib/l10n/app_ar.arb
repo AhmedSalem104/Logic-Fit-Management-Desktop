@@ -1,0 +1,2962 @@
+{
+  "@@locale": "ar",
+  "overrideReasona2ec7d": "\nسبب الاستثناء: {arg0}",
+  "@overrideReasona2ec7d": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "total8ad761": "   |   الإجمالي: {arg0}",
+  "@total8ad761": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "total6462fc": " · الإجمالي: {arg0}",
+  "@total6462fc": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "voided6042df": " • ملغاة",
+  "atLeastCharactersc995ab": "12 حرفًا على الأقل",
+  "days3788bb": "14 يومًا",
+  "months5232eb": "3 أشهر",
+  "daysc2b335": "30 يومًا",
+  "monthsced5db": "6 أشهر",
+  "daysaee15f": "60 يومًا",
+  "days17eb7e": "7 أيام",
+  "inOuta0e58b": "{arg0}  •  {arg1}\nدخول {arg2}   •   خروج {arg3}{arg4}",
+  "@inOuta0e58b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      },
+      "arg3": {
+        "type": "String"
+      },
+      "arg4": {
+        "type": "String"
+      }
+    }
+  },
+  "egp7dd6df": "{arg0} ج.م",
+  "@egp7dd6df": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "egp9a31e7": "{arg0} ج.م.",
+  "@egp9a31e7": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "minfaf1ec": "{arg0} دقيقة",
+  "@minfaf1ec": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "hMin64eca9": "{arg0} س {arg1} د",
+  "@hMin64eca9": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursa189bf": "{arg0} ساعة",
+  "@hoursa189bf": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "rows43b7e0": "{arg0} صف",
+  "@rows43b7e0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "results4b1f2a": "{arg0} نتيجة{arg1}",
+  "@results4b1f2a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "days931d38": "{arg0} يومًا",
+  "@days931d38": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "originalPriceDiscountTotal3fd964": "{arg0} • {arg1} — {arg2} • {arg3}\nالسعر الأصلي {arg4} • الخصم {arg5} • النهائي {arg6}",
+  "@originalPriceDiscountTotal3fd964": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      },
+      "arg3": {
+        "type": "String"
+      },
+      "arg4": {
+        "type": "String"
+      },
+      "arg5": {
+        "type": "String"
+      },
+      "arg6": {
+        "type": "String"
+      }
+    }
+  },
+  "refunded97642d": "{arg0} • {arg1} • مسترد {arg2}{arg3}",
+  "@refunded97642d": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      },
+      "arg3": {
+        "type": "String"
+      }
+    }
+  },
+  "by681255": "{arg0} • بواسطة {arg1}{arg2}",
+  "@by681255": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "egpdabbf8": "{arg0}.{arg1} ج.م",
+  "@egpdabbf8": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "lastDays349de9": "آخر 7 أيام",
+  "lastServerReceiptf95583": "آخر إقرار استلام من الخادم",
+  "latestMembership9e618f": "آخر اشتراك",
+  "lastServerConfirmation3180bf": "آخر تأكيد من الخادم: {arg0}",
+  "@lastServerConfirmation3180bf": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "lastUpdated2723fb": "آخر تحديث",
+  "lastModified2d56dc": "آخر تعديل",
+  "lastSync859be3": "آخر مزامنة {arg0} {arg1}",
+  "@lastSync859be3": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "lastSavedSync1e6fe4": "آخر مزامنة محفوظة",
+  "recentRenewalsf673dd": "أحدث التجديدات",
+  "recentCollections025f5a": "أحدث المقبوضات",
+  "enterAClubNameAndChecke8ed15": "أدخل اسم النادي وتأكد من صحة القيم المحددة.",
+  "enterAValidUsernameee51ab": "أدخل اسم مستخدم صحيحًا",
+  "enterYourEmailAddressAndPasswordfacbf9": "أدخل البريد الإلكتروني وكلمة المرور.",
+  "enterTheAmountPaymentMethodAnd635d0c": "أدخل المبلغ وطريقة الدفع وتاريخ التحصيل الفعلي.",
+  "enterAValidNonNegativePrice757c57": "أدخل سعرًا صحيحًا غير سالب",
+  "enterAValidNonNegativeDiscount54c4c8": "أدخل قيمة خصم صحيحة غير سالبة",
+  "enterAValueFromTo80a752": "أدخل قيمة من 1 إلى 120",
+  "enterAValidAmount2d9235": "أدخل مبلغًا صحيحًا",
+  "enterAnAmountGreaterThanZero72e216": "أدخل مبلغًا صحيحًا أكبر من صفر",
+  "enterANonNegativeAmountWithb7d087": "أدخل مبلغًا غير سالب بمنزلتين عشريتين",
+  "archiveb42d1d": "أرشفة",
+  "archiveBranch11ff18": "أرشفة الفرع",
+  "archiveThisBranchdaf628": "أرشفة الفرع؟",
+  "archiveeb5c62": "أرشيف",
+  "outstandingBalances7054e2": "أرصدة مستحقة",
+  "calendarMonthsdcbc28": "أشهر تقويمية",
+  "calendarMonthsWithAnInclusiveEnd36d170": "أشهر تقويمية، مع نهاية شاملة",
+  "addTheFirstMemberToStart3f27f8": "أضف أول عضو لبدء إدارة الاشتراكات.",
+  "askForConfirmationBeforeSensitiveActions33a86d": "أظهر تأكيدًا قبل العمليات الحساسة.",
+  "uniqueMembers05a7cf": "أعضاء فريدون",
+  "systemNavigationColors41145b": "ألوان النظام والتنقل",
+  "createTheFirstLocalOwnerAccount9aaf84": "أنشئ أول حساب مالك محلي. لا يحتاج الإعداد إلى اتصال بالإنترنت.",
+  "membershipTypes07f04a": "أنواع العضويات",
+  "days194c9f": "أيام",
+  "calendarDaysdd2a1d": "أيام تقويمية",
+  "calendarDaysWithAnInclusiveEnd8b2469": "أيام تقويمية، مع نهاية شاملة",
+  "sVisitWasAutomaticallyClosedAfterbc438e": "أُغلقت زيارة {arg0} تلقائيًا عند بلوغ ٦٠ دقيقة.",
+  "@sVisitWasAutomaticallyClosedAfterbc438e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "action1cba3a": "إجراء",
+  "totalMembersb24e3a": "إجمالي الأعضاء",
+  "totalSyncedMembersca6cbf": "إجمالي الأعضاء المتزامنين",
+  "totalValidRefunds5e6f16": "إجمالي الاستردادات الصحيحة",
+  "totalValidPayments0297af": "إجمالي الدفعات الصحيحة",
+  "totalAmountDuebb198e": "إجمالي المستحقات",
+  "totalMemberVisitsToday62e498": "إجمالي زيارات الأعضاء اليوم",
+  "hidePassword7fbdeb": "إخفاء كلمة المرور",
+  "managePricesForEachPackageAnd604723": "إدارة أسعار كل باقة حسب مدة العضوية",
+  "membershipTypesd10739": "إدارة أنواع العضويات",
+  "members456389": "إدارة الأعضاء",
+  "packagesPricing3efddd": "إدارة الباقات والأسعار",
+  "manageBranchesSectionsc5c9c5": "إدارة الفروع والأقسام",
+  "manageBranchesStaffAccessAndMember0ab21a": "إدارة الفروع وصلاحيات الموظفين وتصنيفات الأعضاء. التغييرات محفوظة محليًا.",
+  "manageGymPackagesAndTheirStatusf2a366": "إدارة باقات النادي وحالتها",
+  "manageMemberCheckInsAndCheckouts5fe659": "إدارة حضور وانصراف الأعضاء بسرعة ودقة",
+  "packagesLinkedToASavedMembership741adf": "إذا ارتبطت الباقة باشتراك محفوظ فستؤرشف تلقائيًا لحماية السجل التاريخي.",
+  "ifThisPriceIsUsedBya1c1bb": "إذا كان السعر مستخدمًا في اشتراك محفوظ فسيُؤرشف السعر القديم ويُنشأ إصدار جديد.",
+  "inAppNotificationsec0eb1": "إشعارات التطبيق",
+  "add5e3a3f": "إضافة",
+  "addPackage349747": "إضافة باقة",
+  "addCharge2c32c0": "إضافة رسوم",
+  "addPrice9cc229": "إضافة سعر",
+  "addAPriceForThisPackagec0d525": "إضافة سعر لهذه الباقة والمدة",
+  "addMember37be3b": "إضافة عضو",
+  "addBranchef80f4": "إضافة فرع",
+  "addMembershipType93292c": "إضافة نوع عضوية",
+  "showPassword6e7844": "إظهار كلمة المرور",
+  "retry2e47b5": "إعادة المحاولة",
+  "setUpOwnerAccounta3e8a1": "إعداد حساب المالك",
+  "settings516bd3": "إعدادات {arg0}",
+  "@settings516bd3": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "displayPreferences0d7594": "إعدادات العرض",
+  "waiver1ebdf6": "إعفاء",
+  "waiverSettlement3df7b5": "إعفاء / تسوية",
+  "separateWaiversOrChargesWithA98dd39": "إعفاء أو رسوم منفصلة، مع سبب محفوظ في السجل.",
+  "waiveOutstandingBalance0e46d9": "إعفاء من مديونية",
+  "close5bf826": "إغلاق",
+  "dismissNotification6f0f58": "إغلاق الإشعار",
+  "closePreview03f658": "إغلاق المعاينة",
+  "automaticCheckouts8a9191": "إغلاق تلقائي",
+  "cancele776b0": "إلغاء",
+  "cancelMembershipcad2ca": "إلغاء الاشتراك",
+  "cancelCurrentMembershipc7efa7": "إلغاء الاشتراك الحالي",
+  "cancelFreezeAndRestoreAllowance88994d": "إلغاء التجميد وإعادة الفرصة",
+  "unpinSidebar2ea509": "إلغاء تثبيت الشريط",
+  "accessibilityMotione3bcee": "إمكانية الوصول والحركة",
+  "createOwnerAccountaa0f77": "إنشاء حساب المالك",
+  "paymentReceipt81f5c7": "إيصال الدفع",
+  "collectionReceiptb14e11": "إيصال تحصيل",
+  "deactivatePackagef5477d": "إيقاف الباقة",
+  "reduceNonEssentialLogicFitInterface2ab804": "إيقاف الحركات غير الضرورية في واجهة Logic Fit.",
+  "deactivatePrice620446": "إيقاف السعر",
+  "deactivateBranch3a15ad": "إيقاف الفرع",
+  "deactivateMembershipType0f84f1": "إيقاف نوع العضوية",
+  "searchByNamePhoneMemberCodeaf05c7": "ابحث بالاسم أو الهاتف أو رقم العضوية أو QR",
+  "searchForAMemberAndSelectbc6945": "ابحث عن عضو ثم اختر نتيجته لعرض الاشتراك وإجراء الحضور أو الانصراف.",
+  "leaveAtZeroToSkipRecording68e8fb": "اتركها صفرًا لعدم تسجيل دفعة",
+  "selectMembership350dc7": "اختر الاشتراك",
+  "selectAPackageDurationAndStart583883": "اختر الباقة والمدة وتاريخ بداية الاستحقاق",
+  "selectAPackageAndDurationEarly188691": "اختر الباقة والمدة؛ يبدأ التجديد المبكر بعد آخر يوم محجوز.",
+  "chooseFormatsThatFitYourDaily528c7c": "اختر التنسيق الذي يناسب طريقة عملك.",
+  "chooseABranch38cd78": "اختر الفرع للدخول",
+  "chooseLanguageDateAndTimeFormats829e83": "اختر اللغة وتنسيق التاريخ والوقت وكثافة الجدول.",
+  "selectAnActivePackage0e994d": "اختر باقة نشطة",
+  "selectAnActivePackageAndMembershipdd9568": "اختر باقة ونوع عضوية نشطين.",
+  "chooseAValidJpgPngOr88880c": "اختر صورة جيد الصيغة من تنسيق جيد تدعمه الشاشة.",
+  "selectPaymentMethodc073b7": "اختر طريقة الدفع",
+  "chooseAPaletteAndTheDefault7cdaf9": "اختر مجموعة ألوان جاهزة والمظهر الافتراضي.",
+  "selectAnActiveDuration9104f7": "اختر مدة نشطة",
+  "selectMembershipType4f1abd": "اختر نوع العضوية",
+  "choosee08ca2": "اختيار",
+  "chooseColor9d7bba": "اختيار اللون",
+  "selectStartDate1b77a4": "اختيار تاريخ البداية",
+  "selectEndDatec236a5": "اختيار تاريخ النهاية",
+  "uploadImage8ebd6c": "ارفع صورة",
+  "resumeMembershipf7d1fb": "استئناف العضوية",
+  "resumeThisMembershipdf34ce": "استئناف العضوية؟",
+  "override153b92": "استثناء",
+  "overridesba959b": "استثناءات",
+  "attendanceOverrides2ef572": "استثناءات الحضور",
+  "useAvailableCamerad5fcf0": "استخدام الكاميرا المتاحة",
+  "startWithALetterFollowedBye685ad": "استخدم حرفًا أولًا ثم حروفًا أو أرقامًا",
+  "useACodeSuchAsGym0efcc6": "استخدم كودًا مثل gym_only",
+  "useHourTimefcf102": "استخدم نظام 24 ساعة",
+  "refundLinkedToAReversedPaymentbf7c65": "استرداد مرتبط بدفعة معكوسة",
+  "refund6f729e": "استرداد — {arg0}",
+  "@refund6f729e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "restoreMembershipb30138": "استعادة الاشتراك",
+  "restoreCancelledMembershipd51b6a": "استعادة الاشتراك الملغي",
+  "restoreThisMembership53b17e": "استعادة الاشتراك؟",
+  "restoreDefaultsbdf450": "استعادة الافتراضيات",
+  "useDefaultImagef0d4fa": "استعادة الصورة الافتراضية",
+  "restoreMember49af83": "استعادة العضو",
+  "restoreThisMember5ed6fc": "استعادة العضو؟",
+  "restoreBranch522230": "استعادة الفرع",
+  "restoreTheMemberBeforeRenewing36d1b1": "استعد العضو قبل تجديد العضوية",
+  "restoreTheMemberBeforeFreezing62fe35": "استعد العضو قبل تجميد العضوية",
+  "restoreTheMemberBeforeEditingTheir1bf9fe": "استعد العضو قبل تعديل عضويته",
+  "restoreTheMemberAndMembershipBeforecdecdb": "استعد العضو والاشتراك قبل التصحيح.",
+  "allThreeLifetimeFreezesHaveBeen1cc14e": "استُنفدت فرص التجميد الثلاث",
+  "memberNamecd9e58": "اسم العضو",
+  "memberNameIsRequirede59194": "اسم العضو مطلوب",
+  "branchNameb73ce0": "اسم الفرع",
+  "branchNameIsRequired9332ac": "اسم الفرع مطلوب",
+  "username794f68": "اسم المستخدم",
+  "incorrectUsernameOrPasswordb7b814": "اسم المستخدم أو كلمة المرور غير صحيحة.",
+  "clubNamef628b2": "اسم النادي",
+  "cancelledMembership3443f8": "اشتراك ملغي",
+  "newSubscriptions470a2c": "اشتراكات جديدة",
+  "setTheDefaultPageSizeAnd9659d9": "اضبط عدد الصفوف وكثافة عرض البيانات.",
+  "clickTheCardToOpenThe4acff8": "اضغط على البطاقة لفتح الكاميرا",
+  "clickToCorrectTheDate26ea32": "اضغط لتصحيح التاريخ",
+  "authorizeAttendanceOverridea1f07a": "اعتماد استثناء الحضور",
+  "confirmAndRecord4a76f6": "اعتماد وتسجيل",
+  "enterAMemberNamePhoneNumber4bb297": "اكتب اسم العضو أو هاتفه أو كوده أولاً.",
+  "enterAReasonc40f5d": "اكتب سبب العملية",
+  "newest362995": "الأحدث",
+  "outstandingBalances69bc28": "الأرصدة المستحقة",
+  "lastDays551b43": "الأسبوع",
+  "pricesd3d452": "الأسعار",
+  "missingPrices2c75c4": "الأسعار الناقصة",
+  "pricesComeFromTheCurrentCatalog20dfbb": "الأسعار من جدول الباقات الحالي، وتُحفظ نسخة ثابتة في الاشتراك",
+  "members8beec9": "الأعضاء",
+  "membersRegisteredAtTheGym6339ea": "الأعضاء المسجلون بالنادي",
+  "membersCurrentlyInside2e82e0": "الأعضاء الموجودون داخل النادي الآن",
+  "thisActionIsUnavailableForThed9d93a": "الإجراء غير متاح لحالة العضو أو الصلاحية الحالية",
+  "actions732b0b": "الإجراءات",
+  "totalAmountDue1eae39": "الإجمالي المستحق",
+  "total713714": "الإجمالي: 3",
+  "currentOccupancy7b8cea": "الإشغال الحالي",
+  "versionDeviceLocalSettingsb638c1": "الإصدار 1.0.14 - إعدادات هذا الجهاز",
+  "lightnessb4b4d3": "الإضاءة",
+  "settings90b6c8": "الإعدادات",
+  "cloudAccessIsNotConfiguredData57b0d8": "الاتصال السحابي غير مهيأ؛ البيانات محفوظة محليًا.",
+  "override458386": "الاستثناء",
+  "override379b79": "الاستثناء: {arg0}",
+  "@override379b79": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "overrides0b81f9": "الاستثناءات",
+  "refund83e3bd": "الاسترداد",
+  "name0a9249": "الاسم",
+  "namePhoneOrMemberCode89031f": "الاسم أو الهاتف أو كود العضو",
+  "displayName3caee8": "الاسم الظاهر",
+  "fullName27694d": "الاسم الكامل *",
+  "fullNameIsRequiredc58ec1": "الاسم الكامل مطلوب",
+  "arabicNameeabe3c": "الاسم بالعربية *",
+  "nameIsRequired0925fc": "الاسم مطلوب",
+  "nameContactNumberAndRegistrationDetails261436": "الاسم ورقم التواصل وبيانات التسجيل",
+  "nameContactNumberAndRegistrationInformation40521e": "الاسم ورقم التواصل ومعلومات التسجيل",
+  "membership289feb": "الاشتراك",
+  "membership227e28": "الاشتراك *",
+  "operationalMembership2400bb": "الاشتراك التشغيلي",
+  "currentMembershipf9a69e": "الاشتراك الحالي",
+  "memberships004eb9": "الاشتراكات",
+  "newSubscriptionsAndRenewals84ec05": "الاشتراكات الجديدة والتجديدات",
+  "currentFutureAndHistoricalMemberships307606": "الاشتراكات الحالية والتجديدات والسجل السابق",
+  "activeMembershipsae156e": "الاشتراكات السارية",
+  "activeMemberships66c56f": "الاشتراكات النشطة",
+  "subscriptionsRenewals12fb40": "الاشتراكات والتجديدات",
+  "expiry653f67": "الانتهاء",
+  "inclusiveEndDateCalculatedFromDurationd5bbbb": "الانتهاء الشامل — محسوب من المدة",
+  "expiringWithin26e992": "الانتهاء خلال",
+  "expires9f506c": "الانتهاء: {arg0}",
+  "@expires9f506c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "packagesbb94fc": "الباقات",
+  "packagebcbc89": "الباقة",
+  "package1052fa": "الباقة *",
+  "packageDurationaebbaa": "الباقة / المدة",
+  "currentRecordedPackageeb6792": "الباقة الحالية / المسجلة",
+  "packageDuration3a47b7": "الباقة والمدة",
+  "packageec0546": "الباقة: {arg0}",
+  "@packageec0546": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "findAMembera2ceab": "البحث عن عضو",
+  "searchce7961": "البحث: {arg0}",
+  "@searchce7961": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "start76f96e": "البداية",
+  "startsb1159f": "البداية: {arg0}",
+  "@startsb1159f": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "email0915ef": "البريد الإلكتروني",
+  "cloudEnvironmentb28ad6": "البيئة السحابية",
+  "profilec47369": "البيانات الأساسية",
+  "confirmations517da1": "التأكيدات",
+  "dated94d70": "التاريخ",
+  "dateTimea7bc8a": "التاريخ والوقت",
+  "next2fa619": "التالي",
+  "textContrastAutomaticallyUsesBlackOr3bccd0": "التباين النصي يختار تلقائيًا بين الأسود والأبيض.",
+  "freezec54209": "التجميد",
+  "collections03c2fc": "التحصيل",
+  "cashCollections89a358": "التحصيل النقدي",
+  "dailyCollections2ecad8": "التحصيل اليومي",
+  "todayFinanceAttendance7cedaa": "التحصيل والحضور اليوم",
+  "bankTransfers5dff5b": "التحويلات البنكية",
+  "registration26dded": "التسجيل",
+  "adjustments639b8c": "التسويات",
+  "netAdjustmentsf611b8": "التسويات الصافية",
+  "saturationecb252": "التشبع",
+  "sectionsAreOptionalAndDoNot6be97d": "التصنيف اختياري ولا يؤثر على الاشتراك أو الحضور.",
+  "financialDetails95599d": "التفاصيل المالية",
+  "generalPreferencese36b37": "التفضيلات العامة",
+  "localPreferencesDoNotAlterMembership52e80e": "التفضيلات المحلية لا تغير قواعد الاشتراك أو الحسابات.",
+  "reportsAnalytics610438": "التقارير والتحليلات",
+  "reportsFinanceb47f7d": "التقارير والماليات",
+  "thisReportExceedsRecordsSelectA512ce2": "التقرير يتجاوز 20000 سجل. حدد فترة أصغر للطباعة.",
+  "navigateScreens5b2305": "التنقل بين الشاشات",
+  "tablesListsbf61f6": "الجداول والقوائم",
+  "statusd63704": "الحالة",
+  "operationalStatus3a403b": "الحالة التشغيلية",
+  "currentStatusAndLatestMembershipBalancea2dbc6": "الحالة الحالية وحساب آخر اشتراك",
+  "statusDaysRemaining856dfc": "الحالة والأيام المتبقية",
+  "currentMembers817e01": "الحاليون",
+  "maximumAvailableEgp68861e": "الحد الأقصى المتاح: {arg0} ج.م.",
+  "@maximumAvailableEgp68861e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "thisAccountIsInactiveOrDoes0002c8": "الحساب غير مفعل أو غير موجود.",
+  "attendancecf0121": "الحضور",
+  "dailyAttendance5e7022": "الحضور اليومي",
+  "attendanceCheckout9e99a9": "الحضور والانصراف",
+  "checkout642d83": "الخروج",
+  "discount57092d": "الخصم",
+  "discount59356c": "الخصم %",
+  "discountd74dc3": "الخصم (%)",
+  "discountEgp766ee7": "الخصم (جنيه)",
+  "discountExceedsThePriceb9e575": "الخصم أكبر من السعر",
+  "discountExceedsTheBasePriceb5a347": "الخصم أكبر من السعر الأساسي",
+  "discountEgp069bb9": "الخصم ج.م.",
+  "invalidDiscountOrDiscountExceedsTheef202e": "الخصم غير صحيح أو يتجاوز السعر",
+  "discountExceedsTheBasePriceb0dd0c": "الخصم يتجاوز السعر الأساسي.",
+  "checkIn3337f2": "الدخول",
+  "enterBranche20ea0": "الدخول إلى الفرع",
+  "paymentsRefundsAndAdjustmentsNewestFirstd0f99a": "الدفعات والاستردادات والتسويات — الأحدث أولًا",
+  "paymentExceedsTheFinalPrice8f83e8": "الدفعة أكبر من السعر النهائي",
+  "initialPaymentEgpc9e4f1": "الدفعة الأولى (جنيه)",
+  "paymentExceedsTheFinalAmounta644ed": "الدفعة تتجاوز المبلغ النهائي",
+  "paymentCannotBeNegative4c7c24": "الدفعة لا تكون سالبة",
+  "homeb986d8": "الرئيسية",
+  "remainingBalancec3ce01": "الرصيد المتبقي",
+  "outstandingBalanceb63d2e": "الرصيد المستحق",
+  "thisCodeIdentifiesTheMemberOnly3a8613": "الرمز يحدد العضو فقط؛ افحص حالة الاشتراك قبل تسجيل الحضور.",
+  "visitsafdacb": "الزيارات",
+  "currentlyOpenVisits61b76b": "الزيارات المفتوحة حاليًا",
+  "visitsAndUniqueMembersInThec75f91": "الزيارات والأعضاء الفريدون خلال الفترة",
+  "visits808e6d": "الزيارات: {arg0}",
+  "@visits808e6d": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "visite3e096": "الزيارة",
+  "previousf533eb": "السابق",
+  "reasona2e93d": "السبب",
+  "reasonRequired74c124": "السبب (مطلوب)",
+  "reasonAndDocumentationa78693": "السبب والتوثيق *",
+  "priceb6aa0c": "السعر",
+  "basePrice3b1bd6": "السعر الأساسي",
+  "savedBasePriced564cd": "السعر الأساسي المحفوظ",
+  "originalPrice351ce2": "السعر الأصلي",
+  "savedOriginalPriceEgpdbbe54": "السعر الأصلي المحفوظ — ج.م.",
+  "theNewPriceIsBelowThe891ae5": "السعر الجديد أقل من صافي المسدد؛ سجّل ردًا موثقًا أولًا.",
+  "currentPrice6bed37": "السعر الحالي",
+  "savedPriceDiscountTotalc42122": "السعر المحفوظ {arg0}، الخصم {arg1}، النهائي {arg2}",
+  "@savedPriceDiscountTotalc42122": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "pricesLinkedToSavedMembershipsAre139e6d": "السعر المرتبط بعضوية محفوظة سيؤرشف تلقائيًا ولن تتغير قيمة الاشتراك السابقة.",
+  "finalPrice2a0b3e": "السعر النهائي",
+  "calculatedFinalPrice3c0900": "السعر النهائي المحسوب",
+  "savedFinalPricefc696b": "السعر النهائي المحفوظ",
+  "priceInEgp61bba0": "السعر بالجنيه المصري *",
+  "priceAfterDiscount5640e8": "السعر بعد الخصم",
+  "priceDiscountInitialPaymentAndRemaining059567": "السعر والخصم والدفعة الأولى والرصيد المتبقي",
+  "pricingPayment94d9d7": "السعر والدفع",
+  "nextPagedaebc8": "الصفحة التالية",
+  "previousPagef42b4e": "الصفحة السابقة",
+  "defaultRowsPerPage3a6147": "الصفوف الافتراضية",
+  "method30bc75": "الطريقة",
+  "arabic997063": "العربية",
+  "arabicEnglish8be038": "العربية / English",
+  "member02e6a3": "العضو",
+  "memberCode2f73db": "العضو / الكود",
+  "activeMemberships348fd9": "العضويات السارية",
+  "membershipIsAManagerMustAuthorize588e4e": "العضوية {arg0}؛ يلزم اعتماد مدير لتجاوز الحالة.",
+  "@membershipIsAManagerMustAuthorize588e4e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "membershipIsAlreadyFrozen537658": "العضوية مجمدة بالفعل",
+  "operationf8046d": "العملية",
+  "addressbaffa4": "العنوان",
+  "addressOptionalddb9db": "العنوان (اختياري)",
+  "backToSignIn9f1666": "العودة للدخول",
+  "period42cd7d": "الفترة",
+  "theNewPeriodExcludesRecordedVisits1eccf0": "الفترة الجديدة لا تشمل زيارات مسجلة؛ لا يمكن تغييرها.",
+  "theNewPeriodExcludesFreezeHistorybbabed": "الفترة الجديدة لا تشمل سجل التجميد؛ لا يمكن تغييرها.",
+  "thisPeriodOverlapsAnExistingMembershipfa2eda": "الفترة تتداخل مع اشتراك أو تجديد محفوظ.",
+  "activeBranch196287": "الفرع النشط",
+  "thisBranchDoesNotExistOr9916c7": "الفرع غير موجود أو مؤرشف.",
+  "branchesAvailableToYourAccountAnd31a37a": "الفروع المتاحة لحسابك وتصنيفات الفرع النشط.",
+  "branchesSectionsbbfe90": "الفروع والأقسام",
+  "filter835e19": "الفلتر: {arg0}",
+  "@filter835e19": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionOptional93a9e8": "القسم (اختياري)",
+  "value7a5d97": "القيمة *",
+  "cameraIsActivePointItAtdc9d1b": "الكاميرا نشطة؛ وجّهها إلى رمز العضو.",
+  "all11fdef": "الكل",
+  "code9fcc5a": "الكود",
+  "codeDuration5a2d62": "الكود / المدة",
+  "uniqueCodead0ff5": "الكود الفريد *",
+  "invalidCodef5b5cc": "الكود غير صالح",
+  "useEnglishLettersNumbersOrHyphens441a58": "الكود: من 1 إلى 40 حرفًا إنجليزيًا أو رقمًا أو شرطة.",
+  "applicationLanguaged76522": "اللغة",
+  "languageDisplayd3a0e6": "اللغة والعرض",
+  "primaryColorf5a58e": "اللون الأساسي",
+  "secondaryColorfca9ef": "اللون الثانوي",
+  "archived5867aa": "المؤرشف",
+  "archived86d9d8": "المؤرشفة",
+  "organization7fe370": "المؤسسة",
+  "collectionsShowActualPaymentsReceivedExcluding45d76d": "المبالغ المحصلة تعرض المدفوعات الفعلية بعد استبعاد المدفوعات الملغاة.",
+  "refunds3a5afa": "المبالغ المستردة",
+  "actualReceiptsAndRecordedVisitsToday030734": "المبالغ المستلمة والحركة المسجلة اليوم",
+  "amount070521": "المبلغ",
+  "amountCollected24b270": "المبلغ المحصل",
+  "amountPaidEgp7bf7bc": "المبلغ المدفوع (جنيه)",
+  "amountInEgpdde17b": "المبلغ بالجنيه *",
+  "amountExceedsTheAvailableLimitf776ff": "المبلغ يتجاوز الحد المتاح",
+  "salesByPackagee06168": "المبيعات حسب الباقة",
+  "salesByMembershipType8f27f4": "المبيعات حسب نوع الاشتراك",
+  "operationalFollowUp9488ef": "المتابعة التشغيلية",
+  "balance557f73": "المتبقي",
+  "balanceDueOnRecordedMemberships6a687a": "المتبقي على الاشتراكات المسجلة",
+  "freezesRemainingOfc33b54": "المتبقي من فرص التجميد: {arg0} من 3",
+  "@freezesRemainingOfc33b54": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "balanceLatestMembership45ba42": "المتبقي — آخر اشتراك",
+  "balancef0914b": "المتبقي: {arg0}",
+  "@balancef0914b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "frozenb8f852": "المجمدون",
+  "archivedMembersace474": "المحذوفون",
+  "durationfbd816": "المدة",
+  "definedDuration86870a": "المدة المعتمدة",
+  "durationCalculatedUsingMembershipTypeRules68dce0": "المدة: {arg0} • محسوبة وفق تعريف نوع العضوية",
+  "@durationCalculatedUsingMembershipTypeRules68dce0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "durations364c98": "المدد",
+  "paid5706b1": "المدفوع: {arg0}",
+  "@paid5706b1": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsReceivedExcludingVoidedAmounts140673": "المدفوعات الفعلية بعد استبعاد المبالغ الملغاة",
+  "paymentsAccount8328d1": "المدفوعات والحساب",
+  "refundsa391f3": "المردودات",
+  "cloudDataFlowsFromTheManagemente2e185": "المزامنة سحابية أحادية الاتجاه من جهاز الإدارة. لا يمكن تعديل السجلات من بوابة المالك.",
+  "moreActions937dc2": "المزيد من الإجراءات",
+  "morePages521ba5": "المزيد من الصفحات",
+  "amountDuecfbd76": "المستحق",
+  "used0793f2": "المستخدم: {arg0}",
+  "@used0793f2": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "usedacfd39": "المستخدم: {arg0} / 3",
+  "@usedacfd39": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "refundsd2279a": "المستردات",
+  "members65a78e": "المشتركون",
+  "darkModeb5dbf3": "المظهر الداكن",
+  "lightModeb29185": "المظهر الفاتح",
+  "appearanceBrandingf64005": "المظهر والهوية",
+  "reversed8dae5e": "المعكوسة",
+  "receipts5a1cd4": "المقبوضات",
+  "collectionsAfterRefunds137542": "المقبوضات بعد المبالغ المستردة",
+  "cancelled41273c": "الملغاة",
+  "profile2f1419": "الملف الشخصي",
+  "savedProfileMembershipsAndFinancialSummary322678": "الملف الشخصي والاشتراكات والملخص المالي المحفوظ",
+  "expired11207a": "المنتهية",
+  "staffMember130fe1": "الموظف",
+  "inactiveb94d33": "الموقوفة",
+  "percentageCannotExceed242ee4": "النسبة لا تتجاوز 100%",
+  "activec7a84f": "النشطة",
+  "activeb05e63": "النشطون",
+  "system1a543a": "النظام",
+  "cashAndTransfer1f4bd8": "النقدي والتحويل",
+  "end4d4677": "النهاية",
+  "type033626": "النوع",
+  "typesReferencedByPreviousMembershipsAre9ab18c": "النوع المرتبط باشتراك سابق سيؤرشف للحفاظ على مدة الاشتراك التاريخية.",
+  "phone760c65": "الهاتف",
+  "phone514032": "الهاتف: {arg0}",
+  "@phone514032": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "unit53d4c7": "الوحدة *",
+  "descriptiona9965b": "الوصف",
+  "descriptionOptional21a1bc": "الوصف (اختياري)",
+  "todayb76444": "اليوم",
+  "todayOnlyebb4c1": "اليوم فقط",
+  "waitingForInputScanTheCode2acb1f": "انتظار الإدخال: وجّه قارئ USB إلى الرمز ثم Enter. لا يمكن التحقق من اتصال قارئ يعمل كلوحة مفاتيح.",
+  "visitAutomaticallyClosedAfterMinutes95d4d1": "انتهت الزيارة تلقائيًا عند بلوغ ٦٠ دقيقة.",
+  "yourStaffSessionHasExpiredSignb5be3a": "انتهت جلسة الموظف؛ سجّل الدخول مرة أخرى.",
+  "yourSessionHasExpiredSignIn8d12a1": "انتهت صلاحية تسجيل الدخول. سجّل الدخول ثم أعد المحاولة.",
+  "checkout106dfb": "انصراف",
+  "checkoutStaffcfd3ef": "انصراف {arg0} • {arg1} • الموظف {arg2}",
+  "@checkoutStaffcfd3ef": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "automaticCheckouta213b8": "انصراف تلقائي",
+  "manualCheckouts890c98": "انصراف يدوي",
+  "checkedOut2b621a": "انصرف",
+  "checkedOut638b15": "انصرفوا",
+  "packagef9c2d3": "باقة",
+  "awaitingCheckout61fcb3": "بانتظار الانصراف",
+  "scannerNotActivated914ae2": "بانتظار تفعيل الماسح",
+  "searchByNamePhoneOrMember979c52": "بحث بالاسم أو الهاتف أو كود العضوية",
+  "searchAttendanceByMemberCodeOrfb9488": "بحث بالحضور حسب كود العضوية أو التاريخ",
+  "searchNamePhoneOrMemberCode2b32c5": "بحث عن عضو أو رقم الهاتف أو الكود",
+  "searchf71a2f": "بحث في {arg0}",
+  "@searchf71a2f": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "searchMembershipTypesbd306d": "بحث في أنواع العضويات",
+  "searchPricesb7aaca": "بحث في الأسعار",
+  "searchPackages8ddc9c": "بحث في الباقات",
+  "searchAttendanceHistorybeb5f0": "بحث في سجل الزيارات",
+  "startupb7c33d": "بدء التشغيل",
+  "freezeStart24af0f": "بداية التجميد",
+  "membershipStart0bd829": "بداية العضوية",
+  "periodStart4eff93": "بداية الفترة",
+  "noMembership45130e": "بدون اشتراك",
+  "noPackage668df4": "بدون باقة",
+  "noSection2aa369": "بدون تصنيف",
+  "noDiscount575b30": "بدون خصم",
+  "noMembershipbc5f86": "بدون عضوية",
+  "brandOrangee42a49": "برتقالي الهوية",
+  "memberQrCard201865": "بطاقة رمز العضو",
+  "noActiveMembership820349": "بلا اشتراك",
+  "noActiveMembership6766c6": "بلا اشتراك ساري",
+  "ownerPortala9c1e5": "بوابة المالك",
+  "ownerPortalIsNotConfigured00c4d6": "بوابة المالك غير مهيأة",
+  "ownerPortal195220": "بوابة مالك {arg0}",
+  "@ownerPortal195220": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "receiptDetails1f1588": "بيانات الإيصال",
+  "membershipDetails7be2bb": "بيانات الاشتراك",
+  "contactRegistrationDetails402107": "بيانات التواصل والتسجيل",
+  "memberDetails8df84a": "بيانات العضو",
+  "memberMembershipAndInitialPaymentIn715f96": "بيانات العضو والاشتراك والدفعة الأولى في عملية واحدة",
+  "branchAndContactDetails68316b": "بيانات الفرع ومعلومات التواصل",
+  "clubInformationf7e4f3": "بيانات النادي",
+  "clubIdentity5c576a": "بيانات تعريف النادي",
+  "readOnlyDataLastSuccessfulSync58501d": "بيانات للعرض فقط • آخر مزامنة ناجحة: {arg0}",
+  "@readOnlyDataLastSuccessfulSync58501d": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "confirm911aaf": "تأكيد",
+  "confirmRefund818346": "تأكيد الرد",
+  "confirmBeforeDeletionOrCancellationa232dc": "تأكيد العمليات الحساسة",
+  "confirmMembershipFreeze00a4e6": "تأكيد تجميد العضوية؟",
+  "membershipCreationDate155755": "تاريخ إنشاء الاشتراك",
+  "createdOn070d26": "تاريخ الإنشاء",
+  "refundDate456b40": "تاريخ الاسترداد",
+  "expiryDate4ea6e4": "تاريخ الانتهاء",
+  "inclusiveEndDate0d2bc7": "تاريخ الانتهاء الشامل",
+  "startDate0173a7": "تاريخ البداية",
+  "suggestedStartDatec42851": "تاريخ البداية المقترح",
+  "earlyRenewalDatesAreSuggestedAutomaticallydc55cf": "تاريخ التجديد المبكر يُقترح تلقائيًا مع حفظ أيام العضو",
+  "collectionDatefbb60d": "تاريخ التحصيل",
+  "collectionDateb9239c": "تاريخ التحصيل *",
+  "collectedOn127a5a": "تاريخ التحصيل {arg0}",
+  "@collectedOn127a5a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "actualCollectionDateb31ffd": "تاريخ التحصيل الفعلي",
+  "registrationDate53187a": "تاريخ التسجيل",
+  "registrationDateMustBeBetweenThe4d0dcf": "تاريخ التسجيل يجب أن يكون بين عام 2000 واليوم.",
+  "adjustmentDate18e4bb": "تاريخ التسوية",
+  "lastModifiedSharedCatalogAcrossBranchesaea7d4": "تاريخ التعديل · كتالوج مشترك بين الفروع",
+  "refundDatebae64c": "تاريخ الرد",
+  "visitDate1f21d3": "تاريخ الزيارة",
+  "visitDateInCairoTime9af53a": "تاريخ الزيارة بتوقيت القاهرة",
+  "transactionDateea54bc": "تاريخ العملية",
+  "membershipStartDateCurrentBalance7c2e01": "تاريخ بداية الاشتراك · الرصيد الحالي",
+  "theseDatesOverlapAnExistingMembership90ec64": "تتداخل مدة الاشتراك مع اشتراك محفوظ. عدّل تاريخ البداية.",
+  "discountsAndPaymentsRequireFinancialPermission1c91f8": "تتطلب الخصومات والمدفوعات صلاحية مالية. اطلب من مدير مخوّل إتمام التسجيل المالي.",
+  "expiredOrFrozenMembershipsRequireManagerf6b9ac": "تتطلب العضوية المنتهية أو المجمدة اعتماد مدير.",
+  "pinSidebarOpenef748e": "تثبيت الشريط مفتوحًا",
+  "discardChangesf2a1be": "تجاهل التعديلات؟",
+  "discardChanges39364a": "تجاهل التغييرات",
+  "renewalc0dfca": "تجديد",
+  "renewMembershipe83340": "تجديد الاشتراك",
+  "renewals62636a": "تجديدات",
+  "freeze46b8ec": "تجميد",
+  "memberFreezescdfa05": "تجميد العضو",
+  "freezeMembershipc95008": "تجميد العضوية",
+  "needsReviewa02b82": "تحتاج مراجعة",
+  "refresh4309a7": "تحديث",
+  "refreshMembershipTypesdd7ba9": "تحديث أنواع العضويات",
+  "refreshPricesb4ca2b": "تحديث الأسعار",
+  "refreshPackagesf617dc": "تحديث الباقات",
+  "refreshData0c93c7": "تحديث البيانات",
+  "refreshAnalyticsc10fad": "تحديث التحليلات",
+  "refreshReport71ce0c": "تحديث التقرير",
+  "refreshBranches5ff0d8": "تحديث الفروع",
+  "refreshDashboardData86ea3f": "تحديث بيانات لوحة التحكم",
+  "refreshAttendancef69797": "تحديث سجل الحضور",
+  "transferCollectionsc87229": "تحصيل تحويل",
+  "cashCollections0dd01f": "تحصيل نقدي",
+  "checkYourConnectionAndOwnerPermissions28fa5c": "تحقق من الاتصال أو صلاحية حساب المالك، ثم أعد المحاولة. تفاصيل الخدمة: {arg0}",
+  "@checkYourConnectionAndOwnerPermissions28fa5c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "checkTheNameAndPhoneNumberb1999a": "تحقق من الاسم ورقم الهاتف؛ كلاهما مطلوب.",
+  "periodAnalyticsffe0f6": "تحليلات الفترة",
+  "transfer0326e4": "تحويل",
+  "customizeBrandSidebarAndTopBarcf4a23": "تخصيص اللون الأساسي والثانوي وألوان الشريط الجانبي والعلوي.",
+  "register52e5ae": "تسجيل",
+  "signOut8710d6": "تسجيل الخروج",
+  "signIn8c6117": "تسجيل الدخول",
+  "checkOut9402ad": "تسجيل انصراف",
+  "recordManualCheckout30e86d": "تسجيل انصراف يدوي",
+  "checkIn766900": "تسجيل حضور",
+  "staffSignIn94a222": "تسجيل دخول الموظفين",
+  "recordPayment6c3708": "تسجيل دفعة",
+  "registerNewMember6299fb": "تسجيل عضو جديد",
+  "financialAdjustmentf2e774": "تسوية مالية",
+  "documentedFinancialAdjustment41a187": "تسوية مالية موثقة",
+  "localOperationSqlite7cbf72": "تشغيل محلي • SQLite",
+  "correctMembershipDetails84208e": "تصحيح بيانات الاشتراك",
+  "auditedCorrectionToThisMembershipPayments08f8c3": "تصحيح موثّق لنفس الاشتراك؛ الدفعات والسجل محفوظان.",
+  "filterBySectioneebc53": "تصفية حسب القسم",
+  "section732bf8": "تصنيف القسم",
+  "localClubDetailsAppearInThed49b58": "تظهر تفاصيل النادي في الشريط العلوي والمستندات المدعومة.",
+  "theseDetailsAppearInSupportedApp20b70f": "تظهر هذه المعلومات في أجزاء التطبيق والمستندات المدعومة.",
+  "visitsSynchronizedToTheAuthorizedCloud74f979": "تظهر هنا الزيارات التي وصلت إلى النموذج السحابي المصرح به.",
+  "editb4f76c": "تعديل",
+  "onlyTheOwnerCanChangeSystemf327e3": "تعديل إعدادات النظام وبيانات النادي متاح للمالك فقط.",
+  "editPackage600bab": "تعديل الباقة",
+  "correctPackageDurationDatesPriceAnd2e7232": "تعديل الباقة والمدة والتاريخ والسعر والخصم",
+  "editPrice0d6a30": "تعديل السعر",
+  "editBranch9b51a9": "تعديل الفرع",
+  "editMemberDetails08651b": "تعديل بيانات العضو",
+  "editBranchDetails9e700d": "تعديل بيانات الفرع",
+  "changingARenewalDateRequiresManagerec0950": "تعديل تاريخ التجديد يتطلب صلاحية مدير.",
+  "onlyTheOwnerCanChangeBranch4dbc25": "تعديل صلاحيات الفروع متاح للمالك فقط.",
+  "editMembershipTypebce0eb": "تعديل نوع العضوية",
+  "failed99c695": "تعذر",
+  "couldNotCompleteTheOperationPlease724212": "تعذر إتمام العملية. أعد المحاولة.",
+  "couldNotPrepareReport6e6d43": "تعذر إعداد التقرير: {arg0}",
+  "@couldNotPrepareReport6e6d43": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotCancelMembershipae3fa0": "تعذر إلغاء الاشتراك: {arg0}",
+  "@couldNotCancelMembershipae3fa0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotCancelFreezeded7c0": "تعذر إلغاء التجميد: {arg0}",
+  "@couldNotCancelFreezeded7c0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotResumeMembership368665": "تعذر استئناف العضوية: {arg0}",
+  "@couldNotResumeMembership368665": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotRestoreMembershipbf5d05": "تعذر استعادة الاشتراك: {arg0}",
+  "@couldNotRestoreMembershipbf5d05": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "localSearchFailedPleaseTryAgainf58350": "تعذر البحث محليًا؛ حاول مرة أخرى.",
+  "codeNotRecognized19c209": "تعذر التعرّف على الرمز",
+  "couldNotRenewMembership672942": "تعذر تجديد الاشتراك: {arg0}",
+  "@couldNotRenewMembership672942": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotFreezeMembership944673": "تعذر تجميد العضوية: {arg0}",
+  "@couldNotFreezeMembership944673": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadPricesc2457c": "تعذر تحميل الأسعار: {arg0}",
+  "@couldNotLoadPricesc2457c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadMembers74a7cf": "تعذر تحميل الأعضاء",
+  "couldNotLoadPackagesAndPrices20fc85": "تعذر تحميل الباقات والأسعار: {arg0}",
+  "@couldNotLoadPackagesAndPrices20fc85": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadPackagesAndDurationscb9b28": "تعذر تحميل الباقات والمدد. أغلق النافذة وحاول مجددًا.",
+  "couldNotLoadData9528b6": "تعذر تحميل البيانات: {arg0}",
+  "@couldNotLoadData9528b6": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadAnalytics99bc1e": "تعذر تحميل التحليلات",
+  "couldNotLoadReport5ab0b5": "تعذر تحميل التقرير\n{arg0}",
+  "@couldNotLoadReport5ab0b5": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadVisits49662a": "تعذر تحميل الزيارات: {arg0}",
+  "@couldNotLoadVisits49662a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadTheSelectedImagef171ba": "تعذر تحميل الصورة المختارة.",
+  "couldNotLoadBranchesd548e5": "تعذر تحميل الفروع: {arg0}",
+  "@couldNotLoadBranchesd548e5": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadMemberDataece66c": "تعذر تحميل بيانات الأعضاء: {arg0}",
+  "@couldNotLoadMemberDataece66c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadThisMemberRefreshb444e4": "تعذر تحميل بيانات العضو؛ حدّث الشاشة وحاول مجددًا.",
+  "couldNotLoadOwnerDatac2de17": "تعذر تحميل بيانات المالك",
+  "couldNotLoadMemberHistory1a705b": "تعذر تحميل سجل العضو",
+  "couldNotLoadSummarya32e3a": "تعذر تحميل ملخص البيانات: {arg0}",
+  "@couldNotLoadSummarya32e3a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotRecordRefunda3b68a": "تعذر تسجيل الاسترداد: {arg0}",
+  "@couldNotRecordRefunda3b68a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotRecordCheckoute2a87f": "تعذر تسجيل الانصراف: {arg0}",
+  "@couldNotRecordCheckoute2a87f": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotCheckInAVisit874564": "تعذر تسجيل الحضور؛ قد توجد زيارة مسجلة لهذا اليوم.",
+  "signInFailedCheckYourCredentialsc15b39": "تعذر تسجيل الدخول. تحقق من البيانات أو حالة حساب المالك.",
+  "couldNotRecordPaymentf08efd": "تعذر تسجيل الدفعة: {arg0}",
+  "@couldNotRecordPaymentf08efd": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotStartCamera9b6640": "تعذر تشغيل الكاميرا: {arg0}",
+  "@couldNotStartCamera9b6640": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSwitchBranchda8f26": "تعذر تغيير الفرع: {arg0}",
+  "@couldNotSwitchBranchda8f26": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotChangeLanguage5d15db": "تعذر تغيير اللغة: {arg0}",
+  "@couldNotChangeLanguage5d15db": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotCompleteActione75d12": "تعذر تنفيذ الإجراء: {arg0}",
+  "@couldNotCompleteActione75d12": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotInitializeTheLocalDatabase7ae448": "تعذر تهيئة قاعدة البيانات المحلية",
+  "couldNotSavePdf06d9fd": "تعذر حفظ PDF: {arg0}",
+  "@couldNotSavePdf06d9fd": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveSettingsLocallyYour0f481e": "تعذر حفظ الإعدادات محليًا. بقيت التغييرات ظاهرة ويمكنك المحاولة مرة أخرى.",
+  "couldNotSaveAdjustmentb2ee53": "تعذر حفظ التسوية المالية: {arg0}",
+  "@couldNotSaveAdjustmentb2ee53": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveChange09a3f3": "تعذر حفظ التغيير: {arg0}",
+  "@couldNotSaveChange09a3f3": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "aDatabaseErrorPreventedSavingTheb44b15": "تعذر حفظ بيانات العضو بسبب خطأ في قاعدة البيانات. أُلغيت العملية بالكامل، ويمكنك المحاولة مرة أخرى أو إلغاء التعديل.",
+  "couldNotSaveMemberQrPdfba9649": "تعذر حفظ رمز العضو بصيغة PDF: {arg0}",
+  "@couldNotSaveMemberQrPdfba9649": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSavePdfFileda787c": "تعذر حفظ ملف PDF: {arg0}",
+  "@couldNotSavePdfFileda787c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotOpenMemberProfilee811c6": "تعذر فتح ملف العضو: {arg0}",
+  "@couldNotOpenMemberProfilee811c6": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotReadStaffAccountsFromb4fab8": "تعذر قراءة حسابات الموظفين من قاعدة البيانات المحلية. أعد المحاولة.",
+  "couldNotLoadOwnerDashboard95dfad": "تعذر قراءة لوحة المالك",
+  "printingFailed00a6d9": "تعذرت الطباعة: {arg0}",
+  "@printingFailed00a6d9": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotPrintMemberQr9781eb": "تعذرت طباعة رمز العضو: {arg0}",
+  "@couldNotPrintMemberQr9781eb": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "membershipDurationsAndExpiryDateRulesf2c64f": "تعريف المدد وقواعد احتساب تاريخ الانتهاء",
+  "assignMemberSectionf6ee7b": "تعيين قسم العضو",
+  "theMembershipHasChangedCloseAnd718e23": "تغير الاشتراك؛ أغلق النافذة وأعد فتحها.",
+  "toggleTheme52667a": "تغيير المظهر",
+  "visitDetails2eab70": "تفاصيل الزيارة",
+  "membershipDetailsb5c2a0": "تفاصيل العضوية",
+  "syncDetails6a014e": "تفاصيل المزامنة: {arg0}",
+  "@syncDetails6a014e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "activatePackage4e9d11": "تفعيل الباقة",
+  "activatePrice2b091f": "تفعيل السعر",
+  "activateBranchf14acb": "تفعيل الفرع",
+  "activateMembershipTypef81d55": "تفعيل نوع العضوية",
+  "reduceTransitionsAndRespectTheWindowsb3b85b": "تقليل الحركات الانتقالية مع احترام تفضيل Windows لإيقاف الحركة.",
+  "reduceMotionf0efe7": "تقليل الحركة",
+  "automaticbbf6d1": "تلقائي",
+  "todaySVisitWasAutomaticallyClosed370df4": "تم إغلاق زيارة اليوم تلقائيًا؛ لا يمكن إنشاء زيارة ثانية.",
+  "signInAttemptsAreTemporarilyLockede6216e": "تم إيقاف المحاولات مؤقتًا. حاول بعد انتهاء مهلة القفل.",
+  "memberDetailsUpdated7e3cee": "تم تحديث بيانات العضو.",
+  "memberRegistered936ee9": "تم تسجيل العضو {arg0}.",
+  "@memberRegistered936ee9": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "checkedOut169b94": "تم تسجيل انصراف {arg0}.",
+  "@checkedOut169b94": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "membershipFreezeRecorded0d4c0a": "تم تسجيل تجميد العضوية.",
+  "checkedInSuccessfullyaa6bef": "تم تسجيل حضور {arg0} بنجاح.",
+  "@checkedInSuccessfullyaa6bef": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "todaySVisitIsAlreadyClosed031391": "تم تسجيل زيارة اليوم وانصرافها؛ لا يمكن إنشاء زيارة ثانية.",
+  "thisMemberAlreadyVisitedTodayA86c53b": "تم تسجيل زيارة هذا العضو اليوم؛ لا يمكن إنشاء زيارة ثانية.",
+  "pdfSavedTo0babfc": "تم حفظ PDF في: {arg0}",
+  "@pdfSavedTo0babfc": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "branchSettingsSavedLocally5d6de9": "تم حفظ إعداد الفرع محليًا.",
+  "settingsSavedOnThisDevice9a1438": "تم حفظ الإعدادات محليًا.",
+  "changeSaved7615f2": "تم حفظ التغيير.",
+  "changesSavedLocally528574": "تم حفظ التغييرات محليًا.",
+  "membershipCorrectionSaved0b6c48": "تم حفظ تصحيح الاشتراك.",
+  "pdfSaved351fa8": "تم حفظ ملف PDF: {arg0}",
+  "@pdfSaved351fa8": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "readAccessWasDeniedOrThe7f725f": "تم رفض القراءة أو تعذر الاتصال. لا يمكن تعديل السجلات من هذه البوابة.",
+  "visited9de1e6": "تمت الزيارة",
+  "visitedToday36505b": "تمت الزيارة اليوم",
+  "noticea44859": "تنبيه",
+  "expiringSoon4b5b4a": "تنتهي قريبًا",
+  "dateFormat61b1ec": "تنسيق التاريخ",
+  "receiptsByPaymentMethodab4045": "توزيع المقبوضات حسب طريقة الدفع",
+  "statusIsDeterminedByTheActual1a2033": "تُحدد الحالة من تاريخ البداية الفعلي.",
+  "membershipsUseTheirStoredStatusAnda0d968": "تُحسب العضويات وفق حالة الاشتراك وتواريخها الشاملة، ويعرض التحصيل ما تم استلامه فعليًا فقط.",
+  "generatingCodec97e11": "جارٍ إنشاء الكود…",
+  "lookingForAnAvailableCamera5b816a": "جارٍ البحث عن كاميرا متاحة…",
+  "verifyingTheLocalAccount10bb7a": "جارٍ التحقق من الحساب محليًا…",
+  "checkingOwnerPermissionsea9b56": "جارٍ التحقق من صلاحيات المالك",
+  "loading3f2dc4": "جارٍ التحميل",
+  "saving78179f": "جارٍ الحفظ",
+  "saving97f917": "جارٍ الحفظ…",
+  "synchronizing5a17a6": "جارٍ المزامنة",
+  "loadingTodaySVisitsPleaseWait2cb96d": "جارٍ تحميل زيارات اليوم؛ انتظر لحظات ثم أعد المحاولة.",
+  "loadingOwnerDashboarde058d1": "جارٍ تحميل لوحة المالك",
+  "signingIna48a7f": "جارٍ تسجيل الدخول",
+  "openingBranchb31b13": "جارٍ فتح الفرع…",
+  "new89465c": "جديد",
+  "newRenewals913b93": "جديدة {arg0}  ·  تجديدات {arg1}",
+  "@newRenewals913b93": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "tryAdjustingTheSearchOrSelected3093c8": "جرّب تعديل البحث أو الفترة المحددة.",
+  "otherMembershipStatusese6397a": "حالات العضوية الأخرى",
+  "membershipStatus82c319": "حالة الاشتراك",
+  "membershipStatusAfterRegistrationc03630": "حالة الاشتراك بعد التسجيل",
+  "membershipStatus9b0434": "حالة الاشتراك: {arg0}",
+  "@membershipStatus9b0434": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "membershipHealth29f810": "حالة العضويات",
+  "synchronizationStatus13ede8": "حالة المزامنة",
+  "current534c74": "حالي",
+  "chooseAnImageSmallerThanMbcd9de3": "حجم الصورة يجب أن يكون بين  1 كيبابايت و 6 ميجابايت.",
+  "chooseTheFirstScreenAfterSigningd78787": "حدد الشاشة التي تظهر بعد تسجيل الدخول.",
+  "deleteOrArchivePackage5349cb": "حذف أو أرشفة الباقة",
+  "deleteOrArchiveThisPackaged2b388": "حذف أو أرشفة الباقة؟",
+  "deleteOrArchivePricecf0ace": "حذف أو أرشفة السعر",
+  "deleteOrArchiveThisPricecb930a": "حذف أو أرشفة السعر؟",
+  "deleteOrArchiveMembershipType46b367": "حذف أو أرشفة نوع العضوية",
+  "deleteOrArchiveThisMembershipType05e328": "حذف أو أرشفة نوع العضوية؟",
+  "deleteMemberRecoverable25de57": "حذف العضو (قابل للاستعادة)",
+  "deleteThisMemberb58f7f": "حذف العضو؟",
+  "startWithAnEnglishLetterThen378e21": "حرف إنجليزي أولًا، ثم حروف أو أرقام (2–20 رمزًا).",
+  "lowercaseEnglishLettersNumbersAndUnderscoresc60e12": "حروف إنجليزية صغيرة وأرقام وشرطة سفلية",
+  "latestMembershipAccount6e53b8": "حساب آخر اشتراك",
+  "cloudAccountIsSignedInLiveeba75b": "حساب السحابة مسجل؛ حالة الاتصال اللحظية غير مؤكدة.",
+  "thisStaffAccountIsInactiveOr50f19d": "حساب الموظف غير مفعل أو غير موجود.",
+  "followSystem88528b": "حسب النظام",
+  "save56ee6e": "حفظ",
+  "savePdfd65acb": "حفظ PDF",
+  "saveSettingsa5b447": "حفظ الإعدادات",
+  "saveRenewal1d3bb2": "حفظ التجديد",
+  "saveAdjustment51dc11": "حفظ التسوية",
+  "saveCorrection0a6889": "حفظ التصحيح",
+  "saveChanges41097c": "حفظ التعديلات",
+  "saveMemberMembershipccc0bd": "حفظ العضو والاشتراك",
+  "inputActiveUsbConnectionUnverified68ca5e": "حقل الإدخال مفعّل • اتصال USB غير متحقق",
+  "aboutThisApp152594": "حول التطبيق",
+  "configureThisDeviceAndTheLocal951ffc": "خصّص هذا الجهاز ومظهر مساحة العمل المحلية.",
+  "error6a2ef8": "خطأ",
+  "syncErrore46b4b": "خطأ في المزامنة",
+  "loginBackgroundce6368": "خلفية شاشة الدخول",
+  "insideGymdeff6d": "داخل الجيم",
+  "insideGyme6186f": "داخل النادي",
+  "currentlyInside2ca27b": "داخل النادي الآن",
+  "dark7766dc": "داكن",
+  "checkInc9cbc8": "دخول",
+  "inOutd9f69c": "دخول {arg0}  •  خروج {arg1}",
+  "@inOutd9f69c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "readOnlyAccessDataAccessIs7e7c8a": "دخول للعرض فقط. جميع البيانات يقيّدها حساب المالك وسياسات RLS في Supabase.",
+  "huecc6596": "درجة اللون",
+  "paymentfb13a0": "دفعة",
+  "reversedPaymentbae434": "دفعة معكوسة",
+  "reversedPayment49db1b": "دفعة معكوسة — {arg0}",
+  "@reversedPayment49db1b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "payment11fcb8": "دفعة — {arg0}",
+  "@payment11fcb8": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "minb03018": "دقيقة",
+  "invalidStaffRole69b274": "دور الموظف غير صالح.",
+  "reviewColorsAndContrastBeforeSavingce28e9": "راجع شكل الألوان والتباين قبل الحفظ.",
+  "reviewTheSettingsBeforeSavingdc714e": "راجع قيم الإعدادات قبل الحفظ.",
+  "menfa2c36": "رجالي",
+  "refund3a4ff1": "رد {arg0}",
+  "@refund3a4ff1": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "partialOrFullRefundFromThecddf3e": "رد جزئي أو كامل من الدفعة المحددة.",
+  "refundPaymentae3d48": "رد مبلغ",
+  "charge9ceb0d": "رسوم",
+  "additionalChargeAdjustmentf4187c": "رسوم إضافية / تسوية",
+  "recordedAdjustmentChargesd806af": "رسوم التسويات المسجلة",
+  "memberCode8522fb": "رقم العضوية",
+  "transactionId6ee25c": "رقم العملية",
+  "mobileNumberMustStartWithOr8e4c9d": "رقم المحمول يجب أن يبدأ بـ 010 أو 011 أو 012 أو 015",
+  "mobileNumberMustContainDigits44b7be": "رقم المحمول يجب أن يتكون من 11 رقمًا",
+  "phoneNumber211cce": "رقم الهاتف",
+  "phoneNumber0a630f": "رقم الهاتف *",
+  "thisPhoneNumberIsAlreadyAssigned1469ea": "رقم الهاتف مسجل بالفعل لعضو آخر",
+  "thisPhoneNumberBelongsToAnother535f16": "رقم الهاتف مسجل بالفعل لعضو آخر. استخدم رقمًا مختلفًا.",
+  "phoneNumberIsRequirede9030f": "رقم الهاتف مطلوب",
+  "phoneNumberMustContainDigitsOnlyfdac82": "رقم الهاتف يجب أن يحتوي على أرقام فقط",
+  "previouslySavedNumberAValidNumbera6f366": "رقم محفوظ قديمًا؛ يلزم رقم صحيح عند تغييره",
+  "digitEgyptianMobileNumber60b6aa": "رقم محمول مصري من 11 رقمًا",
+  "qrCode6a4cd5": "رمز QR",
+  "unknownQrCodeOrNoMatching0bbdfe": "رمز QR غير معروف أو غير مرتبط بعضو. تأكد أن الرمز يحتوي TOPGYM:<معرّف العضو>.",
+  "memberQr462e6c": "رمز العضو",
+  "membershipCode9549f2": "رمز العضوية",
+  "memberCodeQrc4a758": "رمز العضوية / QR",
+  "useCorrectionToChangeMembershipDetailsd44362": "زر التصحيح يتيح تعديل بيانات الاشتراك بسبب موثّق؛ تاريخ الانتهاء والإجماليات تُحسب تلقائيًا. تغيير الكتالوج لا يعيد تسعير هذا الاشتراك.",
+  "todaySVisits91d82b": "زيارات اليوم",
+  "uniqueVisitsdef6f9": "زيارات فريدة",
+  "active939bb4": "ساري",
+  "membershipCancellationReason3cae4e": "سبب إلغاء الاشتراك",
+  "reasonForCancellingTheFreezeAndf79e49": "سبب إلغاء التجميد وإعادة الفرصة",
+  "cancellationReason271557": "سبب الإلغاء *",
+  "overrideReasonad3296": "سبب الاستثناء",
+  "overrideReasonRequired44eca5": "سبب الاستثناء (مطلوب)",
+  "correctionReason630b4c": "سبب التصحيح *",
+  "correctionReasonIsRequiredd23f87": "سبب التصحيح مطلوب",
+  "aMembershipCorrectionReasonIsRequired7931b8": "سبب تصحيح الاشتراك مطلوب.",
+  "reasonForCorrectingCodeRegistrationDatef51b58": "سبب تصحيح الكود / تاريخ التسجيل *",
+  "aReasonForCorrectingTheCode10e062": "سبب تصحيح الكود أو تاريخ التسجيل مطلوب.",
+  "theMembershipWillBeRestoredWithoutb2d55d": "ستُستعاد العضوية دون إنشاء دفعات جديدة أو تعديل السجل المالي.",
+  "unsavedMemberProfileChangesWillBeb3ab60": "ستُفقد التغييرات غير المحفوظة في بيانات العضو.",
+  "attendanceHistory8cd9c6": "سجل الحضور",
+  "aServerReceiptConfirmsThatAn55d53f": "سجل الخادم يثبت استلام العملية فقط ولا يثبت تطابق الجداول المركزية. تظل قاعدة البيانات محليًا ولا يبدأ الاتصال بالسحابة من هنا.",
+  "transactionHistory003826": "سجل العمليات",
+  "actualRecordsCurrentBranchPrintAll0fd9ee": "سجلات فعلية · نطاق الفرع الحالي · طباعة جميع النتائج المطابقة",
+  "signInToContinueToLogic26e5d4": "سجّل الدخول للمتابعة إلى Logic Fit.",
+  "price0d11b6": "سعر",
+  "missingPriceb3650d": "سعر ناقص",
+  "yearMonthDay3278ea": "سنة / شهر / يوم",
+  "annual019ca7": "سنوي",
+  "paymentHistoryWillRemainUnchangeddd2cca": "سيبقى سجل المدفوعات محفوظًا دون تغيير.",
+  "theMemberWillBeHiddenFrom219d5a": "سيختفي العضو من القائمة، مع الاحتفاظ باشتراكاته ومدفوعاته وحضوره وإمكانية استعادته من المحذوفين.",
+  "women73bf44": "سيدات",
+  "attendanceWillAppearHereAfterThe3d6714": "سيظهر سجل الحضور هنا بعد تسجيل أول زيارة.",
+  "theMemberWillReturnToThe40ed7c": "سيعود العضو إلى قائمة الأعضاء النشطين، مع الحفاظ على سجله السابق.",
+  "theActiveFreezeWillEndTodaybe7b27": "سينتهي التجميد النشط من اليوم، وستبقى فرصة التجميد محتسبة.",
+  "theFreezeWillRunFromTo7d5fc6": "سيُسجل التجميد من {arg0} إلى {arg1}. لن يتغير تاريخ انتهاء الاشتراك، وستبقى {arg2} فرصة قبل هذا التجميد.",
+  "@theFreezeWillRunFromTo7d5fc6": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "operationalAccessToWillStopHistorical5a96e9": "سيُوقف الوصول التشغيلي إلى «{arg0}»، مع الاحتفاظ بسجلاته التاريخية.",
+  "@operationalAccessToWillStopHistorical5a96e9": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "startupScreenca5c36": "شاشة البداية",
+  "includesTheFinalDay0d1763": "شامل لليوم الأخير",
+  "calendarMonth8cf648": "شهر تقويمي",
+  "monthly564ef2": "شهري",
+  "netCollectionsb2baaa": "صافي التحصيل",
+  "netPaidLatestMembership7068c6": "صافي المدفوع — آخر اشتراك",
+  "netReceiptsByDayee276e": "صافي المقبوضات حسب اليوم",
+  "netToday38f844": "صافي اليوم",
+  "todaySNetCollections5ff3c4": "صافي تحصيل اليوم",
+  "validAsOfTodayf802eb": "صالحة وفق تاريخ اليوم",
+  "valid911d3d": "صحيح",
+  "zeroDoesNotCreateAPayment2062c7": "صفر لا يسجل دفعة",
+  "rowsPerPagecb1ce0": "صفوف في الصفحة",
+  "staffAccessToThisBranch53cc6c": "صلاحيات الموظفين لهذا الفرع",
+  "deviceLocalImageUpToMb3dd7b3": "صورة محفوظة على هذا الجهاز فقط، بحد أقصى 6 ميجابايت.",
+  "withinTheCurrentAlertWindow5fd2a2": "ضمن فترة التنبيه الحالية",
+  "printa37bb6": "طباعة",
+  "printPdf9eff1c": "طباعة / PDF",
+  "printQrb3611c": "طباعة QR",
+  "printReceipt15f05c": "طباعة الإيصال",
+  "printMembershipb89a96": "طباعة الاشتراك",
+  "calculationMethode86eeb": "طريقة الاحتساب",
+  "paymentMethodc37662": "طريقة الدفع",
+  "paymentMethod8f5474": "طريقة الدفع *",
+  "warmIvoryfe77de": "عاجي دافئ",
+  "recordedVisitsabcb07": "عدد الزيارات المسجلة",
+  "rowsPerPage702170": "عدد الصفوف",
+  "results9d4e16": "عدد النتائج: {arg0}{arg1}",
+  "@results9d4e16": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "adjustTheSearchOrFiltersceddcb": "عدّل البحث أو عامل التصفية.",
+  "showingOfMembersbec703": "عرض {arg0}–{arg1} من {arg2} عضو",
+  "@showingOfMembersbec703": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "viewPackageDetails903b9b": "عرض تفاصيل الباقة",
+  "viewPriceDetailscfae11": "عرض تفاصيل السعر",
+  "viewMemberDetails693118": "عرض تفاصيل العضو",
+  "viewMembershipTypeDetailsd77099": "عرض تفاصيل نوع العضوية",
+  "viewQrCode2fc999": "عرض رمز QR",
+  "viewMemberTransactionHistory2e1273": "عرض سجل العضو والمعاملات",
+  "membere010be": "عضو {arg0}",
+  "@membere010be": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "unknownMemberff475f": "عضو غير معروف",
+  "activeMembershipsdbe2a8": "عضويات سارية",
+  "membershipsExpiringSoon4f58da": "عضويات قاربت على الانتهاء",
+  "operationsRequiringReviewf88af6": "عمليات تحتاج مراجعة: {arg0}",
+  "@operationsRequiringReviewf88af6": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingOperations9d38e1": "عمليات معلقة",
+  "pendingOperationse3982b": "عمليات معلقة ({arg0})",
+  "@pendingOperationse3982b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingOperations8000a8": "عمليات معلقة: {arg0}",
+  "@pendingOperations8000a8": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "primary1e7603": "عنصر أساسي",
+  "secondary68604c": "عنصر ثانوي",
+  "reversedOn272cc0": "عُكست في {arg0}",
+  "@reversedOn272cc0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "invalided30af": "غير صالح",
+  "unavailablee0578d": "غير متاح",
+  "notSpecifiedb2c702": "غير محدد",
+  "notRecorded217215": "غير مسجل",
+  "youAreNotAuthorizedToRead303978": "غير مصرح بقراءة تقارير موظف آخر.",
+  "unclassified3c6aa5": "غير مصنف",
+  "notConfigured09498f": "غير مهيأ",
+  "light1dccac": "فاتح",
+  "invalidDateRangeOrPaginationbc1b2b": "فترة أو ترقيم صفحات غير صالح.",
+  "customPeriod7f6599": "فترة مخصصة",
+  "softCharcoal3e85c8": "فحمي ناعم",
+  "lifetimeFreezeAllowance63c72c": "فرص التجميد اللاحية",
+  "lifetimeAllowance63bc4c": "فرص مدى الحياة",
+  "uniqueCorrectingItDoesNotChange9b014a": "فريد؛ تصحيحه لا يغيّر UUID أو رمز QR",
+  "invalidReportFilterf3eaad": "فلتر التقرير غير صالح.",
+  "upcoming7d08ec": "قادم",
+  "usbReaderManualInput3af373": "قارئ USB / إدخال يدوي",
+  "expiringSoon64a41a": "قارب الانتهاء",
+  "expiringSoon0795b5": "قاربو الانتهاء",
+  "expiringSoon26a4c9": "قاربوا الانتهاء",
+  "loadingTheLatestDataAvailableTo668024": "قراءة أحدث البيانات المتاحة للحساب المصرّح به.",
+  "readCodeaa0793": "قراءة الرمز",
+  "fromSavedPaymentsRefundsAndAdjustments413178": "قراءة من سجل الدفعات والاستردادات والتسويات المحفوظة",
+  "brandAppearancePresetsfa8694": "قوالب الهوية والمظهر",
+  "subscriptionValueByDurationc621d6": "قيمة الاشتراكات حسب المدة",
+  "subscriptionValueByPackage6442a7": "قيمة الاشتراكات لكل باقة",
+  "salesValuedae06b": "قيمة البيع",
+  "discountValuef8b823": "قيمة الخصم (%)",
+  "discountValueEgp2f7898": "قيمة الخصم (جنيه)",
+  "savedDiscountValue0630a5": "قيمة الخصم المحفوظة",
+  "invalidValuecd079d": "قيمة غير صالحة",
+  "membershipCatalog10ccd4": "كتالوج الاشتراكات",
+  "displayDensity54b4ce": "كثافة العرض",
+  "deepNavy1a0fc0": "كحلي داكن",
+  "allSectionsdec9dc": "كل الأقسام",
+  "allPackagesc52f37": "كل الباقات",
+  "allDatesa214cd": "كل التواريخ",
+  "allStatuses8029f6": "كل الحالات",
+  "allHistory242aae": "كل السجل",
+  "allDurationse3fb59": "كل المدد",
+  "password7ba22c": "كلمة المرور",
+  "passwordIsRequired0f7b7b": "كلمة المرور مطلوبة",
+  "memberCode94741d": "كود العضو",
+  "membershipCodee04b7d": "كود العضوية",
+  "thisMembershipCodeIsAlreadyIn8c7529": "كود العضوية مستخدم بالفعل.",
+  "thisMembershipCodeIsAlreadyIn7ac213": "كود العضوية مستخدم بالفعل. حدّث الصفحة وأعد المحاولة.",
+  "membershipCodeIsRequiredada2bf": "كود العضوية مطلوب",
+  "branchCodeae8127": "كود الفرع",
+  "branchCode86a30b": "كود الفرع: {arg0}",
+  "@branchCode86a30b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "branchCodeCannotBeChanged6c2d7e": "كود الفرع: {arg0} · غير قابل للتعديل",
+  "@branchCodeCannotBeChanged6c2d7e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "permanentCodeSetAtRegistration10927c": "كود ثابت لا يتغير بعد التسجيل",
+  "youDoNotHavePermissionTod4be27": "لا تملك الصلاحية اللازمة لتسجيل هذه الدفعة أو الخصم.",
+  "youDoNotHavePermissionTo8d5ec0": "لا تملك صلاحية تجديد العضوية",
+  "youDoNotHavePermissionTo4b5487": "لا تملك صلاحية تجميد العضوية",
+  "noOutstandingBalancesbd2d7e": "لا توجد أرصدة مستحقة.",
+  "noApprovedOverrideReasonsAreAvailableff7a83": "لا توجد أسباب استثناء معتمدة في الإعدادات المحلية.",
+  "noMatchingMembershipTypes3c090a": "لا توجد أنواع عضوية مطابقة.",
+  "noMatchingPackagesa2c8f9": "لا توجد باقات مطابقة.",
+  "noDataForThisPeriod2644da": "لا توجد بيانات في الفترة",
+  "noRecentRenewals1ebfdc": "لا توجد تجديدات حديثة.",
+  "noRenewalsInThisPeriod8721ee": "لا توجد تجديدات خلال الفترة.",
+  "noFinancialTransactionsForThisMemberbe6e7e": "لا توجد حركات مالية لهذا العضو.",
+  "noFinancialTransactionsRecordedd5b8dc": "لا توجد حركات مالية مسجلة.",
+  "noVisitsTodayefdcaf": "لا توجد زيارات اليوم",
+  "noMatchingVisitsa4e40d": "لا توجد زيارات مطابقة",
+  "noMatchingVisitsToday415f8c": "لا توجد زيارات مطابقة اليوم",
+  "noRecordsMatchTheseFilters205cf4": "لا توجد سجلات مطابقة للفلاتر.",
+  "noMatchingRecordsCheckActivePackages5990c4": "لا توجد سجلات مطابقة. تحقّق من الباقات والمدد النشطة.",
+  "noMembershipsExpireWithinDays7d3258": "لا توجد عضويات تنتهي خلال {arg0} يومًا.",
+  "@noMembershipsExpireWithinDays7d3258": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "noActiveMembershipToFreezef9b9dc": "لا توجد عضوية نشطة للتجميد",
+  "noBranchesAreAvailableToThis1bbdbf": "لا توجد فروع متاحة لهذا الحساب.",
+  "noActiveBranchesAreAvailableTo4b8600": "لا توجد فروع نشطة متاحة لهذا الحساب. راجع مالك النظام.",
+  "noOrganizationIsLinkedToThise74bb0": "لا توجد مؤسسة مرتبطة بهذا الحساب",
+  "noRecentCollectionsc978e5": "لا توجد مقبوضات حديثة.",
+  "noCollectionsInThisPeriodbd900f": "لا توجد مقبوضات خلال الفترة.",
+  "noNotes6401ab": "لا توجد ملاحظات",
+  "noResults02c3f5": "لا توجد نتائج",
+  "noMatchingMemberIsAvailableWithin317266": "لا يظهر عضو مطابق في البيانات المسموح لهذا الحساب بقراءتها.",
+  "inactiveBranchesCannotBeModified046c6b": "لا يمكن إجراء تغييرات على فرع موقوف.",
+  "archivedMembersCannotCheckInd1d8a9": "لا يمكن تسجيل حضور لعضو مؤرشف.",
+  "archivedMembersCannotBeEditedRestore4d1e43": "لا يمكن تعديل عضو مؤرشف. استعد العضو أولًا.",
+  "youDoNotHaveAccessToe3a492": "لا يملك المستخدم صلاحية الوصول إلى هذا الفرع.",
+  "none87e8e1": "لا يوجد",
+  "noMembersYet0302a9": "لا يوجد أعضاء",
+  "selfRegistrationIsUnavailableAnAdministrator51c011": "لا يوجد إنشاء حساب ذاتي. يضيف مسؤول النظام المالك وصلاحيات المؤسسة خارج هذا التطبيق.",
+  "thisMemberHasNoCurrentOr61883d": "لا يوجد اشتراك حالي أو سجل اشتراكات لهذا العضو.",
+  "noActiveMembership3dfb15": "لا يوجد اشتراك سارٍ",
+  "noMembershipIsAvailableForA12f63c": "لا يوجد اشتراك لتسجيل دفعة عليه.",
+  "noSavedMembershipForThisMemberb89c22": "لا يوجد اشتراك محفوظ لهذا العضو.",
+  "noRecordedMembershipForThisMember035b48": "لا يوجد اشتراك مسجل لهذا العضو.",
+  "thereIsNoActiveMembershipTo562bb6": "لا يوجد اشتراك نشط يمكن تجميده.",
+  "noFreezeHistorya740cf": "لا يوجد سجل تجميد",
+  "noPriceRecordedbb14b2": "لا يوجد سعر مسجل",
+  "noActivePriceExistsForThe1afa86": "لا يوجد سعر نشط للباقة والمدة المختارتين.",
+  "noActivePriceExistsForThis9b9db8": "لا يوجد سعر نشط للباقة ونوع العضوية المحددين. حدّث الأسعار ثم أعد المحاولة.",
+  "noActivePriceForThisSelection717df9": "لا يوجد سعر نشط لهذا الاختيار",
+  "noActivePriceForThisSelection6e996e": "لا يوجد سعر نشط لهذا الاختيار. راجع إدارة الباقات والأسعار.",
+  "noMembershipTypeHasAnActive4f30a3": "لا يوجد نوع عضوية بسعر نشط لهذه الباقة",
+  "noDescriptionHasBeenAddedTo9c9bb1": "لا يوجد وصف مضاف لهذه الباقة.",
+  "applicationLanguage9a6e57": "لغة التطبيق",
+  "savedMembershipSnapshotsWithoutRepricingFromc22fa6": "لقطات الاشتراكات المحفوظة دون إعادة تسعيرها من الكتالوج الحالي",
+  "monitoringOnlyThisScreenDoesNot2b955a": "للمتابعة والتشخيص فقط؛ تظل البيانات محلية ولا يتم تغيير بيئة السحابة من هذا القسم.",
+  "notSynchronizedca2f9c": "لم تتم المزامنة",
+  "noSuccessfulSyncHasBeenRecordedd3a517": "لم تسجل مزامنة ناجحة بعد.",
+  "noSuccessfulSyncHasReachedThis03e2aa": "لم تصل مزامنة ناجحة بعد لهذا الحساب.",
+  "noPrinterSelected63e09a": "لم يتم اختيار طابعة.",
+  "noMemberMatchesThisNamePhone3dcc21": "لم يتم العثور على عضو مطابق بالاسم أو الهاتف أو الكود.",
+  "noAvailableCameraFound38e74d": "لم يتم العثور على كاميرا متاحة.",
+  "noCameraFoundUseAUsba1c081": "لم يتم العثور على كاميرا. استخدم قارئ USB أو البحث اليدوي.",
+  "notCheckedOutYete4dcc5": "لم يتم تسجيل الخروج بعد",
+  "notSignedInToTheCloud30bb6e": "لم يتم تسجيل الدخول للسحابة.",
+  "noVisitToday82a5e3": "لم يسجل اليوم",
+  "theMemberRecordNoLongerExistsb912c7": "لم يعد سجل العضو موجودًا. حدّث القائمة ثم حاول مرة أخرى.",
+  "registrationWasNotSavedCheckThec2cd93": "لم يُحفظ التسجيل. راجع البيانات أو الصلاحيات ثم أعد المحاولة.\n{arg0}",
+  "@registrationWasNotSavedCheckThec2cd93": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "noPaymentsWillBeRecreated3cd5f5": "لن تتم إعادة إنشاء أي دفعات.",
+  "dashboard2d36ae": "لوحة التحكم",
+  "operationsDashboardaa1e3f": "لوحة المراقبة والعمليات",
+  "sidebarColor0cec4b": "لون الشريط الجانبي",
+  "topBarColor86a0ad": "لون الشريط العلوي",
+  "youDoNotHavePermissionTob9df3d": "ليس لديك صلاحية الاطلاع على هذا التقرير.",
+  "youDoNotHavePermissionTo119831": "ليس لديك صلاحية تعديل بيانات الأعضاء. راجع صلاحيات حساب الموظف.",
+  "archived9742be": "مؤرشف",
+  "archived09783f": "مؤرشفة",
+  "currentMembershipStatusAcrossAllMembers5334f5": "مؤشرات الحالة الحالية لجميع الأعضاء",
+  "activityMetrics8efb4f": "مؤشرات النشاط",
+  "stillInsideGym5f12fa": "ما زال داخل الجيم",
+  "refundsf747ec": "مبالغ مستردة",
+  "fixedAmount98046a": "مبلغ ثابت",
+  "fixedAmountInEgp231a37": "مبلغ ثابت بالجنيه",
+  "newSubscriptionSales2c503c": "مبيعات اشتراكات جديدة",
+  "renewalSales0ddd48": "مبيعات التجديدات",
+  "followUpb1f6bc": "متابعة",
+  "continueEditingde68b9": "متابعة التعديل",
+  "daysRemaining7cbaed": "متبقي {arg0} يوم",
+  "@daysRemaining7cbaed": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "inactivebafc44": "متوقف",
+  "frozenf71313": "مجمد",
+  "frozen415d68": "مجمدة",
+  "frozen682415": "مجمّدة",
+  "deleted376db6": "محذوف",
+  "recorded15f0f9": "محفوظ",
+  "localdd7793": "محلي",
+  "localSyncNotConfigured612a72": "محلي — المزامنة غير مهيأة",
+  "subscriptionsAndRenewalsChartfdb7a9": "مخطط الاشتراكات والتجديدات",
+  "dailyAttendanceChart05073f": "مخطط الحضور اليومي",
+  "dailyNetCollectionsChart075393": "مخطط صافي التحصيل اليومي",
+  "duration5f08c1": "مدة",
+  "paidad29ae": "مدفوع",
+  "validPaymentsed5545": "مدفوعات صالحة",
+  "charge03cb19": "مديونية",
+  "reviewResumeFreezef2457c": "مراجعة / استئناف التجميد",
+  "reviewFreezee73861": "مراجعة التجميد",
+  "reviewPaymentsRefundf12530": "مراجعة المدفوعات / رد مبلغ",
+  "welcomeYourAccountPermissionsApplyToffb678": "مرحبًا {arg0} — ستُطبّق صلاحيات حسابك على الفرع المحدد.",
+  "@welcomeYourAccountPermissionsApplyToffb678": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "comfortable924e7a": "مريح",
+  "workspace81c6aa": "مساحة العمل",
+  "future43c389": "مستقبلي",
+  "membershipDocumente6d7eb": "مستند العضوية",
+  "documentIssuedBy581636": "مستند صادر من {arg0}",
+  "@documentIssuedBy581636": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "recorded68d77d": "مسجل",
+  "scanQrBarcode2d9d96": "مسح QR / باركود",
+  "scanAQrCodeOrSearchd2a65f": "مسح QR أو البحث عن عضو",
+  "scanQrWithCamerae4ea88": "مسح QR بالكاميرا",
+  "clearSearch2d8ed6": "مسح البحث",
+  "scanMemberCardf9b727": "مسح بطاقة العضو",
+  "compact388058": "مضغوط",
+  "matchTopBarToSidebar93c0d0": "مطابقة لون الشريط العلوي للشريط الجانبي",
+  "previewc1c472": "معاينة {arg0}",
+  "@previewc1c472": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "preview9ed80b": "معاينة · {arg0}",
+  "@preview9ed80b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "buttonPreview07d9be": "معاينة الأزرار",
+  "loginBackgroundPreview6bd0a6": "معاينة خلفية تسجيل الدخول",
+  "membershipPrintPreview5d8939": "معاينة طباعة الاشتراك",
+  "livePreviewb0cb8e": "معاينة مباشرة",
+  "recordId386538": "معرّف السجل",
+  "reversedde4486": "معكوس",
+  "clubInformationa779c6": "معلومات النادي",
+  "versionAndDeviceLocalConfigurationInformation912619": "معلومات النسخة وإعدادات هذا الجهاز.",
+  "informationabeb5f": "معلومة",
+  "openUntil143178": "مفتوح حتى {arg0}",
+  "@openUntil143178": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "activea41566": "مفعّل",
+  "notes480656": "ملاحظات",
+  "notesOptional46e5ed": "ملاحظات (اختياري)",
+  "membershipSummary255066": "ملخص العضوية",
+  "dailyClubOperationsAndFinancialOverview6040b7": "ملخص النادي اليومي ومتابعة المؤشرات التشغيلية والمالية",
+  "cancelled91b1e1": "ملغي",
+  "memberProfilesMembershipsAndFinancialHistorye154b2": "ملفات الأعضاء والاشتراكات والسجل المالي",
+  "expireda6ed2a": "منتهي",
+  "expired17a45a": "منتهية",
+  "upToTwoDecimalPlacesea1e31": "منزلتان عشريتان كحد أقصى",
+  "configuredLiveConnectionUnconfirmed54fc8a": "مهيأ— الاتصال اللحظي غير مؤكد",
+  "approvedDuringAMembershipFreezef3cc54": "موافقة أثناء تجميد العضوية",
+  "otherAdministrativeApproval0da4d1": "موافقة إدارية أخرى",
+  "expiredMembershipApproval3a55d8": "موافقة على عضوية منتهية",
+  "staffMember510d61": "موظف",
+  "formerStaffMember197ae2": "موظف سابق",
+  "inactive499473": "موقوف",
+  "inactive5db7cc": "موقوفة",
+  "mixed16bce1": "ميكس",
+  "success2eb748": "نجاح",
+  "percentage90227f": "نسبة مئوية",
+  "active41b054": "نشط",
+  "activeExpiringSoonab4a28": "نشط — قارب على الانتهاء",
+  "active6cf44b": "نشطة",
+  "halfMonthd10b20": "نصف شهر",
+  "overview90a91c": "نظرة عامة",
+  "cashbaaa80": "نقدي",
+  "freezeEnddda772": "نهاية التجميد",
+  "membershipEnd72c160": "نهاية العضوية",
+  "periodEndd6d0b0": "نهاية الفترة",
+  "adjustmentType82b170": "نوع التسوية *",
+  "checkoutTypede06f0": "نوع الخروج",
+  "discountType4941cb": "نوع الخصم",
+  "recordTypef69b2d": "نوع السجل",
+  "membershipTypeba6625": "نوع العضوية",
+  "membershipType8a3489": "نوع العضوية *",
+  "membershipTypeDurationb00f8f": "نوع العضوية والمدة",
+  "contactPhone3175e2": "هاتف التواصل",
+  "contactPhoneOptionalad1ea5": "هاتف التواصل (اختياري)",
+  "thisFieldIsRequired4ec41f": "هذا الحقل مطلوب",
+  "thisMonthb75238": "هذا الشهر",
+  "thisYear795ee8": "هذه السنة",
+  "theseValuesAreReadOnlyUse112797": "هذه القيم للقراءة فقط. استخدم إجراءات الدفع أو الاسترداد أو التسوية لتسجيل عملية مالية مدققة؛ لن يؤدي تعديل بيانات العضو إلى تغييرها.",
+  "defaultAppearance94d85f": "وضع المظهر الافتراضي",
+  "checkoutTimedc1d15": "وقت الخروج",
+  "checkInTimed0b04b": "وقت الدخول",
+  "thisBuildRequiresASupabaseUrle10780": "يتطلب هذا الإصدار إعداد عنوان Supabase ومفتاح النشر وقت البناء. لا تُدخل بيانات الدخول في إصدار غير مهيأ.",
+  "theInterfaceDirectionChangesImmediatelyWith20a2ac": "يتغير اتجاه الواجهة مباشرةً عند تبديل اللغة.",
+  "theInterfaceAndReadingDirectionUpdate47ebb6": "يتم تحديث الواجهة واتجاه القراءة فورًا.",
+  "loadingOrganizationsAuthorizedByTheServer9b6a49": "يتم تحميل المؤسسات التي يسمح بها الخادم لهذا الحساب.",
+  "theLatestRecordsOfEachTyped20a77": "يتم عرض أحدث 500 سجل لكل نوع. افتح العرض المحلي للإدارة عند الحاجة إلى سجل أقدم.",
+  "passwordMustBeAtLeastCharactersa72123": "يجب ألا تقل كلمة المرور عن 12 حرفًا",
+  "aSupabaseAdministratorMustLinkThisc07287": "يجب أن يربط مسؤول Supabase هذا المستخدم بدور مالك مفعّل. لا يمكن إنشاء صلاحية من داخل بوابة القراءة.",
+  "manualff83aa": "يدوي",
+  "thisCodeIdentifiesTheMemberOnlyc4ddd9": "يعرّف الرمز العضو فقط، ويجب التحقق من حالة العضوية قبل تسجيل الحضور.",
+  "signInToViewReportsaac0fb": "يلزم تسجيل الدخول لقراءة التقارير.",
+  "aFreezeMayStartTodayOr508d6f": "يمكن أن يبدأ التجميد اليوم أو قبله داخل مدة الاشتراك. التجميد لا يمدد تاريخ الانتهاء.",
+  "brandAndClubDetailsAreOwnere177f7": "يمكن للمالك تعديل الهوية ومعلومات النادي. يستطيع الموظفون تغيير المظهر فقط.",
+  "staffMayRegisterAMemberWithoutf06796": "يمكن للموظف تسجيل العضو دون دفعة. تسجيل المبالغ والخصومات يتطلب صلاحية مالية.",
+  "expiresbae8d2": "ينتهي {arg0}",
+  "@expiresbae8d2": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "daysefc446": "يوم",
+  "dayMonthYear239f89": "يوم / شهر / سنة",
+  "useThisCodeToFindThe6f136f": "يُستخدم الرمز للعثور على ملف العضو. يلزم التحقق من حالة العضوية قبل تسجيل الحضور.",
+  "manageTheMembershipUsingTheAuthorizedb44d3f": "يُعدّل الاشتراك من إجراءات التجديد أو الإلغاء المعتمدة.",
+  "sessionsTitle": "إدارة الحصص",
+  "sessionsSubtitle": "أسعار مستقلة وحصص فعلية مرتبطة بالتحصيلات والفرع الحالي",
+  "sessionPrices": "أسعار الحصص",
+  "sessionHistory": "سجل الحصص",
+  "sessionReport": "تقرير الحصص الفردية",
+  "sessionAdd": "إضافة حصة",
+  "sessionQuick": "تسجيل حصة فردية",
+  "sessionOptional": "يمكن التسجيل بدون اسم أو هاتف. لا يتم إنشاء عضو أو اشتراك.",
+  "sessionName": "اسم المتدرب (اختياري)",
+  "sessionPhone": "الهاتف (اختياري)",
+  "sessionWhatsapp": "متاح على واتساب",
+  "sessionPackage": "نوع الحصة / الباقة",
+  "sessionPrice": "سعر الحصة المعتمد",
+  "sessionCollected": "المبلغ المحصّل",
+  "sessionConfirm": "تسجيل الحصة — تم تحصيل المبلغ",
+  "sessionConfirmZero": "تسجيل بدون تحصيل",
+  "sessionShortfall": "حالة المبلغ غير المحصّل",
+  "sessionComplimentary": "إعفاء موثّق / حصة مجانية",
+  "sessionUncollected": "غير محصّل — بدون مديونية",
+  "sessionNoDebt": "الفرق غير المحصّل ليس مديونية. لا يتم تحميل رصيد على زائر مجهول.",
+  "sessionActualVisit": "الحصة تمثل زيارة فعلية الآن",
+  "sessionDefault": "الباقة الافتراضية للتسجيل السريع",
+  "sessionNoPrice": "لا توجد باقة افتراضية بسعر معتمد. اضبط الأسعار من إدارة الحصص أولًا.",
+  "sessionNeedsApproval": "لم يُعتمد سعر",
+  "sessionPriceHistory": "سجل تغييرات الأسعار",
+  "sessionPriceSaved": "تم حفظ سعر الحصة",
+  "sessionSaved": "تم تسجيل الحصة والتحصيل بنجاح",
+  "sessionPermissionDenied": "ليس لديك صلاحية تعديل أسعار الحصص أو إلغائها.",
+  "sessionInvalidPrice": "أدخل سعرًا صحيحًا غير سالب. يجب تفعيل الباقة الافتراضية.",
+  "sessionUnavailable": "الباقة أو سعر الحصة غير متاح للتسجيل.",
+  "sessionInvalidOperation": "معرّف العملية غير صالح. أغلق النافذة وحاول مجددًا.",
+  "sessionReplayConflict": "تم استخدام معرّف العملية ببيانات مختلفة.",
+  "sessionInvalidInput": "الاسم أو الملاحظات أطول من الحد المسموح.",
+  "sessionPriceChanged": "تغيّر السعر المعتمد. أعد فتح النافذة لتأكيد السعر الجديد.",
+  "sessionInvalidCollection": "أدخل مبلغًا صحيحًا بين صفر وسعر الحصة واختر طريقة الدفع وأكّد الاستلام.",
+  "sessionShortfallRequired": "اختر حالة المبلغ غير المحصّل.",
+  "sessionReasonRequired": "سبب الإلغاء مطلوب.",
+  "sessionNotFound": "الحصة غير موجودة في الفرع الحالي.",
+  "sessionPaid": "مدفوعة",
+  "sessionPartial": "تحصيل جزئي",
+  "sessionUnpaid": "بدون تحصيل",
+  "sessionCancelled": "ملغاة",
+  "sessionId": "رقم الحصة",
+  "sessionVisitor": "المتدرب",
+  "sessionAnonymous": "زائر بدون بيانات",
+  "sessionSales": "قيمة الحصص",
+  "sessionCount": "عدد الحصص",
+  "sessionAverage": "متوسط قيمة الحصة",
+  "sessionDue": "المستحق الموثّق",
+  "sessionNet": "صافي تحصيل الحصص",
+  "sessionVisits": "زيارات الحصص (منفصلة عن زيارات الأعضاء)",
+  "sessionRefunded": "المبلغ المردود",
+  "sessionCancel": "إلغاء ورد المبلغ المحصّل",
+  "sessionCancelConfirm": "سيتم إلغاء الحصة ورد التحصيل المتبقي. أكّد رد المبلغ فعليًا وأدخل السبب.",
+  "sessionCancelDone": "تم إلغاء الحصة وتسجيل المردود",
+  "sessionPriceNote": "السعر منفصل عن أسعار الاشتراكات. تغيير السعر لا يغيّر الحصص السابقة.",
+  "sessionDefaultNote": "اختر باقة مفعّلة واحدة كأساس للتسجيل السريع.",
+  "sessionSource": "حصة فردية",
+  "subscriptionSource": "اشتراك",
+  "collectionSource": "مصدر التحصيل",
+  "sessionAllPackages": "كل الباقات",
+  "sessionAllStaff": "كل الموظفين",
+  "sessionBranchScope": "البيانات للفرع المختار بالأعلى. استخدم مبدّل الفرع لعرض فرع آخر مصرح به.",
+  "sessionNewest": "الأحدث أولًا",
+  "sessionOldest": "الأقدم أولًا",
+  "sessionDaily": "الحصص حسب اليوم",
+  "sessionByPackage": "الحصص حسب الباقة",
+  "sessionPaused": "موقوفة",
+  "sessionDefaultShort": "الافتراضية",
+  "sessionEditPrice": "تعديل السعر",
+  "sessionPriceHistoryHint": "مراجعة الموظف والسعر وتاريخ التغيير",
+  "sessionStatistics": "تفاصيل المؤشرات والتوزيع",
+  "sessionDateStaff": "التاريخ والموظف",
+  "sessionActions": "الإجراءات",
+  "sessionDetails": "تفاصيل الحصة",
+  "sessionSearch": "ابحث بالاسم أو الهاتف أو رقم الحصة",
+  "sessionPeriodLabel": "الفترة",
+  "sessionMoreFilters": "الباقة والموظف والترتيب",
+  "sessionOrder": "الترتيب",
+  "sessionVisitorSection": "بيانات المتدرب — اختيارية",
+  "sessionCollectionSection": "الحصة والتحصيل",
+  "storeTitle": "المتجر",
+  "storeDashboard": "نظرة المتجر",
+  "storeProducts": "المنتجات",
+  "storeSales": "المبيعات ونقطة البيع",
+  "storePurchases": "المشتريات",
+  "storeSuppliers": "الموردون",
+  "storeInventory": "المخزون",
+  "storeCustomers": "العملاء والحسابات",
+  "storeReturns": "المرتجعات",
+  "storeReports": "تقارير المتجر",
+  "storeSubtitle": "بيع ومخزون وحسابات مرتبطة بالفرع الحالي",
+  "storeAdd": "إضافة",
+  "storeSave": "حفظ واعتماد",
+  "storeCancel": "إلغاء",
+  "storeClose": "إغلاق",
+  "storeEdit": "تعديل",
+  "storeDetails": "التفاصيل",
+  "storeArchive": "إيقاف / أرشفة",
+  "storeActivate": "تفعيل",
+  "storeSearch": "بحث بالاسم أو الكود أو الباركود",
+  "storeRefresh": "تحديث",
+  "storeAll": "الكل",
+  "storeActive": "النشطة",
+  "storeInactive": "المؤرشفة",
+  "storeEmpty": "لا توجد نتائج مطابقة",
+  "storeRetry": "إعادة المحاولة",
+  "storeSaved": "تم الحفظ بنجاح",
+  "storeFailed": "تعذّر الحفظ. راجع البيانات وحاول مجددًا.",
+  "storeConfirm": "تأكيد الإجراء",
+  "storeConfirmBody": "سيتم تسجيل هذا الإجراء باسمك في سجل التدقيق. هل تريد المتابعة؟",
+  "storeName": "الاسم",
+  "storeNameEn": "الاسم بالإنجليزية (اختياري)",
+  "storeBrand": "العلامة التجارية",
+  "storeDescription": "الوصف",
+  "storeCategory": "الفئة",
+  "storeCategories": "الفئات",
+  "storeKind": "النوع",
+  "storeSimple": "منتج بسيط",
+  "storeVariants": "منتج بمتغيرات",
+  "storeSku": "كود SKU",
+  "storeBarcode": "باركود (اختياري)",
+  "storeAttributes": "المتغيرات: المقاس=L، اللون=أسود",
+  "storePrice": "سعر البيع",
+  "storeReorder": "حد التنبيه",
+  "storeCost": "تكلفة الوحدة",
+  "storeQuantity": "الكمية",
+  "storeMain": "المخزن الرئيسي",
+  "storeRetail": "منفذ البيع",
+  "storeQuarantine": "تالف / عزل",
+  "storeSaleable": "صالح للبيع",
+  "storeStock": "الرصيد",
+  "storePriceHistory": "سجل الأسعار",
+  "storeMovements": "سجل الحركات",
+  "storeAddSku": "إضافة متغير / SKU",
+  "storePhone": "الهاتف (اختياري)",
+  "storeEmail": "البريد (اختياري)",
+  "storeAddress": "العنوان (اختياري)",
+  "storeCustomer": "العميل",
+  "storeSupplier": "المورد",
+  "storeWalkIn": "عميل عام — سداد كامل",
+  "storeNewSale": "بيع جديد",
+  "storeNewPurchase": "استلام مشتريات",
+  "storeCart": "بنود الفاتورة",
+  "storeAddLine": "إضافة بند",
+  "storeRemove": "إزالة",
+  "storeDiscount": "خصم الفاتورة",
+  "storeLineDiscount": "خصم البند",
+  "storeNone": "بدون",
+  "storeAmount": "مبلغ ثابت",
+  "storePercent": "نسبة %",
+  "storeValue": "القيمة",
+  "storeShipping": "الشحن — لا يوزع على تكلفة المنتج",
+  "storeCash": "نقدي",
+  "storeTransfer": "تحويل يدوي",
+  "storeWallet": "محفظة — تسجيل يدوي",
+  "storeCreditUse": "استخدام رصيد دائن",
+  "storeMoneyConfirmed": "أقر باستلام / دفع المبالغ الموضحة فعليًا",
+  "storeDue": "تاريخ الاستحقاق",
+  "storeNotes": "ملاحظات",
+  "storeTotal": "الإجمالي",
+  "storePaid": "المحصّل / المسدد",
+  "storeOutstanding": "المستحق",
+  "storeNet": "صافي المبيعات",
+  "storeReceipt": "تسجيل دفعة",
+  "storeReturn": "تسجيل مرتجع",
+  "storeRefund": "رد يدوي",
+  "storeDebtReduction": "تخفيض المستحق",
+  "storeCredit": "رصيد دائن",
+  "storeDamaged": "البضاعة المرتجعة تالفة",
+  "storeReason": "السبب الإلزامي",
+  "storeReturnHint": "اختر كميات من الفاتورة الأصلية؛ التسوية يجب أن تساوي قيمة المرتجع بعد الخصومات.",
+  "storeReturned": "سبق إرجاعه",
+  "storeReturnValue": "قيمة المرتجع",
+  "storeAvailableCredit": "الرصيد الدائن المتاح",
+  "storeTransferStock": "تحويل مخزني",
+  "storeFrom": "من المخزن",
+  "storeTo": "إلى المخزن",
+  "storeCount": "اعتماد جرد",
+  "storeActual": "الكمية الفعلية",
+  "storeExpected": "الكمية المتوقعة",
+  "storeRevision": "نسخة الرصيد",
+  "storePrint": "معاينة وطباعة PDF",
+  "storeSavePdf": "حفظ PDF",
+  "storeAttach": "إرفاق إثبات / صورة",
+  "storeAttachments": "المرفقات",
+  "storeOpenAttachment": "فتح المرفق",
+  "storePeriod": "الفترة",
+  "storeToday": "اليوم",
+  "storeWeek": "آخر 7 أيام",
+  "storeMonth": "هذا الشهر",
+  "storeYear": "هذه السنة",
+  "storeCustom": "فترة مخصصة",
+  "storeOffline": "محلي — لا تتم مزامنة المتجر",
+  "storeEstimate": "ربح تقديري بتكلفة آخر شراء محفوظة وقت البيع، دون الشحن. الوحدات مجهولة التكلفة مستبعدة.",
+  "storeCurrentStock": "أرصدة المخزون والذمم حالية؛ فلاتر الفترة تخص تاريخ إنشاء المستند.",
+  "storeSale": "بيع",
+  "storePurchase": "شراء",
+  "storeSaleReturn": "مرتجع بيع",
+  "storePurchaseReturn": "مرتجع مورد",
+  "storeStockTransfer": "تحويل مخزني",
+  "storeStockCount": "جرد",
+  "storeReceivables": "ذمم العملاء",
+  "storePayables": "ذمم الموردين",
+  "storeCollections": "التحصيلات والمدفوعات",
+  "storePerformance": "حركة المنتجات والربح التقديري",
+  "storeRecords": "السجلات",
+  "storeNumber": "الرقم",
+  "storeDate": "التاريخ",
+  "storeActor": "الموظف",
+  "storeMethod": "الطريقة",
+  "storeLocation": "الموقع",
+  "storeCondition": "حالة البضاعة",
+  "storeDifference": "فرق الجرد",
+  "storeLowStock": "أرصدة عند حد التنبيه",
+  "storeUnknownCost": "وحدات دون تكلفة معروفة",
+  "storeLastSale": "آخر بيع",
+  "storeProfit": "الربح التقديري",
+  "storeGross": "قيمة السلع",
+  "storeRefunds": "المرتجعات",
+  "storeNetCollections": "صافي تحصيل المبيعات",
+  "storeSupplierOutflow": "صافي المدفوع للموردين",
+  "storeDiscounts": "الخصومات",
+  "storeOldPrice": "السعر السابق",
+  "storeNewPrice": "السعر الجديد",
+  "storePermissionDenied": "ليست لديك صلاحية لهذا الإجراء أو الفرع.",
+  "storeNotFound": "السجل غير موجود في هذا الفرع.",
+  "storeInvalidMoney": "أدخل مبلغًا صحيحًا غير سالب بحد أقصى منزلتين عشريتين.",
+  "storeInvalidDiscount": "الخصم غير صالح أو أكبر من القيمة.",
+  "storeEmptyCart": "أضف بندًا واحدًا على الأقل.",
+  "storeInvalidLine": "راجع الكمية والمنتج وبيانات البند.",
+  "storeReturnQuantity": "كمية المرتجع تتجاوز المتبقي من الفاتورة الأصلية.",
+  "storeInvalidOperation": "معرف العملية غير صالح.",
+  "storeReplayConflict": "تم استخدام معرف العملية لبيانات مختلفة. حدّث النافذة.",
+  "storeInvalidText": "هذا الحقل مطلوب أو يتجاوز الطول المسموح.",
+  "storeHasVariants": "لا يمكن تحويل منتج بعدة متغيرات إلى منتج بسيط.",
+  "storeInvalidBarcode": "الباركود يجب أن يكون 3–100 حرف أو رقم إنجليزي دون مسافات.",
+  "storeVariantRequired": "أدخل خصائص المتغير.",
+  "storeDuplicateSku": "الكود أو الباركود مستخدم بالفعل في الفرع.",
+  "storePartyRequired": "اختر عميلًا / موردًا مسجلًا ومفعّلًا.",
+  "storeInsufficientStock": "الرصيد القابل للبيع غير كافٍ.",
+  "storeConfirmMoney": "أكد التحصيل الفعلي وراجع مبالغ الدفع والشحن.",
+  "storeOverpayment": "المبلغ يتجاوز المستحق.",
+  "storeDueRequired": "البيع الآجل يتطلب تاريخ استحقاق صالحًا من اليوم فصاعدًا.",
+  "storeInactiveProduct": "المنتج أو المتغير موقوف.",
+  "storePriceChanged": "تغيّر سعر البيع؛ حدّث البنود قبل الاعتماد.",
+  "storeInsufficientCredit": "الرصيد الدائن المتاح غير كافٍ.",
+  "storeReturnSettlement": "راجع التسوية: مجموع الرد وتخفيض الذمة والرصيد الدائن يجب أن يساوي المرتجع دون رد أكثر مما تم دفعه.",
+  "storeCountChanged": "تغيّر الرصيد بعد فتح الجرد؛ حدّث البيانات وأعد العد.",
+  "storeInvalidDates": "نهاية الفترة يجب أن تكون بعد البداية.",
+  "storeAttachmentInvalid": "ملف غير صالح. اختر JPG أو PNG أو PDF سليمًا حتى 10 ميجابايت.",
+  "storeFileDatabaseRequired": "المرفقات تحتاج قاعدة محلية محفوظة على الجهاز.",
+  "storeArchiveConfirm": "إيقاف السجل يمنع استخدامه في عمليات جديدة ويحفظ تاريخه.",
+  "storeDiscard": "تجاهل التغييرات غير المحفوظة؟",
+  "storeOutOfStock": "نفد المخزون",
+  "storeInvoicePaid": "مدفوعة",
+  "storeInvoicePartial": "مدفوعة جزئيًا",
+  "storeInvoiceCredit": "آجلة",
+  "storeInvoiceReturned": "مرتجعة بالكامل",
+  "storeInvoicePartialReturn": "مرتجعة جزئيًا",
+  "storeGenerateBarcode": "توليد باركود",
+  "storeUnit": "وحدة البيع — كمية صحيحة",
+  "storeUnitPiece": "قطعة",
+  "storeUnitBox": "صندوق",
+  "storeUnitBottle": "عبوة",
+  "storeUnitPack": "حزمة",
+  "storePeriodReturnsNote": "قيم المرتجعات والمؤشرات تخص تاريخ حدوثها. رصيد وحالة كل فاتورة يعكسان وضعها الحالي.",
+  "storeAudit": "سجل التدقيق",
+  "storePaymentReversal": "عكس حركة غير صحيحة",
+  "storeAlreadyReversed": "تم عكس هذه الحركة بالفعل.",
+  "storeCannotReverse": "لا يمكن عكس الحركة بعد تسوية مرتجع مرتبط بها. راجع المستندات المرتبطة.",
+  "storeUnitHistory": "لا يمكن تغيير وحدة صنف له حركات مسجلة.",
+  "storeInvoiceDiscount": "خصم الفاتورة",
+  "storeReferenceCost": "آخر تكلفة شراء مرجعية",
+  "storeDashboardDescription": "نظرة واضحة على المبيعات والتحصيل والمخزون في الفرع الحالي",
+  "storeProductsDescription": "المنتجات والأكواد والأسعار والأرصدة في مكان واحد",
+  "storeSalesDescription": "فواتير البيع والتحصيل والأرصدة المستحقة",
+  "storePurchasesDescription": "فواتير الشراء والتوريد ومدفوعات الموردين",
+  "storeSuppliersDescription": "بيانات الموردين وحساباتهم وسجل التعاملات",
+  "storeInventoryDescription": "أرصدة المخزن ومنفذ البيع والتحويلات والجرد",
+  "storeCustomersDescription": "بيانات العملاء وحساباتهم والمديونيات الموثقة",
+  "storeReturnsDescription": "مرتجعات البيع والشراء وتسوياتها المالية",
+  "storeReportsDescription": "تقارير تفصيلية بفلاتر واضحة ومعاينة وطباعة PDF",
+  "storePartyFilter": "الطرف",
+  "storeActions": "الإجراءات",
+  "storeProfileSection": "البيانات الأساسية",
+  "storeCatalogSection": "الكود والتسعير",
+  "storeInvoiceSection": "بيانات الفاتورة",
+  "storeItemsSection": "بنود الفاتورة",
+  "storePaymentSection": "التحصيل والتسوية",
+  "storeSummarySection": "ملخص الفاتورة",
+  "storeReportFilters": "تخصيص التقرير",
+  "usersAndAccess": "المستخدمون والصلاحيات",
+  "usersAccessSubtitle": "إدارة حسابات الموظفين والأدوار وصلاحيات الفروع من مكان واحد.",
+  "usersTab": "المستخدمون",
+  "roleMatrixTab": "الأدوار والصلاحيات",
+  "usersAuditTab": "سجل الإدارة",
+  "createEmployee": "إضافة موظف",
+  "editEmployee": "تعديل حساب الموظف",
+  "searchUsers": "ابحث بالاسم أو اسم الدخول أو الهاتف",
+  "allUsers": "الكل",
+  "activeUsers": "النشطون",
+  "inactiveUsers": "الموقوفون",
+  "filterByRole": "الدور",
+  "filterByBranch": "الفرع",
+  "accountCount": "الحسابات",
+  "enabledCount": "النشطة",
+  "disabledCount": "الموقوفة",
+  "ownerRole": "مالك النظام",
+  "managerRole": "مدير الفرع",
+  "staffRole": "موظف",
+  "roleOwnerSummary": "إدارة كاملة للفروع وإعدادات النظام وحسابات الموظفين.",
+  "roleManagerSummary": "إدارة العمليات والشؤون المالية في الفروع المصرح بها.",
+  "roleStaffSummary": "إدارة الأعضاء والحضور في الفروع المصرح بها.",
+  "roleManagementTitle": "الأدوار المحددة",
+  "readOnlyPresetRoles": "الأدوار ثابتة لحماية الصلاحيات. تخصيص استثناءات لكل مستخدم غير متاح حاليًا.",
+  "capability": "الصلاحية",
+  "capabilityUsers": "إدارة المستخدمين",
+  "capabilityBranches": "إدارة الفروع",
+  "capabilityFinance": "العمليات المالية",
+  "capabilityOperations": "الأعضاء والحضور",
+  "capabilityStore": "المتجر والمخزون",
+  "capabilityReports": "التقارير",
+  "allowed": "مسموح",
+  "notAllowed": "غير مسموح",
+  "accountName": "اسم الموظف",
+  "loginName": "اسم تسجيل الدخول",
+  "phoneOptional": "الهاتف (اختياري)",
+  "accountRole": "الدور",
+  "branchAccess": "الفروع المصرح بها",
+  "preferredBranch": "الفرع الافتراضي",
+  "accountStatus": "حالة الحساب",
+  "enabledStatus": "نشط",
+  "disabledStatus": "موقوف",
+  "lastSignIn": "آخر تسجيل دخول",
+  "neverSignedIn": "لم يسجل الدخول بعد",
+  "actions": "الإجراءات",
+  "basicInfo": "البيانات الأساسية",
+  "accessAndBranches": "الدور والفروع",
+  "statusAndPermissions": "الحالة والصلاحيات",
+  "effectivePermissions": "ملخص الصلاحيات الفعلية",
+  "assignAtLeastBranch": "اختر فرعًا نشطًا واحدًا على الأقل.",
+  "ownerAllBranches": "جميع الفروع",
+  "selectPreferredBranch": "اختر الفرع الافتراضي",
+  "temporaryPassword": "كلمة مرور مؤقتة",
+  "generateTemporaryPassword": "إنشاء كلمة مرور مؤقتة",
+  "temporaryPasswordShownOnce": "تظهر كلمة المرور مرة واحدة بعد الحفظ. سلّمها للموظف مباشرةً، وسيُطلب منه تغييرها عند أول تسجيل دخول.",
+  "passwordStrengthHint": "12 حرفًا على الأقل",
+  "saveUser": "حفظ الحساب",
+  "cancel": "إلغاء",
+  "refresh": "تحديث",
+  "noUsersFound": "لا توجد حسابات مطابقة.",
+  "noAuditEntries": "لا توجد تغييرات إدارية مسجلة.",
+  "usernameAlreadyUsed": "اسم تسجيل الدخول مستخدم بالفعل.",
+  "egyptianPhoneInvalid": "أدخل رقم هاتف محمول مصريًا صحيحًا أو اترك الحقل فارغًا.",
+  "userSaveFailed": "تعذر حفظ الحساب. راجع البيانات وحاول مرة أخرى.",
+  "userActionDenied": "ليس لديك صلاحية لتنفيذ هذا الإجراء.",
+  "userSaved": "تم حفظ بيانات الموظف.",
+  "userCreated": "تم إنشاء حساب الموظف.",
+  "confirmDisableTitle": "إيقاف حساب الموظف؟",
+  "confirmDisableBody": "لن يتمكن الموظف من تسجيل الدخول، وستظل سجلات نشاطه محفوظة.",
+  "confirmRevokeTitle": "تأكيد تغيير الدور أو الفرع",
+  "confirmRevokeBody": "قد يفقد الموظف صلاحية الوصول إلى بعض الشاشات أو الفروع. هل تريد المتابعة؟",
+  "disableAccount": "إيقاف الحساب",
+  "enableAccount": "تفعيل الحساب",
+  "resetPasswordAction": "إعادة تعيين كلمة المرور",
+  "passwordResetDone": "تم إنشاء كلمة مرور مؤقتة جديدة. سلّمها للموظف مباشرةً.",
+  "profile": "ملفي الشخصي",
+  "saveProfile": "حفظ الملف الشخصي",
+  "changePassword": "تغيير كلمة المرور",
+  "currentPassword": "كلمة المرور الحالية",
+  "newPassword": "كلمة المرور الجديدة",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "passwordsDoNotMatch": "كلمتا المرور غير متطابقتين.",
+  "profileSaved": "تم حفظ الملف الشخصي.",
+  "profileSaveFailed": "تعذر حفظ الملف الشخصي. تحقق من كلمة المرور الحالية وحاول مجددًا.",
+  "requiredPasswordTitle": "يجب تغيير كلمة المرور",
+  "requiredPasswordText": "تم تعيين كلمة مرور مؤقتة لهذا الحساب. غيّرها الآن للمتابعة إلى أحد الفروع.",
+  "temporaryPasswordIncorrect": "كلمة المرور المؤقتة غير صحيحة.",
+  "passwordChanged": "تم تحديث كلمة المرور.",
+  "auditActor": "بواسطة",
+  "auditAction": "الإجراء",
+  "auditTarget": "السجل",
+  "auditDate": "التاريخ والوقت",
+  "auditBranch": "الفرع",
+  "userRoleOwner": "مالك النظام",
+  "userRoleManager": "مدير الفرع",
+  "userRoleStaff": "موظف",
+  "status": "الحالة",
+  "roleAssignedBranches": "الفروع المصرح بها",
+  "defaultBranch": "الفرع الافتراضي",
+  "auditBootstrap": "إعداد حساب المالك الأول",
+  "auditBranchAccessGranted": "منح صلاحية الوصول إلى الفرع",
+  "auditBranchAccessRevoked": "إلغاء صلاحية الوصول إلى الفرع",
+  "auditUserCreated": "إنشاء حساب موظف",
+  "auditAccountUpdated": "تحديث دور الموظف أو صلاحياته",
+  "auditPasswordReset": "إعادة تعيين كلمة مرور الموظف",
+  "auditProfileUpdated": "تحديث الملف الشخصي",
+  "auditPasswordChanged": "تغيير كلمة المرور",
+  "clear": "مسح",
+  "createdAt": "تاريخ الإنشاء",
+  "nextPage": "الصفحة التالية",
+  "previousPage": "الصفحة السابقة",
+  "resultsCount": "النتائج: {arg0}",
+  "@resultsCount": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "continueAction": "متابعة",
+  "egyptianPhoneOptionalHint": "أدخل رقم هاتف محمول مصريًا أو اترك الحقل فارغًا.",
+  "bootstrapCredentialNotice": "أقرّ بأن بيانات الدخول خاصة وسأحفظها بأمان.",
+  "bootstrapAckRequired": "يرجى تأكيد مسؤوليتك عن حفظ بيانات الدخول.",
+  "userPermissionsTab": "صلاحيات المستخدم",
+  "permissionEmployee": "الموظف",
+  "permissionScreenVisibility": "إظهار الشاشة",
+  "permissionSelectAll": "تحديد كل الصلاحيات المتاحة",
+  "permissionResetDefaults": "استعادة صلاحيات الدور الافتراضية",
+  "permissionSave": "حفظ الصلاحيات",
+  "permissionSaveSuccess": "تم حفظ صلاحيات الموظف بنجاح",
+  "permissionDefaultsRestored": "تم استعادة صلاحيات الدور الافتراضية",
+  "permissionOwnerOnly": "للمالك فقط",
+  "permissionOwnerOnlyExplanation": "هذه العمليات محمية ولا يمكن تفويضها لموظف آخر.",
+  "noStaffForPermissions": "لا يوجد موظفون نشطون لتخصيص الصلاحيات.",
+  "permissionCreate": "إنشاء",
+  "permissionEdit": "تعديل",
+  "permissionDetails": "عرض التفاصيل",
+  "permissionRenew": "تجديد الاشتراك",
+  "permissionRecordPayment": "تسجيل دفعة",
+  "permissionRefund": "رد مبلغ",
+  "permissionAdjustBalance": "تسوية الرصيد",
+  "permissionFreeze": "تجميد العضوية",
+  "permissionCancelFreeze": "إلغاء التجميد",
+  "permissionCancel": "إلغاء",
+  "permissionRestore": "استعادة",
+  "permissionArchive": "أرشفة",
+  "permissionPrint": "طباعة",
+  "permissionQr": "عرض رمز QR",
+  "permissionCreateSubscription": "إنشاء اشتراك",
+  "permissionCorrectSubscription": "تصحيح بيانات الاشتراك",
+  "permissionCheckIn": "تسجيل حضور",
+  "permissionCheckOut": "تسجيل انصراف",
+  "permissionAttendanceOverride": "تجاوز حالة العضوية",
+  "permissionAttendanceHistory": "عرض سجل الحضور",
+  "permissionChangeStatus": "تغيير الحالة",
+  "permissionDelete": "حذف أو أرشفة",
+  "permissionManageSessionPrices": "إدارة أسعار الحصص",
+  "permissionFinancialData": "عرض البيانات المالية",
+  "permissionExport": "تصدير التقارير",
+  "permissionManageBranches": "إدارة الفروع",
+  "permissionClassifyMembers": "تصنيف الأعضاء",
+  "permissionManageSettings": "إدارة الإعدادات",
+  "permissionManageProducts": "إدارة المنتجات",
+  "permissionSell": "تسجيل بيع",
+  "permissionCollect": "تسجيل تحصيل",
+  "permissionManagePurchases": "إدارة المشتريات",
+  "permissionManageInventory": "إدارة المخزون",
+  "permissionManageCustomers": "إدارة العملاء",
+  "permissionManageReturns": "إدارة المرتجعات",
+  "permissionManageUserAccounts": "إدارة حسابات المستخدمين",
+  "permissionManagePermissions": "إدارة الصلاحيات",
+  "permissionViewAudit": "عرض سجل التدقيق",
+  "permissionAction": "إجراء",
+  "permissionActionsControl": "حدد الإجراءات المسموح بها لهذه الشاشة",
+  "permissionKeepOneScreen": "يجب أن تظل شاشة واحدة على الأقل متاحة.",
+  "permissionDiscount": "تطبيق الخصومات",
+  "expensesTitle": "المصروفات",
+  "expensesSubtitle": "تسجيل ومراجعة مصروفات الفرع وأثرها المالي",
+  "expenseAdd": "إضافة مصروف",
+  "expenseEdit": "تعديل المصروف",
+  "expenseDetails": "تفاصيل المصروف",
+  "expenseDescription": "وصف المصروف",
+  "expenseDate": "تاريخ المصروف",
+  "expenseSaved": "تم تسجيل المصروف",
+  "expenseUpdated": "تم تحديث المصروف",
+  "expenseVoided": "تم إلغاء المصروف مع حفظ سجله المالي",
+  "expenseVoidAction": "إلغاء المصروف",
+  "expenseVoidConfirm": "سيُستبعد المصروف من الإجماليات مع الاحتفاظ بسجله وسبب الإلغاء.",
+  "expenseVoidReason": "سبب الإلغاء",
+  "expenseVoidReasonHint": "اكتب سببًا واضحًا ومختصرًا",
+  "expenseVoidedStatus": "ملغي",
+  "expenseVoidedBy": "ألغاه",
+  "expenseCount": "عدد المصروفات",
+  "expensesTotal": "إجمالي المصروفات",
+  "expensesEmpty": "لا توجد مصروفات تطابق البحث",
+  "expenseRequired": "هذا الحقل مطلوب",
+  "expenseDescriptionTooLong": "يجب ألا يتجاوز الوصف 180 حرفًا",
+  "expenseInvalidAmount": "أدخل مبلغًا صحيحًا أكبر من صفر",
+  "expensePermissionDenied": "ليس لديك صلاحية تنفيذ هذا الإجراء للمصروف",
+  "expenseInvalidPage": "إعدادات الصفحة غير صحيحة",
+  "expenseInvalidFilter": "فلاتر المصروفات غير صحيحة",
+  "expenseNotFound": "المصروف غير موجود في هذا الفرع",
+  "expenseAlreadyVoided": "تم إلغاء هذا المصروف مسبقًا",
+  "expenseConflict": "تغيّر المصروف منذ فتحه. حدّث البيانات ثم حاول مرة أخرى",
+  "expenseIdempotencyConflict": "أُعيد استخدام معرّف العملية مع بيانات مختلفة",
+  "expenseInvalidDescription": "راجع وصف المصروف والملاحظات",
+  "expenseInvalidMethod": "طريقة دفع المصروف غير مدعومة",
+  "expenseFutureDate": "لا يمكن تسجيل مصروف بتاريخ مستقبلي",
+  "expenseInvalidVoidReason": "سبب الإلغاء مطلوب ولا يتجاوز 240 حرفًا",
+  "expenseCreate": "تسجيل مصروف",
+  "expenseEditPermission": "تعديل المصروف",
+  "expenseVoidPermission": "إلغاء المصروف مع حفظ سجله",
+  "permissionCreateExpense": "تسجيل المصروفات",
+  "permissionEditExpense": "تعديل المصروفات",
+  "permissionVoidExpense": "إلغاء المصروفات مع حفظ السجلات",
+  "refreshExpenses": "تحديث المصروفات",
+  "searchExpenses": "بحث في المصروفات",
+  "netAfterRefundsAndExpenses": "صافي التحصيل بعد المبالغ المستردة والمصروفات",
+  "currencyEgp": "جنيه مصري",
+  "allExpenseMethods": "كل طرق الدفع",
+  "memberPhoto": "الصورة الشخصية",
+  "memberPhotoOptionalHint": "اختياري — اختر صورة من الجهاز أو التقط صورة بالكاميرا",
+  "choosePhotoFromDevice": "اختيار صورة من الجهاز",
+  "takeMemberPhoto": "فتح الكاميرا",
+  "changeMemberPhoto": "تغيير الصورة",
+  "removeMemberPhoto": "حذف الصورة",
+  "saveMemberPhoto": "حفظ الصورة",
+  "cancelPhotoEditing": "إلغاء",
+  "memberPhotoPreview": "معاينة الصورة",
+  "memberPhotoNotSelected": "لم يتم اختيار صورة",
+  "memberPhotoCameraUnavailable": "لا توجد كاميرا متاحة على هذا الجهاز.",
+  "memberPhotoCameraError": "تعذر تشغيل الكاميرا. تحقق من توصيلها وصلاحيات Windows.",
+  "memberPhotoUnsupportedFormat": "اختر صورة بصيغة JPG أو PNG أو WebP.",
+  "memberPhotoInvalidImage": "تعذر قراءة الصورة. اختر ملف صورة صالحًا.",
+  "memberPhotoTooLarge": "حجم الصورة كبير. الحد الأقصى 8 ميجابايت قبل الضغط.",
+  "memberPhotoCapture": "التقاط الصورة",
+  "memberPhotoRetake": "إعادة الالتقاط",
+  "memberPhotoCameraReady": "الكاميرا جاهزة",
+  "memberPhotoSaved": "تم حفظ الصورة الشخصية.",
+  "memberPhotoRemoved": "تم حذف الصورة الشخصية.",
+  "memberPhotoStorageLocation": "تُحفظ الصور محليًا على هذا الجهاز.",
+  "supportedMemberPhotoFormats": "صور JPG أو PNG أو WebP",
+  "trainingAndNutrition": "التدريب والتغذية",
+  "trainingExercises": "التمارين",
+  "trainingMuscles": "العضلات",
+  "trainingFoods": "المواد الغذائية",
+  "trainingExercisesSubtitle": "إدارة مكتبة التمارين والمعدات وخطوات الأداء.",
+  "trainingMusclesSubtitle": "إدارة مجموعات العضلات وتصنيفها وربطها بالتمارين.",
+  "trainingFoodsSubtitle": "إدارة الأطعمة والقيم الغذائية لكل حصة.",
+  "trainingAddExercise": "إضافة تمرين",
+  "trainingAddMuscle": "إضافة عضلة",
+  "trainingAddFood": "إضافة مادة غذائية",
+  "trainingEdit": "تعديل",
+  "trainingDelete": "حذف",
+  "trainingDetails": "التفاصيل",
+  "trainingInstructionsAndTips": "التعليمات والإرشادات",
+  "trainingDescriptions": "الوصف",
+  "foodNutritionValues": "القيم الغذائية للحصة",
+  "yes": "نعم",
+  "no": "لا",
+  "trainingRefresh": "تحديث البيانات",
+  "trainingSearch": "بحث في السجلات",
+  "trainingStatusAll": "الكل",
+  "trainingStatusActive": "النشطة",
+  "trainingStatusInactive": "الموقوفة",
+  "trainingStatusArchived": "المؤرشفة",
+  "trainingNoResults": "لا توجد سجلات مطابقة.",
+  "trainingLoadError": "تعذر تحميل البيانات. أعد المحاولة.",
+  "trainingSave": "حفظ",
+  "trainingCancel": "إلغاء",
+  "trainingConfirmDelete": "تأكيد الحذف",
+  "trainingDeletePrompt": "هل تريد حذف هذا السجل؟",
+  "trainingCreated": "تمت الإضافة بنجاح.",
+  "trainingUpdated": "تم حفظ التعديلات.",
+  "trainingDeleted": "تم الحذف.",
+  "trainingArchived": "السجل مرتبط بتمارين، لذا تم إيقافه وأرشفته للحفاظ على البيانات.",
+  "trainingArabicName": "الاسم بالعربية",
+  "trainingEnglishName": "الاسم بالإنجليزية",
+  "trainingCategory": "التصنيف",
+  "trainingBodyPart": "المنطقة",
+  "trainingDescriptionArabic": "الوصف بالعربية",
+  "trainingDescriptionEnglish": "الوصف بالإنجليزية",
+  "trainingIcon": "اسم الأيقونة",
+  "trainingEquipment": "المعدات",
+  "trainingDifficulty": "المستوى",
+  "trainingMovementPattern": "نمط الحركة",
+  "trainingTargetMuscle": "العضلة المستهدفة",
+  "trainingNoMuscle": "بدون عضلة محددة",
+  "trainingArchivedTargetMuscle": "العضلة المرتبطة الحالية غير نشطة أو غير متاحة",
+  "trainingSecondaryMuscles": "العضلات المساعدة (JSON)",
+  "trainingInstructionsArabic": "خطوات الأداء بالعربية (JSON)",
+  "trainingInstructionsEnglish": "خطوات الأداء بالإنجليزية (JSON)",
+  "trainingTipsArabic": "نصائح بالعربية (JSON)",
+  "trainingTipsEnglish": "نصائح بالإنجليزية (JSON)",
+  "trainingMistakesArabic": "الأخطاء الشائعة بالعربية (JSON)",
+  "trainingMistakesEnglish": "الأخطاء الشائعة بالإنجليزية (JSON)",
+  "trainingSetsRange": "مجموعات مقترحة",
+  "trainingRepsRange": "تكرارات مقترحة",
+  "trainingRestSeconds": "الراحة بالثواني",
+  "trainingTempo": "إيقاع التمرين",
+  "trainingVideoUrl": "رابط فيديو",
+  "trainingHighImpact": "تمرين عالي التأثير",
+  "foodServingSize": "حجم الحصة",
+  "foodServingUnit": "وحدة الحصة",
+  "foodCalories": "السعرات الحرارية",
+  "foodProtein": "البروتين (جم)",
+  "foodCarbs": "الكربوهيدرات (جم)",
+  "foodFat": "الدهون (جم)",
+  "foodFiber": "الألياف (جم)",
+  "foodSugar": "السكر (جم)",
+  "foodSodium": "الصوديوم (ملجم)",
+  "foodCategory": "نوع الغذاء",
+  "trainingRecordCount": "عدد السجلات",
+  "trainingImageLibrary": "مكتبة الصور",
+  "trainingImageLibrarySubtitle": "صور موحدة قابلة لإعادة الاستخدام في المكتبات التدريبية والغذائية.",
+  "trainingImageUpload": "رفع صورة",
+  "trainingImageSearch": "بحث في مكتبة الصور",
+  "trainingImageNameAr": "اسم الصورة بالعربية",
+  "trainingImageNameEn": "اسم الصورة بالإنجليزية",
+  "trainingImageChoose": "اختيار صورة",
+  "trainingImageSelect": "استخدام الصورة",
+  "trainingImagePreview": "معاينة",
+  "trainingImageNoResults": "لا توجد صور في المكتبة بعد.",
+  "trainingImageNoAssigned": "لم تُربط صورة بهذا العنصر بعد.",
+  "trainingImageUsedCount": "مرتبطة بـ {count} عناصر",
+  "trainingImageUnused": "غير مستخدمة",
+  "trainingImageDeleteUnused": "حذف الصورة غير المستخدمة",
+  "trainingImageDeleteConfirm": "حذف هذه الصورة نهائيًا من مكتبة الصور؟",
+  "trainingImageRequiredMuscle": "أضف صورة توضح موضع العضلة قبل الحفظ.",
+  "trainingImageRequiredExercise": "أضف صورة البداية وصورة النهاية للتمرين.",
+  "trainingImageRequiredFood": "أضف صورة أساسية للمادة الغذائية.",
+  "trainingImageMap": "موضع العضلة",
+  "trainingImageStart": "وضعية البداية",
+  "trainingImageEnd": "وضعية النهاية",
+  "trainingImageCover": "الصورة الأساسية",
+  "trainingImageGallery": "صور إضافية",
+  "trainingImageRemove": "إزالة الصورة من العنصر",
+  "trainingImageUploadError": "تعذر حفظ الصورة. تحقق من الصيغة والمساحة ثم أعد المحاولة.",
+  "trainingImageTooLarge": "الصورة كبيرة جدًا. الحد الأقصى 16 ميجابايت.",
+  "trainingImageUnsupported": "الصيغ المدعومة: JPG وPNG وWebP.",
+  "trainingImageInvalid": "تعذر قراءة الصورة المحددة.",
+  "trainingImageOpenError": "تعذر فتح ملف الصورة.",
+  "trainingImageDimensions": "{width} × {height}",
+  "trainingImageStorageInfo": "تُحفظ الصور محليًا خارج مجلد التطبيق، وتُضغط وتُعاد الاستفادة من النسخة المطابقة تلقائيًا.",
+  "trainingImageSource": "مصدر الصورة",
+  "trainingImageSourceUrl": "رابط المصدر",
+  "trainingImageLicense": "الترخيص",
+  "trainingImageLicenseUrl": "رابط الترخيص",
+  "trainingImageAttribution": "الإسناد أو ملاحظة الاستخدام",
+  "trainingImageCredit": "اسم صاحب الصورة",
+  "trainingImageLicenseUnverified": "مرفوعة من المستخدم · الترخيص غير متحقق",
+  "trainingImageNoLicensedMatch": "لم تُربط صورة مطابقة ومرخّصة للاستخدام التجاري بعد. يحتاج هذا العنصر إلى مراجعة الصور.",
+  "trainingImageCurationReview": "مراجعة الصورة",
+  "trainingImageProvenance": "تفاصيل المصدر والترخيص",
+  "trainingImageSelectSource": "يُحفظ مصدر الصورة وترخيصها مع كل صورة مستوردة إلى المكتبة.",
+  "workoutPlansTitle": "أنظمة التدريب",
+  "nutritionPlansTitle": "الأنظمة الغذائية",
+  "workoutPlansSubtitle": "إنشاء خطط تدريبية محفوظة للأعضاء أو الأشخاص الخارجيين مع سجل الإصدارات.",
+  "nutritionPlansSubtitle": "قارن معادلات الطاقة، وحدد الأهداف، وابنِ الوجبات من مكتبة الأغذية.",
+  "workoutPlansCreate": "إنشاء نظام تدريب",
+  "nutritionPlansCreate": "إنشاء نظام غذائي",
+  "programSearch": "بحث في البرامج",
+  "programAll": "الكل",
+  "programDraft": "مسودة",
+  "programActive": "نشط",
+  "programCompleted": "مكتمل",
+  "programStopped": "موقوف",
+  "programArchive": "أرشفة",
+  "programArchiveConfirm": "سيتم أرشفة البرنامج مع الاحتفاظ بجميع إصداراته.",
+  "programNoPlans": "لا توجد برامج بعد",
+  "programNoPlansHint": "اختر عضوًا أو أنشئ ملف شخص مستقل لبدء الخطة.",
+  "programVersion": "الإصدار",
+  "programUpdated": "آخر تحديث",
+  "programTablePlan": "البرنامج",
+  "programTablePerson": "الشخص",
+  "programTableOverview": "ملخص البرنامج",
+  "programTableActions": "الإجراءات",
+  "programWorkflowStep": "الخطوة {arg0} من {arg1}",
+  "@programWorkflowStep": {
+    "placeholders": {
+      "arg0": {},
+      "arg1": {}
+    }
+  },
+  "programPreviousStep": "السابق",
+  "programNextStep": "التالي",
+  "programPerson": "الشخص المستفيد",
+  "programChooseMember": "اختيار عضو",
+  "programSearchMembers": "ابحث بالاسم أو الهاتف أو رقم العضوية",
+  "programCreateExternal": "إنشاء ملف شخص مستقل",
+  "programExternalName": "اسم الشخص",
+  "programPhone": "رقم الهاتف (اختياري)",
+  "programGender": "الجنس",
+  "programBirthDate": "تاريخ الميلاد",
+  "programMale": "ذكر",
+  "programFemale": "أنثى",
+  "programMemberLink": "مرتبط بعضو",
+  "programExternalOnly": "ملف مستقل؛ لا يتم إنشاء عضوية أو حضور.",
+  "programMetrics": "قياسات الجسم",
+  "programWeight": "الوزن (كجم)",
+  "programHeight": "الطول (سم)",
+  "programBodyFat": "نسبة الدهون (%)",
+  "programLeanMass": "الكتلة الخالية من الدهون (كجم)",
+  "programAddMeasurement": "حفظ قياس بتاريخ اليوم",
+  "programTitle": "اسم البرنامج",
+  "programGoal": "هدف التدريب",
+  "programCustomGoal": "هدف مخصص",
+  "programLevel": "المستوى",
+  "programBeginner": "مبتدئ",
+  "programIntermediate": "متوسط",
+  "programAdvanced": "متقدم",
+  "programStartDate": "تاريخ البداية",
+  "programEndDate": "تاريخ الانتهاء",
+  "programDurationDays": "المدة بالأيام",
+  "programDaysPerWeek": "أيام التدريب أسبوعيًا",
+  "programCoachNotes": "ملاحظات المدرب",
+  "programWeeklySchedule": "الجدول الأسبوعي",
+  "workoutViewFocus": "تركيز",
+  "workoutViewBoard": "لوحة الأيام",
+  "workoutViewWeekly": "الأسبوع",
+  "workoutShowLibrary": "إظهار مكتبة التمارين",
+  "workoutHideLibrary": "إخفاء مكتبة التمارين",
+  "workoutExerciseLibrary": "مكتبة التمارين",
+  "workoutRefreshLibrary": "تحديث المكتبة",
+  "workoutLibraryAll": "الكل",
+  "workoutLibraryFavorites": "المفضلة",
+  "workoutLibraryRecent": "أُضيفت مؤخرًا",
+  "workoutFilterCategory": "التصنيف",
+  "workoutLibraryEmpty": "لا توجد تمارين متاحة في المكتبة.",
+  "workoutExercise": "تمرين",
+  "workoutFavorite": "إضافة إلى المفضلة",
+  "workoutUnconfiguredDays": "أيام غير مهيأة",
+  "workoutConfiguredDays": "يوم مهيأ",
+  "workoutDayUnconfigured": "غير مهيأ",
+  "workoutOpenExerciseLibrary": "اختيار من المكتبة",
+  "workoutDayInstructions": "تعليمات اليوم",
+  "workoutDuplicateExercise": "تكرار التمرين",
+  "workoutMoveTo": "نقل إلى",
+  "workoutAdvancedSets": "تفاصيل المجموعات",
+  "workoutAddSet": "إضافة مجموعة",
+  "workoutSetType": "نوع المجموعة",
+  "workoutWarmupSet": "إحماء",
+  "workoutWorkingSet": "أساسية",
+  "workoutDropSet": "تنازلية",
+  "programConvertRestConfirmTitle": "تحويل اليوم إلى راحة؟",
+  "programConvertRestConfirmBody": "سيؤدي ذلك إلى إزالة تمارين هذا اليوم من الخطة. يمكنك التراجع فورًا من زر التراجع.",
+  "programTemplateName": "اسم القالب",
+  "workoutTemplateSaved": "تم حفظ قالب التدريب.",
+  "workoutReplaceScheduleTitle": "استبدال الجدول الحالي؟",
+  "workoutReplaceScheduleBody": "سيستبدل القالب الأيام الحالية. يمكنك التراجع عن التغيير فورًا.",
+  "workoutPdfIllustrated": "خطة مصورة",
+  "workoutPdfCompact": "خطة مختصرة",
+  "workoutPdfCoach": "نسخة المدرب",
+  "workoutPdfAnalytics": "ملخص التدريب للمدرب",
+  "programAddDay": "إضافة يوم تدريب",
+  "programCopyDay": "نسخ اليوم",
+  "programRestDay": "يوم راحة",
+  "programTrainingDay": "يوم تدريب",
+  "programDayName": "اسم اليوم",
+  "programTargetMuscles": "العضلات المستهدفة",
+  "programChooseMuscles": "اختيار العضلات",
+  "programSearchMuscles": "ابحث عن عضلة",
+  "programNoTargetMuscles": "لم يتم اختيار عضلات مستهدفة",
+  "programNoMuscleResults": "لا توجد عضلات مطابقة للبحث",
+  "programMusclesSelected": "محددة",
+  "programApplySelection": "تطبيق الاختيار",
+  "programClearSearch": "مسح البحث",
+  "programAddExercise": "إضافة تمرين",
+  "programSearchExercises": "ابحث عن تمرين",
+  "programExercises": "التمارين",
+  "programSets": "المجموعات",
+  "programReps": "التكرارات أو المدى",
+  "programTargetWeight": "الوزن المستهدف (كجم)",
+  "programRestSeconds": "الراحة (ثانية)",
+  "programTempo": "سرعة الأداء",
+  "programDurationSeconds": "المدة (ثانية)",
+  "programEquipment": "المعدات",
+  "programInstructions": "طريقة الأداء",
+  "programWarnings": "تحذيرات الأداء",
+  "programReplace": "استبدال",
+  "programRemove": "إزالة",
+  "programReorder": "اسحب لإعادة الترتيب",
+  "programPreview": "معاينة الخطة",
+  "programExerciseCount": "عدد التمارين",
+  "programSetCount": "إجمالي المجموعات",
+  "programTrainingOverlapWarning": "تكرار العضلات المستهدفة خلال الأسبوع؛ راجع توزيع الاستشفاء.",
+  "programNoOverlapWarning": "لا يوجد تكرار للعضلات المستهدفة",
+  "programSaveDraft": "حفظ كمسودة",
+  "programSaveActive": "حفظ وتفعيل",
+  "programSave": "حفظ",
+  "programCancel": "إلغاء",
+  "programCopy": "نسخ البرنامج",
+  "programCopyTitle": "اسم النسخة الجديدة",
+  "programSaveTemplate": "حفظ كقالب",
+  "programApplyTemplate": "استخدام قالب",
+  "programNoTemplates": "لا توجد قوالب محفوظة",
+  "programHistory": "سجل الإصدارات",
+  "programSaveSuccess": "تم حفظ البرنامج وإضافة إصدار جديد.",
+  "programSaveFailed": "تعذر حفظ البرنامج. راجع الحقول والصلاحيات ثم أعد المحاولة.",
+  "programSaved": "تم حفظ التعديلات",
+  "programEdit": "تعديل / إصدار جديد",
+  "programPrint": "معاينة وطباعة PDF",
+  "programPrintNotAllowed": "لا تملك صلاحية طباعة البرامج.",
+  "nutritionProfile": "ملف القياسات",
+  "nutritionEquations": "مقارنة معادلات الطاقة",
+  "nutritionCompare": "المقارنة بين القوانين",
+  "nutritionMethod": "القانون المعتمد",
+  "nutritionMifflin": "Mifflin-St Jeor",
+  "nutritionHarris": "Revised Harris-Benedict",
+  "nutritionKatch": "Katch-McArdle",
+  "nutritionCunningham": "Cunningham RMR",
+  "nutritionRequires": "يتطلب",
+  "nutritionBmr": "معدل الأيض الأساسي BMR",
+  "nutritionRmr": "معدل الأيض أثناء الراحة RMR",
+  "nutritionTdee": "الاحتياج اليومي TDEE",
+  "nutritionActivity": "مستوى النشاط",
+  "nutritionActivitySedentary": "خامل أو قليل الحركة",
+  "nutritionActivityLight": "نشاط خفيف",
+  "nutritionActivityModerate": "نشاط متوسط",
+  "nutritionActivityHigh": "نشاط مرتفع",
+  "nutritionActivityVeryHigh": "نشاط مرتفع جدًا",
+  "nutritionFactor": "معامل النشاط",
+  "nutritionGoal": "الهدف الغذائي",
+  "nutritionFatLoss": "خسارة الدهون",
+  "nutritionMaintenance": "تثبيت الوزن",
+  "nutritionWeightGain": "زيادة الوزن",
+  "nutritionMuscleGain": "زيادة الكتلة العضلية",
+  "nutritionCustomGoal": "هدف مخصص",
+  "nutritionAdjustment": "العجز / الفائض (سعرة يوميًا)",
+  "nutritionAdjustmentPercent": "نسبة التعديل من TDEE",
+  "nutritionTargetCalories": "السعرات المستهدفة يوميًا",
+  "nutritionMacros": "توزيع المغذيات الكبرى",
+  "nutritionMacroModePercent": "النسب المئوية",
+  "nutritionMacroModeGrams": "الجرامات",
+  "nutritionProtein": "البروتين",
+  "nutritionCarbs": "الكربوهيدرات",
+  "nutritionFat": "الدهون",
+  "nutritionMacroTarget": "المستهدف",
+  "nutritionMacroActual": "داخل الوجبات",
+  "nutritionMacroDifference": "الفرق عن السعرات المستهدفة",
+  "nutritionCaloriesTarget": "السعرات المستهدفة",
+  "nutritionMealPlan": "جدول الوجبات",
+  "nutritionMealAdd": "إضافة وجبة",
+  "nutritionMealName": "اسم الوجبة",
+  "nutritionFoodAdd": "إضافة مادة غذائية",
+  "nutritionFoodSearch": "ابحث في مكتبة الأغذية",
+  "nutritionFoodQuantity": "الكمية",
+  "nutritionFoodUnit": "وحدة القياس",
+  "nutritionServing": "حصة",
+  "nutritionPerServing": "القيم حسب الحصة المسجلة",
+  "nutritionMissingNutrition": "القيم الغذائية ناقصة في المكتبة؛ لن تُخمّن القيم غير المتاحة.",
+  "nutritionFoodPreview": "معاينة المادة الغذائية",
+  "nutritionMealTotals": "إجمالي الوجبة",
+  "nutritionDayTotals": "إجمالي اليوم",
+  "nutritionCalculatorUnavailable": "المعادلة غير متاحة؛ أدخل القياسات المطلوبة أولًا.",
+  "nutritionSelectMethod": "اختر قانونًا واحدًا لاعتماده",
+  "nutritionMacroPercentWarning": "يجب أن تساوي النسب 100٪ لاكتمال التوزيع.",
+  "nutritionMacroCalorieWarning": "سعرات المغذيات لا تطابق الهدف؛ راجع التوزيع.",
+  "nutritionExtremeAdjustment": "التعديل كبير نسبيًا؛ راجعه قبل اعتماد الخطة.",
+  "nutritionMethodSnapshotNotice": "يحفظ الإصدار قياساته وقانونه ونتائجه؛ لا تغير القياسات اللاحقة البرامج السابقة.",
+  "nutritionSavePlan": "حفظ النظام الغذائي",
+  "programPdfTitle": "طباعة البرنامج",
+  "programPdfSubject": "بيانات الشخص",
+  "programPdfCoach": "المدرب المسؤول",
+  "programPdfSections": "الأقسام المطلوبة",
+  "programPdfA4": "حجم الصفحة A4",
+  "programPdfPortrait": "عمودي",
+  "programPdfLandscape": "أفقي",
+  "programPdfIncludeImages": "إرفاق صور التمارين والأطعمة (قد يزيد عدد الصفحات)",
+  "programPdfPreview": "معاينة PDF",
+  "programPdfSave": "حفظ PDF",
+  "programPdfPrint": "طباعة",
+  "programPdfSchedule": "الجدول التدريبي",
+  "programPdfCalculations": "حسابات الطاقة والمغذيات",
+  "programPdfMeals": "الوجبات والأطعمة",
+  "programPdfMetric": "المؤشر",
+  "programPdfMealFood": "الوجبة / المادة الغذائية",
+  "programPdfCalories": "السعرات",
+  "programPdfSetsReps": "المجموعات / التكرارات",
+  "programPdfTempoNotes": "سرعة الأداء / ملاحظات",
+  "programPdfMeasurements": "القياسات المستخدمة",
+  "nutritionGoalCustom": "هدف مخصص",
+  "programNoMemberPermission": "لا تملك صلاحية استعراض الأعضاء لاختيار عضو.",
+  "programNoCatalogPermission": "تحتاج صلاحية عرض مكتبة التمارين والأغذية لاستخدامها في الخطط.",
+  "programPlanDetails": "تفاصيل الخطة",
+  "programRestDuration": "إحماء / كارديو (دقائق)",
+  "programNoMeasurements": "لا توجد قياسات حديثة؛ أضف قياسًا قبل حساب الطاقة.",
+  "programCurrentMeasurement": "أحدث قياس",
+  "programDateRange": "بداية ونهاية الخطة",
+  "programMonday": "الاثنين",
+  "programTuesday": "الثلاثاء",
+  "programWednesday": "الأربعاء",
+  "programThursday": "الخميس",
+  "programFriday": "الجمعة",
+  "programSaturday": "السبت",
+  "programSunday": "الأحد",
+  "programGoalHypertrophy": "تضخيم",
+  "programGoalStrength": "زيادة القوة",
+  "programGoalFatLoss": "تخسيس",
+  "programGoalFitness": "لياقة عامة",
+  "programGoalEndurance": "تحسين التحمل",
+  "programGoalCustom": "هدف مخصص",
+  "programTabProfile": "الشخص والبرنامج",
+  "programTabSchedule": "الجدول",
+  "programTabCalculator": "الحسابات",
+  "programTabMeals": "الوجبات",
+  "programTabPreview": "المعاينة",
+  "programClear": "مسح",
+  "programLoadLatestMeasurement": "استخدام أحدث قياس",
+  "programNoExercises": "لا توجد تمارين في هذا اليوم",
+  "programDayAdded": "تمت إضافة اليوم",
+  "programPersonRequired": "اختر عضوًا أو أنشئ ملفًا مستقلًا أولًا.",
+  "programTitleRequired": "اسم البرنامج مطلوب.",
+  "programMeasurementSaved": "تم حفظ القياس كسجل جديد.",
+  "programProfileSaved": "تم حفظ بيانات الملف.",
+  "programTemplateName": "اسم القالب",
+  "programApplyTemplatePrompt": "اختر قالبًا لتطبيقه على هذا الشخص.",
+  "programVersionCreated": "حُفظ إصدار جديد مع الاحتفاظ بالسابق.",
+  "programPersonSearchPermission": "عرض الأعضاء غير متاح لحسابك. يمكنك إنشاء ملف شخص مستقل.",
+  "nutritionAge": "العمر (سنة)",
+  "nutritionActivityFactorCustom": "معامل النشاط",
+  "nutritionMeasuredAt": "تاريخ القياس",
+  "nutritionMeasurementSource": "مصدر القياس",
+  "nutritionMacroPercentProtein": "البروتين ٪",
+  "nutritionMacroPercentCarbs": "الكربوهيدرات ٪",
+  "nutritionMacroPercentFat": "الدهون ٪",
+  "nutritionMacroGramsProtein": "البروتين (جم)",
+  "nutritionMacroGramsCarbs": "الكربوهيدرات (جم)",
+  "nutritionMacroGramsFat": "الدهون (جم)",
+  "nutritionMacroMismatchConfirm": "المجموع لا يطابق هدف السعرات. هل تريد الحفظ بعد المراجعة؟",
+  "nutritionFoodIncompleteWarning": "لا توجد بيانات غذائية كاملة لهذا العنصر؛ ستظهر الخانات الناقصة دون تقدير.",
+  "nutritionNoMealItems": "أضف عناصر من مكتبة الأغذية لاحتساب القيم.",
+  "programStatusChanged": "تم تحديث حالة البرنامج.",
+  "programArchiveSuccess": "تمت أرشفة البرنامج مع الاحتفاظ بالسجل.",
+  "programCopySuccessful": "تم فتح نسخة جديدة من البرنامج.",
+  "programProgramNotFound": "تعذر العثور على البرنامج المطلوب.",
+  "programStatus": "حالة البرنامج",
+  "nutritionPlanEndDate": "تاريخ انتهاء الخطة",
+  "nutritionFactorInvalid": "معامل النشاط يجب أن يكون بين 1 و3.",
+  "nutritionMacroFieldsRequired": "أدخل توزيع المغذيات لعرض الحسابات وحفظ الخطة.",
+  "programWeekFull": "تمت إضافة أيام الأسبوع السبعة بالفعل.",
+  "programWarmupMinutes": "الإحماء بالدقائق",
+  "programCardioMinutes": "الكارديو بالدقائق",
+  "programDayActions": "إجراءات اليوم",
+  "programExerciseActions": "إجراءات التمرين",
+  "nutritionFoodUnitGrams": "جرام",
+  "nutritionMealActions": "إجراءات الوجبة",
+  "programChangePerson": "تغيير الشخص",
+  "programSelectValue": "اختر",
+  "programOptional": "اختياري",
+  "programTemplateSaved": "تم حفظ القالب.",
+  "nutritionMealBreakfast": "الإفطار",
+  "nutritionMealSnack": "وجبة خفيفة",
+  "nutritionMealLunch": "الغداء",
+  "nutritionMealPreWorkout": "قبل التمرين",
+  "nutritionMealPostWorkout": "بعد التمرين",
+  "nutritionMealDinner": "العشاء",
+  "programDiscardChanges": "لديك تعديلات غير محفوظة. هل تريد تجاهلها؟",
+  "programBackToEditing": "العودة للتعديل",
+  "programDiscard": "تجاهل التعديلات",
+  "programPdfStartPosition": "وضع البداية",
+  "programPdfEndPosition": "وضع النهاية",
+  "programPdfSaved": "تم حفظ ملف PDF",
+  "programSaveProfile": "حفظ بيانات الشخص",
+  "programValidationFailed": "راجع الحقول المطلوبة قبل الحفظ.",
+  "nutritionRemaining": "المتبقي",
+  "nutritionEquationFormula": "صيغة المعادلة",
+  "nutritionValueSubstitution": "التعويض بالقيم المدخلة",
+  "nutritionEquationSelected": "المعادلة المعتمدة",
+  "storeSectionTitle": "المتجر",
+  "nutritionLeanMassRequirement": "الكتلة الخالية من الدهون، أو الوزن مع نسبة الدهون",
+  "nutritionLeanMassDerived": "حساب الكتلة الخالية من الدهون",
+  "programWorkoutGoalHint": "اختر الهدف الأساسي الذي ستُبنى عليه الخطة. يمكنك تغيير الاختيار عند إعداد إصدار جديد.",
+  "programAddRestDay": "إضافة يوم راحة",
+  "programCopySelectedDay": "نسخ اليوم المحدد",
+  "programDeleteDay": "حذف اليوم من الخطة",
+  "programScheduleEmptyHint": "ابدأ بإضافة أيام التدريب والراحة، ثم اختر يومًا لإضافة التمارين وتفاصيله.",
+  "programScheduledDays": "الأيام المجدولة",
+  "programRestDayHint": "هذا اليوم مخصص للراحة؛ لن تُضاف إليه تمارين أو مجموعات.",
+  "nutritionPersonalDetails": "بيانات الشخص",
+  "nutritionPersonalDetailsHint": "الجنس وتاريخ الميلاد من ملف الشخص. راجع العمر قبل الحساب إذا لم يتوفر تاريخ الميلاد.",
+  "nutritionBodyMeasurements": "قياسات الجسم المستخدمة",
+  "nutritionBodyMeasurementsHint": "أدخل أحدث قياس موثوق. حفظ القياس يضيف سجلًا بتاريخ اليوم ويحافظ على القياسات السابقة.",
+  "nutritionCompareHint": "انقر على بطاقة معادلة متاحة لاعتمادها. افتح تفاصيل المعادلة لمراجعة الصيغة والتعويض بالقيم.",
+  "nutritionEquationDetails": "تفاصيل المعادلة",
+  "nutritionMacroEnergyHint": "الحساب يستخدم 4 سعرات لكل جرام بروتين أو كربوهيدرات، و9 سعرات لكل جرام دهون.",
+  "nutritionMealCopy": "نسخ آخر وجبة",
+  "programHardDelete": "حذف نهائي للخطة",
+  "programHardDeleteConfirm": "سيؤدي هذا الإجراء إلى حذف الخطة نهائيًا مع جميع إصداراتها وجداولها وتمارينها أو وجباتها. لا يمكن التراجع عن الحذف.",
+  "programHardDeleteSuccess": "تم حذف الخطة وإصداراتها نهائيًا.",
+  "permissionHardDelete": "الحذف النهائي",
+  "nutritionCaloriesLimitReached": "تم بلوغ حد السعرات المستهدف. لن تتم إضافة سعرات أخرى.",
+  "nutritionFoodCaloriesRequired": "لا يمكن ضبط السعرات دون بيانات غذائية كاملة للطعام.",
+  "nutritionCaloriesWouldExceed": "ستتجاوز هذه الكمية السعرات المستهدفة. قلّل الكمية أو اختر طعامًا آخر.",
+  "dashboardTodaySnapshot": "ملخص اليوم",
+  "programUndo": "تراجع",
+  "programRedo": "إعادة",
+  "programCollapse": "طي",
+  "programExpand": "توسيع",
+  "programDecrease": "تقليل الكمية",
+  "programIncrease": "زيادة الكمية",
+  "programRetry": "إعادة المحاولة",
+  "programFoodCount": "الأطعمة",
+  "nutritionMealCount": "الوجبات",
+  "nutritionFocusMode": "تركيز",
+  "nutritionAllMealsMode": "كل الوجبات",
+  "nutritionCompactMode": "نظرة مختصرة",
+  "nutritionLibraryTitle": "مكتبة الأغذية",
+  "nutritionLibrarySearch": "ابحث عن غذاء",
+  "nutritionFavorites": "المفضلة",
+  "nutritionRecent": "الأخيرة",
+  "nutritionFrequent": "الأكثر استخدامًا",
+  "nutritionDuplicateFood": "تكرار عنصر الطعام",
+  "nutritionNoFrequentFoods": "ستظهر هنا الأطعمة المستخدمة أكثر من مرة في هذه الخطة.",
+  "programMoveUp": "تحريك لأعلى",
+  "programMoveDown": "تحريك لأسفل",
+  "nutritionFoodBatchAdd": "إضافة المحدد",
+  "nutritionNoFavorites": "لا توجد أطعمة مفضلة بعد.",
+  "nutritionNoRecentFoods": "ستظهر هنا الأطعمة التي تستخدمها.",
+  "nutritionLibraryEmpty": "لا توجد أطعمة مطابقة للبحث.",
+  "nutritionLibraryLoadError": "تعذر تحميل مكتبة الأغذية.",
+  "nutritionAddFavorite": "إضافة إلى المفضلة",
+  "nutritionRemoveFavorite": "إزالة من المفضلة",
+  "nutritionMealTiming": "موعد الوجبة",
+  "nutritionMealAddAbove": "إضافة وجبة قبلها",
+  "nutritionMealAddBelow": "إضافة وجبة بعدها",
+  "nutritionMealClear": "مسح مكونات الوجبة",
+  "nutritionMealMerge": "دمج في وجبة أخرى",
+  "nutritionMealTemplateSave": "حفظ كقالب وجبة",
+  "nutritionMealTemplateInsert": "إدراج قالب وجبة",
+  "nutritionMealTemplateSaved": "تم حفظ قالب الوجبة.",
+  "nutritionMealDeletedUndo": "حُذفت الوجبة. يمكنك التراجع عن العملية.",
+  "nutritionMealClearedUndo": "تم مسح مكونات الوجبة. يمكنك التراجع عن العملية.",
+  "nutritionFoodDeletedUndo": "تم حذف الطعام. يمكنك التراجع عن العملية.",
+  "nutritionNoMealsYet": "لا توجد وجبات في هذا النظام حتى الآن.",
+  "nutritionCreateFirstMeal": "أضف وجبة لبدء إعداد الخطة اليومية.",
+  "nutritionEmptyMealHint": "أضف أطعمة من المكتبة أو اسحبها إلى هنا.",
+  "nutritionMealEditor": "محرر الوجبة",
+  "nutritionSelectedItems": "العناصر المحددة",
+  "nutritionMoveSelected": "نقل المحدد إلى",
+  "nutritionFoodAlternative": "بديل",
+  "nutritionFoodAlternativeAdd": "اختيار كبديل",
+  "nutritionCancelAlternative": "إلغاء اختيار البديل",
+  "nutritionFoodActions": "إجراءات الطعام",
+  "nutritionFoodMoveTo": "نقل إلى",
+  "nutritionFoodCopyTo": "نسخ إلى",
+  "nutritionExpandAll": "توسيع كل الوجبات",
+  "nutritionCollapseAll": "طي كل الوجبات",
+  "nutritionClientPlan": "الخطة الغذائية للمتدرب",
+  "nutritionProfessionalReport": "التقرير الغذائي للمدرب",
+  "nutritionPlanNoMeals": "لا توجد أطعمة مضافة إلى هذا النظام.",
+  "nutritionDraftNoMeals": "مسودة — لم يكتمل جدول الوجبات",
+  "nutritionIncompleteDraft": "هذا النظام غير مكتمل ومحفوظ كمسودة.",
+  "nutritionPlanReview": "مراجعة النظام",
+  "nutritionReviewChecklist": "قائمة المراجعة",
+  "nutritionChecklistPerson": "تم اختيار المستفيد",
+  "nutritionChecklistDetails": "اكتملت تفاصيل النظام",
+  "nutritionChecklistCalculation": "تم اختيار طريقة الحساب",
+  "nutritionChecklistMeals": "تمت إضافة طعام واحد على الأقل",
+  "nutritionVariance": "الفرق",
+  "nutritionTargetVersusActual": "المستهدف مقارنة بإجمالي الوجبات",
+  "nutritionPdfPreview": "معاينة PDF",
+  "nutritionEditStep": "تعديل هذه الخطوة",
+  "nutritionPlanSavedSnapshot": "يعرض هذا التقرير لقطة الإصدار المحفوظ المحدد.",
+  "nutritionMealTemplates": "قوالب الوجبات",
+  "nutritionMealTemplateInserted": "تمت إضافة نسخة من قالب الوجبة.",
+  "nutritionHideLibrary": "إخفاء مكتبة الطعام",
+  "nutritionShowLibrary": "إظهار مكتبة الطعام",
+  "nutritionHideMealNavigation": "إخفاء قائمة الوجبات",
+  "nutritionShowMealNavigation": "إظهار قائمة الوجبات",
+  "nutritionRestoreLibraryWidth": "استعادة عرض مكتبة الطعام",
+  "nutritionExpandLibrary": "توسيع مكتبة الطعام",
+  "nutritionRestoreWorkspaceLayout": "استعادة توزيع اللوحات الافتراضي",
+  "nutritionLibraryGridView": "عرض شبكي",
+  "nutritionLibraryListView": "عرض قائمة",
+  "workoutClearDay": "إفراغ اليوم التدريبي",
+  "workoutEditStep": "تعديل هذه الخطوة",
+  "programConfiguredDays": "الأيام المعدة",
+  "programDuplicateExercise": "تكرار التمرين",
+  "programMoveTo": "نقل إلى",
+  "programUnconfiguredDays": "الأيام غير المعدة",
+  "workoutEmptyTrainingDays": "أيام تدريب بلا تمارين",
+  "workoutFrequencyMismatch": "عدد أيام التدريب المعدة لا يطابق التكرار المخطط",
+  "workoutReviewChecklist": "مراجعة الخطة قبل النشر",
+  "workoutWarningsDoNotBlock": "تنبيهات للمراجعة؛ لا تمنع الحفظ",
+  "workoutPlannedDays": "أيام التدريب المخططة",
+  "nutritionLibraryFilters": "فلاتر الأغذية"
+}

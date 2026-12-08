@@ -1,0 +1,180 @@
+{
+  "release": {
+    "name": "Logic Fit",
+    "version": "1.0.47+20261128",
+    "date": "2026-11-28",
+    "stable_executable": "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\TOP-GYM\\TOP-GYM.exe",
+    "installed": true,
+    "product_version_verified": "1.0.47+20261128",
+    "exe_sha256": "6C394F54A2635B844D09E333F653E308870314F7E0586A0F250CC1A1A7ABC9D4",
+    "app_so_sha256": "54A33844B2EAE43555C7251E2CFA84378BFD89EE5140D31B9582B03FA80FB7BB",
+    "build_files_matched": 25,
+    "extra_stable_files_preserved": 5,
+    "startup_check": {
+      "result": "pass",
+      "window_title": "Logic Fit",
+      "normal_close": true,
+      "exit_code": 0
+    }
+  },
+  "rollback": {
+    "path": "dist\\.rollback\\TOP-GYM-before-1.0.47-image-coverage-20261128-163209",
+    "files": 30,
+    "sha256_verified": true,
+    "exe_sha256": "6C394F54A2635B844D09E333F653E308870314F7E0586A0F250CC1A1A7ABC9D4"
+  },
+  "image_coverage": {
+    "before": {
+      "muscles": "297/297",
+      "exercises": "1080/1138",
+      "foods": "298/367"
+    },
+    "after": {
+      "muscles": "297/297",
+      "exercises": "1138/1138",
+      "foods": "367/367"
+    },
+    "added_original_artworks": {
+      "exercise_start_end_images": 116,
+      "food_images": 69,
+      "total": 185,
+      "unique_sha256": 185
+    },
+    "exercise_notes": {
+      "movement_start_end_pairs": 55,
+      "isometric_setup_hold_pairs": 3,
+      "isometric_has_no_joint_rom_note": true
+    },
+    "total_media_files": 2555,
+    "provenance_rows": 2555,
+    "catalog_links": 2921,
+    "missing_files": 0,
+    "hash_mismatches": 0,
+    "unpictured_records": 0,
+    "source": "Logic Fit original training vector artwork",
+    "external_images_used_for_additions": 0,
+    "display_caveat": "Original schematic illustrations, not photographs; not medically or coach reviewed."
+  },
+  "source_review": {
+    "restrain_food_database": {
+      "reviewed": true,
+      "published_image_count": 4286,
+      "license_model": "Individual Creative Commons license per image",
+      "local_archive": "Incomplete; excluded from import",
+      "url": "https://osf.io/7gcsk/"
+    },
+    "wger_exercise_candidates": {
+      "reviewed": true,
+      "used": false,
+      "reason": "No exact verified match for remaining target movements/equipment and complete start/end pairs."
+    }
+  },
+  "database": {
+    "path": "%TEMP%\\top-gym-alpha\\top_gym_alpha.sqlite",
+    "schema_version_before_after": [
+      17,
+      17
+    ],
+    "migration": "none",
+    "integrity": "ok",
+    "foreign_key_issues": 0,
+    "preexisting_media_rows_preserved_exactly": {
+      "training_media_files": 2370,
+      "training_media_provenance": 2370,
+      "training_muscle_media": 297,
+      "training_exercise_media": 2141,
+      "training_food_media": 298
+    },
+    "business_records_unchanged": true,
+    "financial_minor_totals_unchanged": true,
+    "audit_rows_before_after": [
+      4385,
+      4697
+    ],
+    "new_media_and_catalog_audit_events": 312,
+    "backup": {
+      "path": "%TEMP%\\top-gym-alpha\\backups\\top_gym_alpha.before_training_media_v17_20261128-163002.sqlite",
+      "sha256": "319a33db1c9836cee6a139bb223f62b103dcf5bb93a959e5719ccf5559991220",
+      "verified": true
+    },
+    "outbox": {
+      "rows": 110,
+      "pending": 110,
+      "ordered_digest_before_after": "3f8abc7dfccca5dc8ad3a47c232827e9cc6d7c3df0b147360434e84b749829a4",
+      "unchanged": true
+    }
+  },
+  "checks": {
+    "dart_format": {
+      "result": "pass",
+      "changed_files": 0,
+      "elapsed_seconds": 0.05
+    },
+    "flutter_analyze_no_pub": {
+      "result": "pass",
+      "issues": 0,
+      "elapsed_seconds": 9.2
+    },
+    "training_media_import_integration_test": {
+      "isolated_copy": {
+        "result": "pass",
+        "tests_passed": 1,
+        "elapsed_seconds": 13.2
+      },
+      "real_database_after_backup": {
+        "result": "pass",
+        "tests_passed": 1,
+        "elapsed_seconds": 13.3
+      }
+    },
+    "coverage_audit_verify_hashes": {
+      "result": "pass",
+      "elapsed_seconds": 1.7
+    },
+    "sqlite_safety_comparison": {
+      "result": "pass",
+      "elapsed_seconds": 1.4
+    },
+    "flutter_windows_release_build": {
+      "result": "pass",
+      "elapsed_seconds": 11.1,
+      "command": "flutter build windows --release --no-pub --dart-define=TOP_GYM_ALPHA=true"
+    },
+    "stable_path_install": {
+      "result": "pass",
+      "elapsed_seconds": 1.4
+    },
+    "startup_and_normal_close": {
+      "result": "pass",
+      "elapsed_seconds": 1.1
+    },
+    "training_catalog_details_widget_test": {
+      "result": "pass",
+      "test": "details show linked images for muscles, exercises and foods",
+      "tests_passed": 1,
+      "elapsed_seconds": 6
+    },
+    "combined_catalog_media_widget_suite": {
+      "result": "incomplete_interrupted",
+      "progress_before_interrupt": "6 tests completed; the final multi-size responsive catalog widget test had started",
+      "elapsed_seconds": "more than 60; exact wall time not captured",
+      "reason": "No further progress output; test process was interrupted. No assertion failure was emitted."
+    }
+  },
+  "cloud": {
+    "supabase_production_touched": false,
+    "sync_enabled_or_started": false,
+    "outbox_replayed_or_acknowledged": false
+  },
+  "timing_notes": {
+    "source_audit_and_asset_curation": "Elapsed time not measured on this continuation; work resumed from an in-progress audit.",
+    "illustration_authoring": "Elapsed time not separately measured.",
+    "final_svg_rasterization": "Approximately 15.5 seconds based on recorded command wait intervals.",
+    "measured_values_are_command_wall_times": true
+  },
+  "limitations": [
+    "The new exercise and food art is original schematic vector work rather than photography; the UI metadata discloses this.",
+    "Three isometric exercises show setup and hold, not a range-of-motion sequence, because those exercises have no joint movement.",
+    "The broad catalog/media widget command did not finish: six tests completed, then its final multi-size responsive screen test stalled without output and was interrupted. The linked-image details widget test passed separately; responsive acceptance at 1366/1024/600 remains unverified by this run."
+  ]
+}

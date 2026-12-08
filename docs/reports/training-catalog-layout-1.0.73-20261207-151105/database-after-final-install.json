@@ -1,0 +1,260 @@
+{
+  "path": "C:\\Users\\B-SMART\\AppData\\Local\\Temp\\top-gym-alpha\\top_gym_alpha.sqlite",
+  "integrity": "ok",
+  "foreignKeyViolations": 0,
+  "schemaVersion": 18,
+  "tableCount": 62,
+  "tables": {
+    "app_settings": {
+      "count": 23,
+      "sha256": "d61459b35ba093ea5917b50d2c34dbe0d33dc381d3f6def5125aae04cef401f4"
+    },
+    "attendance_override_reasons": {
+      "count": 3,
+      "sha256": "40e105d011bff9276ffb6e524fb0783bf389d7cac1bd1818ea0d12874514dbf6"
+    },
+    "attendance_visits": {
+      "count": 435,
+      "sha256": "346c50702d1c650ade0b198c2a92309930921a406456a3ad96bc560f8fe6dece"
+    },
+    "audit_logs": {
+      "count": 4843,
+      "sha256": "e782871413f36ee204b5b23b79fb4d40a62e47a51c2ade089b34e46e1c565d16"
+    },
+    "branch_sections": {
+      "count": 6,
+      "sha256": "9f4793bec7ea8b03992292e7b2c6fff4dbc050998f7e1eee391f4c4a1d1d43b1"
+    },
+    "branches": {
+      "count": 2,
+      "sha256": "3bdb510a6e2438f1f8c57f47e7ad5bc3471cf715c3baf016f0eb2a6c116050a3"
+    },
+    "expenses": {
+      "count": 2,
+      "sha256": "5efc4e67cc3d18705c6760f44a9703e739a76c82123cb39b22e4aa8119fa4fac"
+    },
+    "financial_adjustments": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "legacy_import_batches": {
+      "count": 1,
+      "sha256": "7bac725ba0fa3897a478637385bcb09bc7b1fadd95463867bb5e9ed6aca30281"
+    },
+    "legacy_import_mappings": {
+      "count": 2921,
+      "sha256": "02c9e65b3a4111a2adabf6f3a63f7761565ed2e4a10ef1a648e2ccd745bbf9ed"
+    },
+    "local_staff_accounts": {
+      "count": 2,
+      "sha256": "5e5e8c5f655104baa99f0c3114bb80497d34c214688a86cf1e465bd659543778"
+    },
+    "member_photos": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "members": {
+      "count": 206,
+      "sha256": "b25fb8ddc03f4c49d7cc72203cf419cb723ee578ed01ae9b5f9ffc7599e21f73"
+    },
+    "membership_freezes": {
+      "count": 3,
+      "sha256": "87274b8686196bef3b318d814db7104e543d98768d16d4b4975806f03e079667"
+    },
+    "membership_plans": {
+      "count": 2,
+      "sha256": "5dd5b99d2ebd53d87b6f7bcf9a9dfc2baf17594d5889fa6c4bee3457646c930a"
+    },
+    "membership_types": {
+      "count": 6,
+      "sha256": "64bf67b719e3d63e5d8d4a6c6f65a4db058e626cd440648353b09be62e149688"
+    },
+    "nutrition_plan_items": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "nutrition_plan_meals": {
+      "count": 1,
+      "sha256": "555e48ac2878e4301a5997ae536b024735d5bf91b916a55f96a086a7c278448b"
+    },
+    "nutrition_plan_versions": {
+      "count": 1,
+      "sha256": "5b3d434f1be1c9d37b3d41497c589b785cbbea9d6c4597a7242308fb2efc2c10"
+    },
+    "nutrition_plans": {
+      "count": 1,
+      "sha256": "d55a0060a60d6bfe50ed56043ef0a052cbe78c407cbf7301efaa050311cca414"
+    },
+    "payments": {
+      "count": 252,
+      "sha256": "2decbc4cb574b9e3a066d974d956f7a38f733e029bc533e0be319458d118913a"
+    },
+    "plan_prices": {
+      "count": 12,
+      "sha256": "a840b176d2b7f2436cbb59170d2f8c3d2d1b3f641b29ea5fb62e1d72c61a1bb6"
+    },
+    "program_measurements": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "program_people": {
+      "count": 14,
+      "sha256": "8442bac571e515e3ead0a3dcd04643794a0f0bc3228865fcf57ef233e99dae9c"
+    },
+    "program_templates": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "refunds": {
+      "count": 3,
+      "sha256": "29227cdd8350b126295ab44b6f370b57833e64d28bb6c3aa56c805bc31bda9b5"
+    },
+    "session_price_changes": {
+      "count": 12,
+      "sha256": "9ee45e2a4f5c4d17427484aaca6ccb0bcfbadac9adcbc918364d7c60dc98395e"
+    },
+    "session_prices": {
+      "count": 2,
+      "sha256": "cdc773efc638174f81bef14db7ef86f3e7f9abce98b70cf995608bb81eb81a89"
+    },
+    "single_sessions": {
+      "count": 2,
+      "sha256": "6e44aacee3785d41391a98bc8a10e3b4345738a83eee03d593066432b1d45c9a"
+    },
+    "store_attachments": {
+      "count": 2,
+      "sha256": "bb1a443ba5d3243fa57dd6540d5f160fa4b2e088d53562edd5f10bf637daaaf9"
+    },
+    "store_categories": {
+      "count": 3,
+      "sha256": "a04c15f5adbf66dcb81f06833324f5b3ee8cc6b4b47aa903936ce9e9e66c3b2a"
+    },
+    "store_credit_uses": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "store_credits": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "store_document_lines": {
+      "count": 6,
+      "sha256": "3d5a071213bccd24f481b0b15da5a25fbe94a0533ffcf26ea84dbb53e0611b33"
+    },
+    "store_documents": {
+      "count": 6,
+      "sha256": "b77c1ba7493d60521caf40a7735937ed0434ac6b6bdb7fd1c6b46006416fd206"
+    },
+    "store_locations": {
+      "count": 4,
+      "sha256": "e794c005676b422110f36fe0a3af2fa8265d5b2b74f4dfc55c731b0d0266e7d3"
+    },
+    "store_money_movements": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "store_money_reversals": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "store_operations": {
+      "count": 14,
+      "sha256": "7849a067876470c2f420a0a333c3d979f5cc7628eae3624b0ab04ac48c2aac0d"
+    },
+    "store_parties": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "store_price_history": {
+      "count": 1,
+      "sha256": "7321959c590f8a18d5be561a498c4d26c729535c1cd6617cff18956404f97650"
+    },
+    "store_products": {
+      "count": 1,
+      "sha256": "f85d400b8c4559dbeb9b0bfa3fa8dd8ab8bd385128631df47d1dc6290b2117a0"
+    },
+    "store_skus": {
+      "count": 1,
+      "sha256": "959fa54a9805ccc5e0e9bfc9e4f89643bf88c5ee2a6e9039f1563ecb260105c2"
+    },
+    "store_stock_balances": {
+      "count": 2,
+      "sha256": "1504f203608e83eeb248a246c608e7282f8d2ee8efe3e4dcf57d6aefb3ca2312"
+    },
+    "store_stock_movements": {
+      "count": 11,
+      "sha256": "8086a808d8ffdbce8931f06ce85e0b469600dec1ed70e0664799d4e8386d91a7"
+    },
+    "subscriptions": {
+      "count": 260,
+      "sha256": "c2ba0219e878278ed4906a38982cf7f4d616f20f38cb0e3f32263d519df164fd"
+    },
+    "sync_outbox": {
+      "count": 125,
+      "sha256": "7061ef1e80b3225bf35a8509829fba83049a9c8f619c6b38d40c77fb35536bbc"
+    },
+    "training_exercise_media": {
+      "count": 2257,
+      "sha256": "5a3baba855b8fb38fa5fa2bbd05a4ef2ec5aa203e7795553b61544f9d6f3b814"
+    },
+    "training_exercises": {
+      "count": 1138,
+      "sha256": "b02809ca67979fa042598198b9f7d3b04c5669795a9bd6ceb4149465e175eaf0"
+    },
+    "training_food_media": {
+      "count": 367,
+      "sha256": "2bead1ccf7aaffda894abce678e4db16e60499b3fcce28b5dfa21b0ae598fb18"
+    },
+    "training_foods": {
+      "count": 367,
+      "sha256": "79db6d676330162362d2767c6702a3a78326011c94f8456208e90e53568d1a55"
+    },
+    "training_media_curation_notes": {
+      "count": 412,
+      "sha256": "5db4def37e1d8aba597eadd4c0578576b70f2f20989c10a4bd5582a3b7b5154c"
+    },
+    "training_media_files": {
+      "count": 2555,
+      "sha256": "405a5725ecab553faed4fded5b9ac0ceda9d603d16a16044d6eb3ff1d8f23c42"
+    },
+    "training_media_provenance": {
+      "count": 2555,
+      "sha256": "de7b8e400ba007c5ade9178db8c202d5fe00c687531498768011efd5e85400e3"
+    },
+    "training_muscle_media": {
+      "count": 297,
+      "sha256": "49b86546ed1b2c408eab98f3161a69a72cfab8c24a665e3c3db91c8be649325a"
+    },
+    "training_muscles": {
+      "count": 297,
+      "sha256": "b05f36ddd1c480fc168f615091e127a00a03aeb50fb45a8b19ed6d88380553bc"
+    },
+    "user_branch_assignments": {
+      "count": 2,
+      "sha256": "7ddfefd56337df51f713a71a4266c06b330068346857b2d58b535494de8ee23b"
+    },
+    "user_permission_overrides": {
+      "count": 12,
+      "sha256": "773f3dc3afae4e4c248eb31063f757c16309370799d6ab8e9523f3320e0cf874"
+    },
+    "workout_plan_days": {
+      "count": 5,
+      "sha256": "f5524407162e788e73f8da42f29049d9eef4be2d72dc931ed71aff365928d2e1"
+    },
+    "workout_plan_exercises": {
+      "count": 7,
+      "sha256": "8c6551a3093e6a796246d2666426f0dfcd5be9980dbd4ebaf43a43520cf72a6f"
+    },
+    "workout_plan_versions": {
+      "count": 4,
+      "sha256": "f60d9d4616d0638791e22ca60a691e24edabbc71b1d41fa1b19ba30ce881baa6"
+    },
+    "workout_plans": {
+      "count": 4,
+      "sha256": "9655387dd518ecba812a2bfdfec2339c7e9e1ac758b96f1cabf57dd429086eb8"
+    }
+  },
+  "outboxStates": {
+    "pending": 125
+  }
+}

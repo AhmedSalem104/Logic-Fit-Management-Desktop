@@ -1,0 +1,69 @@
+﻿{
+    "dartFormat":  {
+                       "elapsedSeconds":  "not separately timed",
+                       "result":  "passed"
+                   },
+    "flutterAnalyze":  {
+                           "elapsedSeconds":  16.8,
+                           "result":  "passed, 0 issues"
+                       },
+    "focusedTests":  {
+                         "passed":  4,
+                         "details":  "Create and edit forms for all three catalog types; grouped details UI",
+                         "elapsedSeconds":  "not separately timed",
+                         "command":  "flutter test --no-pub test/training_catalog_test.dart",
+                         "result":  "passed",
+                         "skipped":  0
+                     },
+    "windowsReleaseBuild":  {
+                                "runtimeFiles":  25,
+                                "result":  "passed",
+                                "version":  "1.0.73+20261207",
+                                "elapsedSeconds":  80.67,
+                                "requiredFilesPresent":  true
+                            },
+    "installation":  {
+                         "destination":  "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\TOP-GYM",
+                         "runtimeHashMismatches":  0,
+                         "result":  "passed",
+                         "executableSha256":  "3760A32A0496357FA01C087D0DCEEBD539AEB7BC908637D5CECA10C7C102A4CB"
+                     },
+    "startup":  {
+                    "processId":  24928,
+                    "result":  "passed",
+                    "windowTitle":  "Logic Fit",
+                    "version":  "1.0.73+20261207",
+                    "responding":  true
+                },
+    "rollback":  {
+                     "path":  "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\.rollback\\TOP-GYM-before-20261207-152044",
+                     "result":  "passed",
+                     "sha256Verified":  true,
+                     "previousVersion":  "1.0.73+20261207",
+                     "fileCount":  30
+                 },
+    "sqlite":  {
+                   "postInstallVerified":  true,
+                   "integrity":  "ok",
+                   "allTableFingerprintsUnchanged":  true,
+                   "tables":  62,
+                   "path":  "C:\\Users\\B-SMART\\AppData\\Local\\Temp\\top-gym-alpha\\top_gym_alpha.sqlite",
+                   "schemaVersion":  18,
+                   "foreignKeyViolations":  0
+               },
+    "syncOutbox":  {
+                       "stateCounts":  {
+                                           "pending":  125
+                                       },
+                       "before":  125,
+                       "identityAndStateUnchanged":  true,
+                       "after":  125
+                   },
+    "performanceTimings":  {
+                               "installSeconds":  "not separately timed",
+                               "startupSmokeSeconds":  6.5,
+                               "buildSeconds":  80.67,
+                               "dataVerificationSeconds":  0.7,
+                               "analyzeSeconds":  16.8
+                           }
+}

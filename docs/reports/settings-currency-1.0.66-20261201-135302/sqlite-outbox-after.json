@@ -1,0 +1,268 @@
+﻿{
+    "database_path":  "%TEMP%\\top-gym-alpha\\top_gym_alpha.sqlite",
+    "integrity_check":  [
+                            "ok"
+                        ],
+    "foreign_key_violations":  [
+
+                               ],
+    "table_count":  62,
+    "tables":  {
+                   "app_settings":  {
+                                        "count":  23,
+                                        "sha256":  "dabf070bc753227dc7b08dba17b97d591adfcfc4b6de48a46fd6ebd2781b6a22"
+                                    },
+                   "attendance_override_reasons":  {
+                                                       "count":  3,
+                                                       "sha256":  "91ef989a5f13b64b0af23cefef9016c1f230682e712a35c33ae940a1cf8daaca"
+                                                   },
+                   "attendance_visits":  {
+                                             "count":  435,
+                                             "sha256":  "600b3af323924f1d087fddccc3630d3d5512c7122a1ee86c581fe0ebb8e5f30b"
+                                         },
+                   "audit_logs":  {
+                                      "count":  4814,
+                                      "sha256":  "805030ed0bac78235c6d9e78420fa6f0c7d6a3d7f41c26a98efcf69876e66e03"
+                                  },
+                   "branch_sections":  {
+                                           "count":  6,
+                                           "sha256":  "2c6b7431630a514e35024cd19e4db9413b0584e09bd6c1166f53b0242177b118"
+                                       },
+                   "branches":  {
+                                    "count":  2,
+                                    "sha256":  "6a2c15b24b9e0449975fb2213e5f5a01ddd31a5a31857b1c62b34abdbc0c6e84"
+                                },
+                   "expenses":  {
+                                    "count":  2,
+                                    "sha256":  "8cbac21ab2ed34d71c056cf903bb57fe7f94f59a1f9c0e8d11be16a05f64fed5"
+                                },
+                   "financial_adjustments":  {
+                                                 "count":  0,
+                                                 "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                             },
+                   "legacy_import_batches":  {
+                                                 "count":  1,
+                                                 "sha256":  "626f75e8d2f892b80c52a61718c7d44ebcb3f27fe2c15cc55944ae91d21fac07"
+                                             },
+                   "legacy_import_mappings":  {
+                                                  "count":  2921,
+                                                  "sha256":  "a2d51f3143708498b19b69b0862bbf9e1aafd66534f997bf72363a88cb23492f"
+                                              },
+                   "local_staff_accounts":  {
+                                                "count":  2,
+                                                "sha256":  "7598773f6870d3271162b742480ee0dda3b2e376ba9db72d21df874c977edc8a"
+                                            },
+                   "member_photos":  {
+                                         "count":  0,
+                                         "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                     },
+                   "members":  {
+                                   "count":  206,
+                                   "sha256":  "86e0a4d25b540c77b953805ab9c24689854d27497c83b1d7fb3f00708153a165"
+                               },
+                   "membership_freezes":  {
+                                              "count":  3,
+                                              "sha256":  "6a4047a5d86aa6fbbc83ab3a1e3e10cde80f4a909dab3654d03afbab685d42c2"
+                                          },
+                   "membership_plans":  {
+                                            "count":  2,
+                                            "sha256":  "4d53adae39a9ab20cae7fbe037bbc1708fc4b6d7d762a1ef96a8ae2b3e7f892b"
+                                        },
+                   "membership_types":  {
+                                            "count":  6,
+                                            "sha256":  "4f530051bbb65925cc9aee63913c8897aea1f02b82eafe2685420fc4fba78e67"
+                                        },
+                   "nutrition_plan_items":  {
+                                                "count":  0,
+                                                "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                            },
+                   "nutrition_plan_meals":  {
+                                                "count":  1,
+                                                "sha256":  "45d9d7fd809d760d8628f3dbc7544186c03a6cfcef2d40dab5fd0589aa66ee5f"
+                                            },
+                   "nutrition_plan_versions":  {
+                                                   "count":  1,
+                                                   "sha256":  "c7df43307bee76738103bd2afb0fad606e1ef33f7ca4a4c0fe5d65b166865ec6"
+                                               },
+                   "nutrition_plans":  {
+                                           "count":  1,
+                                           "sha256":  "760082c263986b7a3ea23ad61471618d10129705fa9a89fde01a5cfeae3b3afc"
+                                       },
+                   "payments":  {
+                                    "count":  252,
+                                    "sha256":  "6bc424693b226c87e87f82c2580aa64be29d45b04c6bf0f28bc0e34c8827e101"
+                                },
+                   "plan_prices":  {
+                                       "count":  12,
+                                       "sha256":  "6d538bbdf3307015d1c54dc3ff9bd11f782be407372424309a6c6af80cb27902"
+                                   },
+                   "program_measurements":  {
+                                                "count":  0,
+                                                "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                            },
+                   "program_people":  {
+                                          "count":  14,
+                                          "sha256":  "2f274a5754b07fd6d7b6ffa57db705be3113c449d8e083838e366a91cd392eaf"
+                                      },
+                   "program_templates":  {
+                                             "count":  0,
+                                             "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                         },
+                   "refunds":  {
+                                   "count":  3,
+                                   "sha256":  "88867fcad9684f1c08bc4c6351103bb190b4389d6508488537b31284b183e703"
+                               },
+                   "session_price_changes":  {
+                                                 "count":  10,
+                                                 "sha256":  "72dec6ccd252b6793b25c7951a037bccbab46a3d1e5bcac4ce7903cb641fa5cc"
+                                             },
+                   "session_prices":  {
+                                          "count":  2,
+                                          "sha256":  "792b53515c25f4fbf24eb12665e2edb8ca6cfa2c92db68d8920017937690a9d6"
+                                      },
+                   "single_sessions":  {
+                                           "count":  2,
+                                           "sha256":  "5c609ca297c9e0c0f08751affee0ef1b49d5695262098c80865135e2b94a15f9"
+                                       },
+                   "store_attachments":  {
+                                             "count":  2,
+                                             "sha256":  "4124530d82d297775ccd24ccdad1f6d394fba898f24960b035075897c5f798c2"
+                                         },
+                   "store_categories":  {
+                                            "count":  3,
+                                            "sha256":  "d6c8c70eb2913476b4f21be547bbf602702bb55ce189631f7f35bd5eea93ba0c"
+                                        },
+                   "store_credit_uses":  {
+                                             "count":  0,
+                                             "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                         },
+                   "store_credits":  {
+                                         "count":  0,
+                                         "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                     },
+                   "store_document_lines":  {
+                                                "count":  6,
+                                                "sha256":  "d73dccc7498b7dda7d44d26223d6f00859336c230ee1391609ec83788b07de76"
+                                            },
+                   "store_documents":  {
+                                           "count":  6,
+                                           "sha256":  "2f1c878a1e91c90374104eef77fe0f01d202618b628ac2d729bbd25dece0dd78"
+                                       },
+                   "store_locations":  {
+                                           "count":  4,
+                                           "sha256":  "d7fef507dcf7b29d9798665c398a6159d13089bd36cc2caad524784628b58fe9"
+                                       },
+                   "store_money_movements":  {
+                                                 "count":  0,
+                                                 "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                             },
+                   "store_money_reversals":  {
+                                                 "count":  0,
+                                                 "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                             },
+                   "store_operations":  {
+                                            "count":  14,
+                                            "sha256":  "522a4bfe8550548fa5455394299b0ed9fc7e38fa6c3b84265c9916d75dc6b3f7"
+                                        },
+                   "store_parties":  {
+                                         "count":  0,
+                                         "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                     },
+                   "store_price_history":  {
+                                               "count":  1,
+                                               "sha256":  "ab64f441ee32af8d37aa0d1a8a7a1db478e20286d0fe2eca16a06ce57e4d447e"
+                                           },
+                   "store_products":  {
+                                          "count":  1,
+                                          "sha256":  "393b96a4a96e7cf1cae593e5c5f7c31d5e4fed982760ad4088198c864aa07f8d"
+                                      },
+                   "store_skus":  {
+                                      "count":  1,
+                                      "sha256":  "1647e5a1e15ad8b8e2a6d190a22cadac27cb49a088a4f79b58e3d356a6aa5bc4"
+                                  },
+                   "store_stock_balances":  {
+                                                "count":  2,
+                                                "sha256":  "bfb819646fadd9599bbb75fd33ec258d6e417ef96dd8c1f0a9c9e1875b8ab60e"
+                                            },
+                   "store_stock_movements":  {
+                                                 "count":  11,
+                                                 "sha256":  "b9e89d1acf6f6fd70fe1274d4cb275d809e6f76ba4b69df13301dd73e2368d6b"
+                                             },
+                   "subscriptions":  {
+                                         "count":  260,
+                                         "sha256":  "1a23af80ce79fcd7af7c722b5d30c28374c913e51b8b2d5a336103064cf4d807"
+                                     },
+                   "sync_outbox":  {
+                                       "count":  123,
+                                       "sha256":  "e57669c6a2f7ea312cbf6b7534169ce9f8ba9c8ff66c12c9162b258994464bfe"
+                                   },
+                   "training_exercise_media":  {
+                                                   "count":  2257,
+                                                   "sha256":  "d71b8a06049562189423ecaab347b4ce046f13107d1a6d278591e8db15bfca12"
+                                               },
+                   "training_exercises":  {
+                                              "count":  1138,
+                                              "sha256":  "7b6f6685c39be85e8f6c5f50aa3c15a2dcb6cbedf93ad5ccd87f5ea4ab59f19d"
+                                          },
+                   "training_food_media":  {
+                                               "count":  367,
+                                               "sha256":  "515d2fefdc3fa58e66c6a0bc676ecbfffc55e25a73e7395a4e5f02410283c1c5"
+                                           },
+                   "training_foods":  {
+                                          "count":  367,
+                                          "sha256":  "13e6c63aab26f90cdc149ba78d6598f13d79f43185413fae28b92043e85c3007"
+                                      },
+                   "training_media_curation_notes":  {
+                                                         "count":  412,
+                                                         "sha256":  "7c7aa01b9f61d4d9ffd299aa0a1d2d49751e35a36e8b7c9bc960978f37d4a301"
+                                                     },
+                   "training_media_files":  {
+                                                "count":  2555,
+                                                "sha256":  "434aaef281295ccf4b9d113aa536661c64c7394995581b22d653a3e33b790f25"
+                                            },
+                   "training_media_provenance":  {
+                                                     "count":  2555,
+                                                     "sha256":  "539a086dc9e860bd8f99afffcb3cca473d0d18d8d3d4b3bd71eed2ac3d36d227"
+                                                 },
+                   "training_muscle_media":  {
+                                                 "count":  297,
+                                                 "sha256":  "a183a817dc722e3727b55b09a6e588646443ffcec2261026de8752a693cd8e1c"
+                                             },
+                   "training_muscles":  {
+                                            "count":  297,
+                                            "sha256":  "974426082a7eac05514d179a36233fce322339cd4b471a6db86bce4a619bf989"
+                                        },
+                   "user_branch_assignments":  {
+                                                   "count":  2,
+                                                   "sha256":  "076e154982dc4ccf611942d26c99dbae18a963f95583790db749d3c19e36e8a8"
+                                               },
+                   "user_permission_overrides":  {
+                                                     "count":  12,
+                                                     "sha256":  "6d3a7867c20e2254726309b81da23bf81badeac9d6d8a76b3c0c058b8a24de82"
+                                                 },
+                   "workout_plan_days":  {
+                                             "count":  5,
+                                             "sha256":  "389431425fe0fd6902d365d16473fa90d4d2da4a86c5c946e342771745af6cbe"
+                                         },
+                   "workout_plan_exercises":  {
+                                                  "count":  7,
+                                                  "sha256":  "728707d0732361c8f4b7fdb95c415e77d998e4463a49d33791d3ab9ea9df6aa9"
+                                              },
+                   "workout_plan_versions":  {
+                                                 "count":  4,
+                                                 "sha256":  "3371a1f3108e33053b7f930b828aa7ab9b1d9432b50e5fe5efeac8ad455dac33"
+                                             },
+                   "workout_plans":  {
+                                         "count":  4,
+                                         "sha256":  "d61ee1310ee101f0c2c398099297563e6f7327f403a972cd975caaca2a3e5b5c"
+                                     }
+               },
+    "outbox":  {
+                   "count":  123,
+                   "states":  {
+                                  "pending":  123
+                              },
+                   "ids_states_sequences_sha256":  "85acdb365ccfd35e97cab8d5cf35ab8e8417b890e45d4b815efdc71c6e4ef21f",
+                   "max_sequence":  123
+               }
+}

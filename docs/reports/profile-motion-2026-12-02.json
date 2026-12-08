@@ -1,0 +1,165 @@
+{
+  "applicationVersion": "1.0.67+20261201",
+  "capturedAtUtc": "2026-12-02T18:58:30.231113Z",
+  "mode": "Flutter Profile via flutter drive --profile -d windows",
+  "device": {
+    "platform": "Windows desktop",
+    "logicalSize": "1920x1080",
+    "devicePixelRatio": 1,
+    "frameBudgetUs": 16670
+  },
+  "workspaceShell": {
+    "fixture": "Production WorkspaceSidebarHost/sidebar/command palette/assistant/guide with synthetic lazy 240-row content; no production DB opened.",
+    "memoryRssBytesAtStart": 156934144,
+    "memoryRssBytesAtEnd": 167063552,
+    "memoryRssDeltaBytes": 10129408,
+    "pageBuildCountAfterInitialization": 1,
+    "pageBuildCountAfterHover": 1,
+    "pageBuildsDuringHover": 0,
+    "stages": {
+      "initialization": {
+        "frames": 75,
+        "buildP95Us": 812,
+        "rasterP95Us": 1,
+        "totalP95Us": 16297,
+        "framesOver16_67ms": 3
+      },
+      "sidebar_pin_expand_collapse": {
+        "frames": 50,
+        "buildP95Us": 5845,
+        "rasterP95Us": 1,
+        "totalP95Us": 18730,
+        "framesOver16_67ms": 7
+      },
+      "sidebar_hover_expand_collapse": {
+        "frames": 88,
+        "buildP95Us": 5448,
+        "rasterP95Us": 1,
+        "totalP95Us": 19416,
+        "framesOver16_67ms": 9
+      },
+      "route_navigation": {
+        "frames": 66,
+        "buildP95Us": 2101,
+        "rasterP95Us": 1,
+        "totalP95Us": 16922,
+        "framesOver16_67ms": 5
+      },
+      "command_palette_open_search_close": {
+        "frames": 64,
+        "buildP95Us": 1512,
+        "rasterP95Us": 1,
+        "totalP95Us": 16893,
+        "framesOver16_67ms": 4
+      },
+      "assistant_open_close": {
+        "frames": 105,
+        "buildP95Us": 2704,
+        "rasterP95Us": 1,
+        "totalP95Us": 16638,
+        "framesOver16_67ms": 4
+      },
+      "assistant_chat_scroll": {
+        "frames": 60,
+        "buildP95Us": 985,
+        "rasterP95Us": 1,
+        "totalP95Us": 15722,
+        "framesOver16_67ms": 0
+      },
+      "guided_spotlight_show_hide": {
+        "frames": 49,
+        "buildP95Us": 976,
+        "rasterP95Us": 1,
+        "totalP95Us": 16249,
+        "framesOver16_67ms": 2
+      },
+      "launcher_attention_cycle": {
+        "frames": 317,
+        "buildP95Us": 716,
+        "rasterP95Us": 3,
+        "totalP95Us": 16020,
+        "framesOver16_67ms": 6
+      }
+    }
+  },
+  "actualApplication": {
+    "capturedAtUtc": "2026-12-02T18:58:41.565441Z",
+    "fixture": "Actual TopGymApp/dashboard chart/Members and Reports destinations; permission-restricted staff principal; one test member; in-memory SQLite only.",
+    "productionDatabaseOpened": false,
+    "effectivePermissionCodes": [
+      "route.dashboard.view",
+      "route.members.view",
+      "route.reports.view"
+    ],
+    "searchedRecordId": "b19f8d45-9b01-4eef-a428-737d0d8509ef",
+    "recordSearchPostDebounceObservedMs": 1,
+    "recordSearchTimingNote": "Stopwatch starts after the test clock pumps the 250ms debounce; 1ms is post-debounce result observation, not end-to-end typing latency.",
+    "stages": {
+      "actual_app_initialization": {
+        "frames": 40,
+        "buildP95Us": 16314,
+        "rasterP95Us": 1,
+        "totalP95Us": 29431,
+        "framesOver16_67ms": 6
+      },
+      "actual_dashboard_chart_render_scroll": {
+        "frames": 85,
+        "buildP95Us": 536,
+        "rasterP95Us": 1,
+        "totalP95Us": 15729,
+        "framesOver16_67ms": 1
+      },
+      "actual_route_members": {
+        "frames": 23,
+        "buildP95Us": 1308,
+        "rasterP95Us": 1,
+        "totalP95Us": 17150,
+        "framesOver16_67ms": 2
+      },
+      "actual_route_reports": {
+        "frames": 28,
+        "buildP95Us": 4721,
+        "rasterP95Us": 1,
+        "totalP95Us": 16335,
+        "framesOver16_67ms": 1
+      },
+      "actual_route_dashboard": {
+        "frames": 49,
+        "buildP95Us": 12585,
+        "rasterP95Us": 1,
+        "totalP95Us": 26437,
+        "framesOver16_67ms": 9
+      },
+      "actual_global_record_search": {
+        "frames": 30,
+        "buildP95Us": 5147,
+        "rasterP95Us": 0,
+        "totalP95Us": 16485,
+        "framesOver16_67ms": 1
+      },
+      "actual_record_selection_navigation": {
+        "frames": 27,
+        "buildP95Us": 13479,
+        "rasterP95Us": 1,
+        "totalP95Us": 26964,
+        "framesOver16_67ms": 5
+      }
+    }
+  },
+  "testHarnessNotes": [
+    "Windows flutter drive did not dispatch tester.enterText into the native text platform in Profile mode. The harness focused the real TextField, set its TextEditingController and invoked the same onChanged callback. Separate widget tests exercise normal text entry.",
+    "The actual record search returned the exact authorized member ID and exact-record navigation completed successfully. All test data remained in an in-memory database."
+  ],
+  "limitations": [
+    "Several sidebar/navigation frames exceeded 16.67ms; these samples do not establish stable 60 FPS across devices or production data.",
+    "Raster timing callbacks were near zero in most samples and are not a GPU timeline profile.",
+    "The two-point RSS sample does not establish long-session memory stability or a leak.",
+    "Large production datasets, extended memory sampling, and full owner-permission search across all 25 registered categories remain unprofiled."
+  ],
+  "verification": {
+    "windowsProfileIntegrationDriver": "passed",
+    "shellHoverWorkspaceBuilds": 0,
+    "actualRecordSearchAndSelection": "passed",
+    "productionDataModified": false
+  }
+}

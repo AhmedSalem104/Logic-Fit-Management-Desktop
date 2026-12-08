@@ -1,0 +1,15 @@
+{
+  "version": "1.0.54+20261129",
+  "runtimeFilesVerified": 25,
+  "runtimeBundleSha256": "0e3512483e7b0622cb08a7c6c9dc98a508c0be80a3720481322c3af9a91b8fb6",
+  "executableSha256": "5D4B0EB0C7B69DEDE63AD53D0E9E7C7E52DC322A484AD5811ED70AECCD0116A7",
+  "appSoSha256": "27A841EC8B2A8A7CCBDE2E447A53F1FB7591CAB94B43C2BCF00A26DB09632EAA",
+  "hashesMatch": true,
+  "extraPreservedFiles": [
+    "INSTALL_VERIFICATION.json",
+    "RELEASE_INFO.txt",
+    "STAGE_VERIFICATION.json",
+    "logic_fit_app_icon.ico",
+    "release-manifest.json"
+  ]
+}

@@ -1,0 +1,1778 @@
+﻿{
+  "applicationVersion": "1.0.68+20261206",
+  "updated": "2026-12-06",
+  "statusVocabulary": [
+    "NOT_STARTED",
+    "IN_PROGRESS",
+    "IMPLEMENTED",
+    "VERIFIED",
+    "BLOCKED",
+    "NOT_APPLICABLE"
+  ],
+  "reportedBaseline": {
+    "guidedWorkflows": 39,
+    "stableGuideTargetIds": 117,
+    "registeredActions": 36,
+    "searchableRecordTypes": 26,
+    "passingTests": 57,
+    "passingTestsNote": "User-provided targeted-test baseline; not a full-suite count.",
+    "skippedTests": 12,
+    "flutterAnalyze": "reported passing before this implementation batch",
+    "windowsAcceptance": "not reported for this implementation batch"
+  },
+  "latestExecutionVerification": "2026-12-06 final release source: Analyze passed; full Flutter suite 377 passed/12 skipped; isolated Windows Acceptance 1 workflow passed. Windows Release 1.0.68+20261206 built, 25 runtime hashes verified and installed. SQLite backup and rollback were created before install. Post-start comparison passed integrity ok, 0 FK violations, schema 18, all 62 table fingerprints equal, 125 pending outbox rows unchanged. Full product feature/manual/offline acceptance remains open.",
+  "currentTask": "Scoped Windows Release 1.0.68+20261206 built and installed after final Analyze, 377-pass/12-skip Flutter suite, isolated Windows Acceptance, one Profile run, verified database backup and runtime rollback. Startup and post-install SQLite/outbox comparison passed. Full Assistant/Smart Sidebar product acceptance remains open.",
+  "nextActionableTask": "No release blocker remains for the scoped 1.0.68 install. If product-scope completion resumes, continue from CAT-008 in the existing backlog; do not restart discovery.",
+  "releaseStatus": "RELEASED 1.0.68+20261206 to dist/TOP-GYM/TOP-GYM.exe; release safety gate passed. This is not a claim of full Assistant/Smart Sidebar product acceptance: open module, manual/offline, and coverage requirements remain explicitly tracked.",
+  "requirements": [
+    {
+      "id": "BASE-001",
+      "module": "Shared foundation",
+      "feature": "Central navigation and effective permissions",
+      "description": "Reuse AppRouteRegistry, internal screen switcher, NavigationService and effective session permission checks without duplicate route/security registries.",
+      "dependencies": [],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/app/navigation/app_route_registry.dart",
+        "lib/app/navigation/navigation_service.dart",
+        "lib/app/app_root.dart"
+      ],
+      "requiredPermissions": [
+        "existing route permission codes"
+      ],
+      "requiredTests": [
+        "route parity",
+        "permission filtering",
+        "navigation regression"
+      ],
+      "verificationEvidence": "Existing foundation and record-search test reports; current registry architecture review.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "BASE-002",
+      "module": "Shared foundation",
+      "feature": "Persistent single-surface shell and independent motion",
+      "description": "Keep one visible route content surface; isolate page, sidebar, indicator, assistant and guided-overlay lifecycles.",
+      "dependencies": [
+        "BASE-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/app_root.dart",
+        "lib/app/widgets/workspace_sidebar.dart",
+        "lib/app/navigation/guided_workflow_engine.dart"
+      ],
+      "requiredPermissions": [
+        "route permissions"
+      ],
+      "requiredTests": [
+        "rapid navigation",
+        "overlay cleanup",
+        "simultaneous sidebar and navigation",
+        "profile measurements"
+      ],
+      "verificationEvidence": "Fresh 2026-12-03 Windows Profile run exercised shell and actual app. Temporary hover caused zero workspace builds. Current profile stages and limitations are recorded under latestRerun in docs/reports/profile-motion-2026-12-03-followup.json. Single-surface regression/acceptance tests pass; p95 frame target is not met across all stages. Fresh final-source Profile 2026-12-06 in docs/reports/profile-motion-2026-12-06.json: hover caused zero workspace rebuilds; Dashboard/Reports/exact-selection and aggregate p95 exceed 16.67ms. Fresh final-source Profile 2026-12-06 in docs/reports/profile-motion-2026-12-06.json: hover caused zero workspace rebuilds; Dashboard/Reports/exact-selection and aggregate p95 exceed 16.67ms.",
+      "remainingBlockers": [
+        "Some route/sidebar stages exceed the 16.67ms frame budget; further profiling and optimization remain open under PERF-001."
+      ]
+    },
+    {
+      "id": "CAT-001",
+      "module": "Catalog",
+      "feature": "Package create/edit guidance",
+      "description": "Instrument actual package form fields and only complete create/edit guide after repository success.",
+      "dependencies": [
+        "GUIDE-001",
+        "COV-002"
+      ],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/app/catalog_screens.dart",
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "lib/app/widgets/assistant_workspace.dart",
+        "lib/app/navigation/system_knowledge_registry.dart",
+        "test/catalog_tabs_test.dart"
+      ],
+      "requiredPermissions": [
+        "route.packages.view",
+        "packages.create",
+        "packages.edit"
+      ],
+      "requiredTests": [
+        "target uniqueness",
+        "required name/code validation",
+        "successful create/edit event",
+        "failed/canceled save does not complete"
+      ],
+      "verificationEvidence": "Verified by test/catalog_tabs_test.dart: real package create persists; invalid/duplicate code does not advance or report success; package edit validates and persists its changes; duplicate repository failure cancels without false completion. Package and assistant targeted suite included in the 37 passing-test run.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "CAT-002",
+      "module": "Catalog",
+      "feature": "Package activate/deactivate/archive guidance",
+      "description": "Guide existing status and archive controls, confirmations and success-only completion.",
+      "dependencies": [
+        "CAT-001"
+      ],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/app/catalog_screens.dart",
+        "lib/data/repositories/gym_repository.dart",
+        "lib/app/navigation/guided_workflow_engine.dart"
+      ],
+      "requiredPermissions": [
+        "route.packages.view",
+        "packages.status",
+        "packages.deleteArchive"
+      ],
+      "requiredTests": [
+        "authorization",
+        "confirmation cancel",
+        "repository success/failure",
+        "historical subscriptions preserved"
+      ],
+      "verificationEvidence": "Verified by test/catalog_tabs_test.dart: package status waits for repository mutation; archive guide remains incomplete until explicit confirmation and actual repository outcome. test/catalog_repository_test.dart verifies referenced package history is preserved.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "CAT-003",
+      "module": "Catalog",
+      "feature": "Membership-type create/edit guidance",
+      "description": "Guide name, code, duration value/unit, validators and repository-confirmed save.",
+      "dependencies": [
+        "GUIDE-001",
+        "COV-002"
+      ],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/app/catalog_screens.dart",
+        "lib/data/repositories/gym_repository.dart",
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "test/catalog_tabs_test.dart"
+      ],
+      "requiredPermissions": [
+        "route.membershipTypes.view",
+        "membershipTypes.create",
+        "membershipTypes.edit"
+      ],
+      "requiredTests": [
+        "code validation",
+        "duration 1-120",
+        "days/months selection",
+        "save success/failure"
+      ],
+      "verificationEvidence": "Verified by test/catalog_tabs_test.dart: membership-type creation validates name/code/duration and persists; edit validates fields and updates the exact row. Both exercised through the real management screen and GymRepository.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "CAT-004",
+      "module": "Catalog",
+      "feature": "Membership-type activation/archive guidance",
+      "description": "Guide existing status and archive operations with permission, confirmation and operation-result checks.",
+      "dependencies": [
+        "CAT-003"
+      ],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/app/catalog_screens.dart",
+        "lib/data/repositories/gym_repository.dart",
+        "lib/app/navigation/guided_workflow_engine.dart"
+      ],
+      "requiredPermissions": [
+        "route.membershipTypes.view",
+        "membershipTypes.status",
+        "membershipTypes.deleteArchive"
+      ],
+      "requiredTests": [
+        "authorization",
+        "confirmation cancel",
+        "success/failure",
+        "referenced type behavior"
+      ],
+      "verificationEvidence": "Verified by test/catalog_tabs_test.dart: membership-type status and archive workflows complete after repository outcomes and explicit archive confirmation; referenced membership history is covered by test/catalog_repository_test.dart.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "CAT-005",
+      "module": "Catalog",
+      "feature": "Subscription price create/edit guidance",
+      "description": "Guide active package/type selection, non-negative amount, edit history semantics and confirmed repository result.",
+      "dependencies": [
+        "CAT-003",
+        "GUIDE-001"
+      ],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/app/catalog_screens.dart",
+        "lib/data/repositories/gym_repository.dart",
+        "lib/app/navigation/guided_workflow_engine.dart"
+      ],
+      "requiredPermissions": [
+        "route.prices.view",
+        "prices.create",
+        "prices.edit"
+      ],
+      "requiredTests": [
+        "active dependency validation",
+        "non-negative amount",
+        "success/failure",
+        "old price preserved for historical subscriptions"
+      ],
+      "verificationEvidence": "Verified by test/catalog_tabs_test.dart: price creation uses a missing active package/type pair and persists EGP 275.50; edit updates the exact selected price. Guides use the real screen, validators, and GymRepository.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "CAT-006",
+      "module": "Catalog",
+      "feature": "Subscription price activation/archive guidance",
+      "description": "Guide current status and archive actions, including confirmation and failure paths.",
+      "dependencies": [
+        "CAT-005"
+      ],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/app/catalog_screens.dart",
+        "lib/data/repositories/gym_repository.dart",
+        "lib/app/navigation/guided_workflow_engine.dart"
+      ],
+      "requiredPermissions": [
+        "route.prices.view",
+        "prices.status",
+        "prices.deleteArchive"
+      ],
+      "requiredTests": [
+        "permission denial",
+        "confirmation cancel",
+        "success/failure",
+        "history invariance"
+      ],
+      "verificationEvidence": "Verified by test/catalog_tabs_test.dart: price status change completes after repository mutation; archive completes only after user confirmation and repository result. Existing referenced-price archive test verifies history preservation.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "CAT-007",
+      "module": "Sessions / Catalog",
+      "feature": "Session-price configuration guide",
+      "description": "Guide the existing session price dialog fields (amount, active, default), validate repository result and document unsupported operations as not applicable only after source audit.",
+      "dependencies": [
+        "GUIDE-001",
+        "COV-002"
+      ],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/features/sessions/presentation/sessions_screen.dart",
+        "lib/features/sessions/presentation/session_dialogs.dart",
+        "lib/features/sessions/data/sessions_repository.dart",
+        "test/sessions_widget_test.dart"
+      ],
+      "requiredPermissions": [
+        "route.sessions.view",
+        "sessions.prices.manage"
+      ],
+      "requiredTests": [
+        "branch scoping",
+        "amount bounds",
+        "default implies active",
+        "save success/failure",
+        "stable dialog targets"
+      ],
+      "verificationEvidence": "Session widget test now checks bilingual list/dialog target explanations, selects the active-state target in Explain Mode and verifies the switch value is unchanged, confirms the contextual assistant explanation is shown, closes that panel, saves through the actual SessionsRepository handler, and asserts guide completion plus persisted 7,500 minor units. Full Flutter suite (332 passed/12 skipped) and Windows Debug acceptance (1m27s, isolated fixture) passed. Narrow/zero-width coachmark sizing is clamped after a negative-width layout exception was reproduced. Existing repository tests continue covering amount/default-active and branch/permission behavior.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "CAT-008",
+      "module": "Catalog",
+      "feature": "Catalog contextual knowledge and quick actions",
+      "description": "Connect bilingual catalog screen knowledge, field/button/status explanations, route-specific guides and supported existing quick-create handlers.",
+      "dependencies": [
+        "CAT-001",
+        "ACTION-001",
+        "KNOW-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/app_root.dart",
+        "lib/app/catalog_screens.dart",
+        "lib/app/navigation/assistant_action_registry.dart",
+        "lib/app/navigation/system_knowledge_registry.dart",
+        "lib/app/widgets/assistant_workspace.dart",
+        "lib/features/sessions/presentation/session_dialogs.dart",
+        "lib/features/sessions/presentation/sessions_screen.dart",
+        "test/assistant_navigation_foundation_test.dart",
+        "test/catalog_tabs_test.dart",
+        "test/sessions_widget_test.dart"
+      ],
+      "requiredPermissions": [
+        "per-operation effective permissions"
+      ],
+      "requiredTests": [
+        "knowledge-route parity",
+        "action permission tests",
+        "contextual guide entry",
+        "Explain Element"
+      ],
+      "verificationEvidence": "Catalog has bilingual field/record explanations and real workflows. Added explicit permission-denial coverage for Packages, Membership Types and Prices: view-only grants keep details visible while add/edit/status/archive actions remain unavailable despite canManage=true, and the isolated repositories remain unchanged. Existing widget tests cover package and membership-type create/edit, repository failure, status transitions, archive confirmation/cancel and Explain Mode no-side-effects; price create/edit/status/archive plus session-price configure guide are covered. Source-wide control parity and exhaustive per-operation failure/denied coverage remain open. Session-price archiving is NOT_APPLICABLE based on existing UI/repository/schema source; package-price archiving is a distinct supported operation.",
+      "remainingBlockers": [
+        "Reconcile every catalog screen/dialog/filter/control against source. Expand denied/failed repository coverage and verify active/default pricing constraints and archive confirmation/cancellation for all supported operations; do not close solely on current registry/test counts."
+      ]
+    },
+    {
+      "id": "MEM-001",
+      "module": "Members",
+      "feature": "Complete member coverage",
+      "description": "Inventory and implement explanations, permissions, validation, edit/profile/history operations, record search/navigation and all applicable guides.",
+      "dependencies": [
+        "COV-001",
+        "KNOW-001",
+        "GUIDE-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/members_screen.dart",
+        "lib/app/member_registration_dialog.dart",
+        "lib/data/repositories/gym_repository.dart",
+        "test/member_registration_dialog_test.dart",
+        "test/member_edit_workflow_test.dart",
+        "lib/app/navigation/guided_workflow_engine.dart"
+      ],
+      "requiredPermissions": [
+        "existing member view/create/edit/delete/payment permissions"
+      ],
+      "requiredTests": [
+        "field/action parity",
+        "create/edit/profile navigation",
+        "permission and branch isolation",
+        "workflow outcomes"
+      ],
+      "verificationEvidence": "Registration verifies its 21 bilingual targets and atomic failure/draft-retention then successful persistence. Exact member selection already opens existing details. This execution found and fixed a permission leak: assistant selection rechecks members.details; QR tab/payload and QR entry now require members.qr; QR print requires members.qr; membership print requires members.print. Widget tests verify denial prevents opening the selected record and details-only access exposes no QR. Targeted Member, Catalog and record-selection tests pass; full suite passes 335 with 12 skipped and Analyze passes. Latest source change adds exact member-ID loading through the authoritative branch-scoped repository; it rechecks members.details and does not await the aggregate member summaries provider. A Completer widget regression test leaves that provider pending and verifies the exact details dialog still opens. Full suite 335/12 skipped, Analyze and isolated Windows acceptance pass.",
+      "remainingBlockers": [
+        "Complete source-backed inventory and parity for member profile/history tabs, forms, dialogs, fields, filters, table actions, all per-operation permissions, branch isolation, validations, failures, and remaining workflows. Exact-ID member path is verified, but this does not verify other record types or every member action."
+      ]
+    },
+    {
+      "id": "SUB-001",
+      "module": "Subscriptions",
+      "feature": "Subscription and renewal coverage",
+      "description": "Cover create, renew, freeze/unfreeze, status, expiry, history, payment dependencies, permissions and exact record navigation.",
+      "dependencies": [
+        "COV-001",
+        "MEM-001",
+        "KNOW-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/system_knowledge_registry.dart",
+        "lib/app/navigation/assistant_action_registry.dart",
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "lib/app/app_root.dart",
+        "lib/data/repositories/gym_repository.dart",
+        "lib/app/members_screen.dart"
+      ],
+      "requiredPermissions": [
+        "existing subscription, renewal, freeze and payment permissions"
+      ],
+      "requiredTests": [
+        "dates/pricing rules",
+        "branch isolation",
+        "freeze and renewal outcomes",
+        "record navigation"
+      ],
+      "verificationEvidence": "Active-subscription notes cover renewal date/price rules, freeze limit and expiry behavior, cancellation history/reason, restore overlap checks and permissions. Permission-bound entry actions recheck route, action and workflow access. Exact subscription search uses a branch-scoped repository query; isolated tests reject stale IDs, wrong parent IDs and unauthorized branches, and the existing member details screen opens Subscriptions and highlights the exact row with both view permissions required. Member workflow widget tests now verify successful renewal/freeze/cancel/restore and unfreeze outcomes. Renewal save executes before the existing dialog closes; a simulated repository failure retains the form, draft and final guide step, retry succeeds exactly once, and only then completes the guide. Cancel closes the guide and removes the target for the dismissed dialog. The full member workflow test file passed 24 tests and Flutter Analyze passed.",
+      "remainingBlockers": [
+        "Freeze/unfreeze/cancel/restore denied-permission, failure and cancellation paths still need module-level parity tests.",
+        "Complete broader subscription screen/action inventory parity and full module acceptance."
+      ]
+    },
+    {
+      "id": "ATT-001",
+      "module": "Attendance",
+      "feature": "Attendance and checkout coverage",
+      "description": "Complete check-in/out, exceptions, history, overrides, validation, explanation, guides and record selection.",
+      "dependencies": [
+        "GUIDE-001",
+        "KNOW-001",
+        "SEC-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/app_root.dart",
+        "lib/features"
+      ],
+      "requiredPermissions": [
+        "existing attendance check-in/out/override/history permissions"
+      ],
+      "requiredTests": [
+        "eligible/ineligible member",
+        "duplicate visit",
+        "manual checkout",
+        "guide E2E"
+      ],
+      "verificationEvidence": "Check-in and checkout workflows are registered and repository events gate completion; broad module coverage remains open.",
+      "remainingBlockers": [
+        "all-screen and action inventory"
+      ]
+    },
+    {
+      "id": "SES-001",
+      "module": "Sessions",
+      "feature": "Session registration and pricing",
+      "description": "Cover session registration, session prices/history, collection validations, receipts and exact-record search.",
+      "dependencies": [
+        "CAT-007",
+        "GUIDE-001",
+        "SEARCH-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/features/sessions",
+        "lib/app/app_root.dart"
+      ],
+      "requiredPermissions": [
+        "existing session create/view/price and finance permissions"
+      ],
+      "requiredTests": [
+        "registration outcomes",
+        "price rules",
+        "search exact selection",
+        "branch isolation"
+      ],
+      "verificationEvidence": "Session-registration guide and session-price search category exist; complete tests/docs do not. New regression test proves an unrelated sessions.create grant cannot expose session-price edit controls; the complete sessions widget file passes (2 tests). The screen no longer receives a broad canManage flag; price edits require sessions.prices.manage. Repository price/history/detail reads require sessions.view, with denied-read regression coverage.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "FIN-001",
+      "module": "Finance",
+      "feature": "Financial operations coverage",
+      "description": "Cover collection, expenses, refunds, balances, receipts/print, settlements if present, financial rules and permission-aware guidance.",
+      "dependencies": [
+        "COV-001",
+        "KNOW-001",
+        "ACTION-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/features/expenses",
+        "lib/app",
+        "lib/data/repositories"
+      ],
+      "requiredPermissions": [
+        "existing collection/expense/refund/financial report permissions"
+      ],
+      "requiredTests": [
+        "amount validation",
+        "confirmation",
+        "branch isolation",
+        "trusted success/failure",
+        "calculation parity"
+      ],
+      "verificationEvidence": "Expense workflow and some financial record search exist; complete financial inventory absent.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "STORE-001",
+      "module": "Store",
+      "feature": "Complete Store module coverage",
+      "description": "Audit all Store routes, dialogs, fields, actions, permissions, stock rules, transactions, search and exact navigation.",
+      "dependencies": [
+        "COV-001",
+        "SEARCH-001",
+        "ACTION-001",
+        "GUIDE-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/features/store",
+        "lib/app/navigation",
+        "test/store_test.dart",
+        "test/store_widget_test.dart"
+      ],
+      "requiredPermissions": [
+        "existing Store route and action permissions"
+      ],
+      "requiredTests": [
+        "per-type exact selection",
+        "inventory/transaction validation",
+        "branch isolation",
+        "save result and error"
+      ],
+      "verificationEvidence": "6 Store categories, 6 quick actions and 5 registration guides are present; full Store audit/E2E is not done.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "NUT-001",
+      "module": "Nutrition Studio",
+      "feature": "Complete Nutrition Studio guidance",
+      "description": "Cover beneficiary, details, measures, equations/energy/macros, meals, food quantities/units, ordering, drafts, review, activation and PDF using actual stages and events.",
+      "dependencies": [
+        "COV-001",
+        "KNOW-001",
+        "COV-002",
+        "GUIDE-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/system_knowledge_registry.dart",
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "lib/features/programs/presentation/program_management_screen.dart",
+        "lib/features/programs/presentation/program_editor_dialog.dart",
+        "lib/features/programs/data/program_repository.dart",
+        "test/program_plans_test.dart"
+      ],
+      "requiredPermissions": [
+        "existing Nutrition view/create/edit/activate/export permissions"
+      ],
+      "requiredTests": [
+        "all stage target tests",
+        "calculation/validation",
+        "draft and activation outcomes",
+        "PDF parity"
+      ],
+      "verificationEvidence": "Current targeted widget E2E follows the real Nutrition editor through meal/food library selection, quantity and serving-unit edits, item ordering, validation, draft/active persistence, failed-save recovery and the existing PDF preview/save flow. Existing edit-as-new-version, status and confirmed archive tests remain. Current grouped verification passed; the module remains IN_PROGRESS because full per-field/permission inventory and broader manual acceptance are incomplete.",
+      "remainingBlockers": [
+        "Complete source-verified per-screen/field/action and permission matrix; verify remaining conditional editor stages and failure/cancel branches end-to-end."
+      ]
+    },
+    {
+      "id": "TRAIN-001",
+      "module": "Training Studio",
+      "feature": "Complete Training Studio guidance",
+      "description": "Cover beneficiary, goals, duration, schedules, days/rest, exercise library, prescriptions, ordering, drafts, review, activation and PDF.",
+      "dependencies": [
+        "COV-001",
+        "KNOW-001",
+        "COV-002",
+        "GUIDE-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/system_knowledge_registry.dart",
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "lib/features/programs/presentation/program_management_screen.dart",
+        "lib/features/programs/presentation/program_editor_dialog.dart",
+        "lib/features/programs/data/program_repository.dart",
+        "test/program_plans_test.dart"
+      ],
+      "requiredPermissions": [
+        "existing Training view/create/edit/activate/export permissions"
+      ],
+      "requiredTests": [
+        "all stage targets",
+        "prescription and schedule validation",
+        "save/activation outcomes",
+        "PDF parity"
+      ],
+      "verificationEvidence": "Current targeted widget E2E follows the real Training editor through exercise-library selection, prescription entry, exercise ordering, validation, persisted draft/activation and failed-save recovery. Existing edit-as-new-version, status/archive and PDF preview/save retry tests remain. Current grouped verification passed; the module remains IN_PROGRESS because the full screen/field/permission inventory and manual acceptance are incomplete.",
+      "remainingBlockers": [
+        "Complete source-verified per-screen/field/action and permission matrix; verify remaining schedule/rest-day branches, cancellation and print outcomes end-to-end."
+      ]
+    },
+    {
+      "id": "EMP-001",
+      "module": "Employees and access",
+      "feature": "Employee, role and permission coverage",
+      "description": "Document account/role workflows and enforce effective action/branch restrictions with mid-flow revalidation.",
+      "dependencies": [
+        "COV-001",
+        "SEC-001",
+        "KNOW-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/app_root.dart",
+        "lib/app/navigation/assistant_action_registry.dart",
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "lib/app/navigation/system_knowledge_registry.dart",
+        "lib/features/users_access/data/users_access_repository.dart",
+        "lib/features/users_access/presentation/user_permission_matrix.dart",
+        "lib/features/users_access/presentation/users_access_screen.dart",
+        "lib/security/local_auth_service.dart",
+        "test/assistant_record_selection_test.dart",
+        "test/user_permission_matrix_test.dart",
+        "test/users_access_screen_test.dart"
+      ],
+      "requiredPermissions": [
+        "existing owner/admin/users-access permissions"
+      ],
+      "requiredTests": [
+        "role matrix",
+        "restricted search",
+        "branch isolation",
+        "permission changes during guide"
+      ],
+      "verificationEvidence": "In addition to verified account creation and permission review, the latest targeted user-access tests cover exact employee selection, account editing, enabled/status change, authorized password reset and audit review. Operations use existing owner and repository authorization; all related targeted tests passed in the grouped 102-test run.",
+      "remainingBlockers": [
+        "Denied/failed and mid-flow permission-change paths, branch/role matrix, and full employee-management source parity remain open."
+      ]
+    },
+    {
+      "id": "REPORT-001",
+      "module": "Reports",
+      "feature": "Report and analytics coverage",
+      "description": "Document every report, filter, calculation, column/chart, print/export path and exact-record navigation.",
+      "dependencies": [
+        "COV-001",
+        "KNOW-001",
+        "SEARCH-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/features/reports",
+        "lib/app/navigation/navigation_service.dart"
+      ],
+      "requiredPermissions": [
+        "existing report/export/financial permissions"
+      ],
+      "requiredTests": [
+        "report kind/filter parity",
+        "permissions",
+        "print/export",
+        "exact row navigation"
+      ],
+      "verificationEvidence": "The new parameterized ReportsScreen widget test exercises all eight assistant-searchable report kinds (attendance, sessions, freezes, subscriptions, collections, refunds, adjustments, balances): each stable record ID displays the chosen row and excludes another row. Existing repository tests verify branch-scoped access and exact-ID filtering; the focused report tests and Analyze pass.",
+      "remainingBlockers": [
+        "Complete all report tab/filter/calculation/column/export permission and knowledge inventory; permission and exact-row behavior still need broader role/branch coverage and manual acceptance."
+      ]
+    },
+    {
+      "id": "SET-001",
+      "module": "Settings",
+      "feature": "Settings and preference coverage",
+      "description": "Explain and verify every appearance, club, language, general, sync, sidebar and assistant setting.",
+      "dependencies": [
+        "COV-001",
+        "KNOW-001",
+        "SIDEBAR-003"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app",
+        "lib/features/settings"
+      ],
+      "requiredPermissions": [
+        "existing settings view/manage permissions"
+      ],
+      "requiredTests": [
+        "all tab controls",
+        "persistence",
+        "RTL/LTR/themes",
+        "permission gates"
+      ],
+      "verificationEvidence": "Protected settings UI now consumes an explicit effective settings.manage boolean; owner role alone no longer grants the protected controls. Widget test verifies reset is hidden and club-name TextField disabled when permission is false. Settings inventory and complete per-tab explain coverage remain incomplete.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "SYNC-001",
+      "module": "Synchronization",
+      "feature": "Safe sync explanations and diagnostics",
+      "description": "Explain local/offline/cloud/pending/error states from sanitized current state; do not mutate Outbox or claim unverified repairs.",
+      "dependencies": [
+        "KNOW-001",
+        "ERR-001",
+        "SEC-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app",
+        "lib/data/repositories",
+        "lib/features"
+      ],
+      "requiredPermissions": [
+        "existing sync/settings permissions"
+      ],
+      "requiredTests": [
+        "error classification",
+        "no raw SQL/payload/secrets",
+        "no outbox mutation"
+      ],
+      "verificationEvidence": "Read-only sync status/pending count is present; knowledge/error coverage remains partial.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "KNOW-001",
+      "module": "Knowledge engine",
+      "feature": "Verified bilingual system knowledge",
+      "description": "Cover screen/tab/dialog/form/field/control/action/permission/rule/validation/error with source references and version checks.",
+      "dependencies": [
+        "COV-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/system_knowledge_registry.dart",
+        "lib/app/navigation/app_route_registry.dart",
+        "lib/security"
+      ],
+      "requiredPermissions": [
+        "filter restricted knowledge using effective permissions"
+      ],
+      "requiredTests": [
+        "coverage parity",
+        "Arabic/Egyptian/English retrieval",
+        "unknown knowledge admits uncertainty",
+        "version compatibility"
+      ],
+      "verificationEvidence": "Current tree adds verified bilingual notes for subscriptions, both program editors, and users/access. Targeted knowledge and intent tests passed in the current focused run; notes still do not cover every dialog, field, action, validation and error. Employee/access guidance now describes a separate permissions-review flow, effective non-owner account selection, protected owner permissions, minimum retained screen access, and repository-confirmed saving; targeted tests and Analyze passed. Current increment adds bilingual source-grounded status, archive confirmation, and PDF preview/save/print explanations for Workout and Nutrition; UI targets cover the management list and PDF preview/export controls.",
+      "remainingBlockers": [
+        "Complete per-screen/tab/dialog/control denominator and registry parity tests remain missing."
+      ]
+    },
+    {
+      "id": "EXPLAIN-001",
+      "module": "Assistant context",
+      "feature": "Explain Screen and Explain Element",
+      "description": "Use current route, tab, dialog, form and stage; stable targets; prevent activation in Explain Mode and release interception on exit.",
+      "dependencies": [
+        "KNOW-001",
+        "COV-002"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "lib/app/widgets/assistant_workspace.dart",
+        "lib/app/app_root.dart"
+      ],
+      "requiredPermissions": [
+        "current screen access"
+      ],
+      "requiredTests": [
+        "target contexts across RTL/LTR, theme, resize, scroll and dialogs",
+        "explain-mode click-through and cleanup"
+      ],
+      "verificationEvidence": "Catalog/session-price tests verify bilingual dynamic element targets and no-side-effect Explain Mode selection for status filters, a price switch and member package selector. Member registration test verifies 21 bilingual target registrations across unconditional and conditional controls. Session test confirms the contextual assistant explanation opens and can be dismissed. Current workflow target count is 90; complete application-wide live UI target denominator remains unknown.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "ACTION-001",
+      "module": "Assistant actions",
+      "feature": "Allowlisted action coverage",
+      "description": "Register actual actions with effective combined permissions, branch, inputs, preconditions, validation, confirmation, expected outcome and failure behavior.",
+      "dependencies": [
+        "COV-001",
+        "SEC-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/app_root.dart",
+        "lib/app/navigation/assistant_action_registry.dart",
+        "lib/data/repositories",
+        "lib/features/sessions/presentation/sessions_screen.dart",
+        "test/assistant_navigation_foundation_test.dart"
+      ],
+      "requiredPermissions": [
+        "per-action effective permissions"
+      ],
+      "requiredTests": [
+        "unknown/unauthorized action rejection",
+        "combined permissions",
+        "business service reuse",
+        "failure/idempotency"
+      ],
+      "verificationEvidence": "46 registered definitions observed by the foundation test. Recent implementation adds reusable Nutrition/Training stage operations and employee account, status, password-reset and audit navigation guides; effective permissions and trusted repository results are used. Counts are registry evidence only; complete source action parity remains open.",
+      "remainingBlockers": [
+        "Source-discovered action denominator, branch/revalidation parity and operation failure/idempotency coverage remain incomplete."
+      ]
+    },
+    {
+      "id": "GUIDE-001",
+      "module": "Guided workflow engine",
+      "feature": "Complete interactive workflow coverage",
+      "description": "Expand registered flows with real navigation/targets/events, conditions, validation, pause/resume/cancel, permission recheck and true outcomes.",
+      "dependencies": [
+        "COV-001",
+        "COV-002",
+        "ACTION-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "lib/app/widgets/assistant_workspace.dart",
+        "lib/app/catalog_screens.dart",
+        "lib/features/sessions/presentation/sessions_screen.dart",
+        "all relevant form handlers"
+      ],
+      "requiredPermissions": [
+        "per-workflow effective permissions"
+      ],
+      "requiredTests": [
+        "state machine",
+        "workflow E2E",
+        "validation/failure/cancel",
+        "local-save vs pending-sync outcomes"
+      ],
+      "verificationEvidence": "49 workflow definitions and 139 target IDs observed. Latest combined program tests now exercise Nutrition meal/food/quantity/unit/order and Training exercise/prescription/order stages through persisted save outcomes. Employee account operations are covered by isolated widget flows. Full operation denominator and complete module-wide E2E remain open.",
+      "remainingBlockers": [
+        "Complete actual multi-step guide denominator, permission-revocation/cancel/branch cases and manual end-to-end acceptance across remaining modules."
+      ]
+    },
+    {
+      "id": "SEARCH-001",
+      "module": "Global search",
+      "feature": "Authorized record search and exact navigation",
+      "description": "Verify all 25 record categories, discover missing types, preserve debounce/limits/stale protection, permissions and branch isolation, and navigate to exact records.",
+      "dependencies": [
+        "COV-001",
+        "SEC-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/navigation_service.dart",
+        "lib/app/app_root.dart",
+        "search target screens",
+        "test/assistant_record_search_test.dart",
+        "integration_test/profile_motion_test.dart"
+      ],
+      "requiredPermissions": [
+        "entity-specific effective permissions and branch scope"
+      ],
+      "requiredTests": [
+        "per-category result",
+        "exact navigation",
+        "deleted/inaccessible record",
+        "stale request",
+        "parallel start for independent permission-gated repositories",
+        "actual Windows Profile exact member search and record selection"
+      ],
+      "verificationEvidence": "All 26 registered entity categories have exact-selection evidence; all eight report kinds are parameterized and Store sale_return plus purchase_return variants now open the exact document in isolated SQLite UI. A complete per-type permission/branch/deleted/stale-result matrix remains open. This execution added table-driven tests for all 26 registry categories (permission removal and unavailable results), stale response suppression/current-permission recheck, and repository rejection of an unassigned branch across 24 branch-scoped query variants. These are scoped service/widget checks; seeded cross-branch non-leakage and complete actual repository parity for every entity remain open. This execution added table-driven tests for all 26 registry categories (permission removal and unavailable results), stale response suppression/current-permission recheck, and repository rejection of an unassigned branch across 24 branch-scoped query variants. These are scoped service/widget checks; seeded cross-branch non-leakage and complete actual repository parity for every entity remain open.",
+      "remainingBlockers": [
+        "Verify seeded cross-branch result isolation and deleted/stale/access-denied cases against each applicable real repository; conduct manual search-to-exact-record acceptance."
+      ]
+    },
+    {
+      "id": "CONVO-001",
+      "module": "Conversation management",
+      "feature": "Restart-persistent conversation history",
+      "description": "Add scoped conversations, titles, continue/delete/clear, opt-out and safe guide resume with storage suitable for sensitivity.",
+      "dependencies": [
+        "SEC-001",
+        "AI-001"
+      ],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/app/widgets/assistant_workspace.dart",
+        "lib/app/navigation/assistant_conversation_store.dart",
+        "lib/app/navigation/assistant_local_preferences.dart",
+        "lib/app/widgets/workspace_sidebar.dart",
+        "test/assistant_conversation_store_test.dart",
+        "test/assistant_workspace_conversation_test.dart",
+        "test/workspace_workflow_persistence_test.dart",
+        "test/assistant_windows_dpapi_store_test.dart"
+      ],
+      "requiredPermissions": [
+        "authenticated user and workspace isolation",
+        "effective-permission fingerprint revalidation"
+      ],
+      "requiredTests": [
+        "restart persistence",
+        "user isolation",
+        "permission/branch revalidation",
+        "delete/clear/opt-out"
+      ],
+      "verificationEvidence": "Secure DPAPI storage roundtrip passed on Windows; store tests verify account/branch isolation, permission-scope invalidation, bounded/corrupt-safe records; widget tests cover history resume/new/delete/clear and interrupted guide resumption after a new shell/session. Full Flutter suite: 330 passed; Windows acceptance passed.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "SIDEBAR-001",
+      "module": "Smart Sidebar",
+      "feature": "Complete sidebar behavior audit",
+      "description": "Implement and verify groups, nested menus, search/palette, quick create, favorites/reorder, recents, sizing/modes, counters, sync, profile and assistant entry.",
+      "dependencies": [
+        "BASE-001",
+        "SEARCH-001",
+        "ACTION-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/widgets/workspace_sidebar.dart",
+        "lib/app/navigation",
+        "preferences"
+      ],
+      "requiredPermissions": [
+        "effective route/action permissions"
+      ],
+      "requiredTests": [
+        "keyboard/touch/resize/hover/pin/focus",
+        "active route",
+        "persistence",
+        "unauthorized filtering"
+      ],
+      "verificationEvidence": "Targeted tests pass for favorite drag ordering/account isolation, authorized recents, group collapse isolation, pending-sync count/status callback, resize bounds, compact density, focus restore, pin/hover, active-route matching, zero workspace child builds during hover, Ctrl+K palette opening without page rebuild, Quick Create dispatch, and Assistant settings toggles (test/sidebar_favorites_reorder_test.dart, test/sidebar_command_palette_shortcut_test.dart, test/workspace_motion_test.dart, test/system_settings_test.dart, test/shell_chrome_visual_test.dart). Process-restart and complete manual acceptance remain open.",
+      "remainingBlockers": [
+        "Verify process-restart restoration and remaining mode, visibility, counters and group preference combinations; complete manual sidebar acceptance."
+      ]
+    },
+    {
+      "id": "SIDEBAR-002",
+      "module": "Smart Sidebar",
+      "feature": "Exact entity navigation",
+      "description": "Use shared registries for search and route exact selected records with current access revalidation.",
+      "dependencies": [
+        "SEARCH-001",
+        "BASE-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/navigation_service.dart",
+        "lib/app/app_root.dart",
+        "search target screens"
+      ],
+      "requiredPermissions": [
+        "entity and branch access"
+      ],
+      "requiredTests": [
+        "every record type exact selection",
+        "deleted/archived/inaccessible records"
+      ],
+      "verificationEvidence": "Exact row selection has focused UI evidence for 26 registered entity types, including all eight report kinds; selected records are opened/selected by stable IDs in existing module interfaces. Full access and branch matrix remains incomplete.",
+      "remainingBlockers": [
+        "Finish per-entity permission/branch/stale-record matrix and sidebar-to-result manual navigation acceptance."
+      ]
+    },
+    {
+      "id": "SIDEBAR-003",
+      "module": "Sidebar settings",
+      "feature": "Persistent navigation preferences",
+      "description": "Verify scoped width/modes/groups/favorites/recent/visibility preferences and distinguish explicit pin from temporary hover.",
+      "dependencies": [
+        "SIDEBAR-001",
+        "PREF-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/widgets/workspace_sidebar.dart",
+        "assistant local preferences",
+        "Settings UI"
+      ],
+      "requiredPermissions": [
+        "user-scoped preferences; no privilege changes"
+      ],
+      "requiredTests": [
+        "restart and account isolation",
+        "hover doesn't overwrite pinned choice",
+        "resize and accessibility"
+      ],
+      "verificationEvidence": "Favorites order, user isolation, authorized recents, group collapse, compact density, width persistence and actual Settings UI launcher/Favorites/Recent switches are covered in targeted tests. Full process restart and all preference combinations remain unverified.",
+      "remainingBlockers": [
+        "Verify process-restart restoration and all local sidebar mode/visibility/group/counter preferences."
+      ]
+    },
+    {
+      "id": "AI-001",
+      "module": "Local intelligence",
+      "feature": "Offline intent and contextual assistance",
+      "description": "Complete local Arabic/Egyptian/English intent, verified explanation, navigation, workflow, error and quick-action capabilities.",
+      "dependencies": [
+        "KNOW-001",
+        "ACTION-001",
+        "GUIDE-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/navigation_service.dart",
+        "lib/app/widgets/assistant_workspace.dart"
+      ],
+      "requiredPermissions": [
+        "effective destination/action permissions"
+      ],
+      "requiredTests": [
+        "offline intent tests",
+        "ambiguous operation clarification",
+        "context and unknown knowledge"
+      ],
+      "verificationEvidence": "Local workflow matching includes Arabic/Egyptian Arabic and English create-plan, subscription-operation and employee-creation phrases. Assistant foundation tests passed in the current focused run; all intents and contextual workflows remain incomplete.",
+      "remainingBlockers": [
+        "Discover and test all supported intents, clarification paths, offline contexts and permission-change cases."
+      ]
+    },
+    {
+      "id": "AI-002",
+      "module": "AI provider boundary",
+      "feature": "Provider-independent hybrid readiness",
+      "description": "Keep local capabilities independent, expose cloud as unavailable until approved config, never transmit secrets or sensitive records without policy.",
+      "dependencies": [
+        "SEC-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "assistant provider abstractions",
+        "assistant settings"
+      ],
+      "requiredPermissions": [
+        "admin configuration and approved data policy"
+      ],
+      "requiredTests": [
+        "offline fallback",
+        "no credentials in client/logs",
+        "data minimization"
+      ],
+      "verificationEvidence": "Local-only provider exists; no cloud provider configured.",
+      "remainingBlockers": [
+        "external approved credentials and data-handling policy for cloud activation"
+      ]
+    },
+    {
+      "id": "SEC-001",
+      "module": "Security and permissions",
+      "feature": "Complete permission/branch/privacy audit",
+      "description": "Validate all search, navigation, knowledge, guides and actions against effective combined permissions, branch/user scope and changed access.",
+      "dependencies": [
+        "COV-001",
+        "ACTION-001",
+        "SEARCH-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/security",
+        "lib/app/navigation",
+        "repositories"
+      ],
+      "requiredPermissions": [
+        "authoritative effective permission architecture"
+      ],
+      "requiredTests": [
+        "read/create/edit/delete/financial/admin/branch",
+        "permission changes during active guide"
+      ],
+      "verificationEvidence": "Fail-closed UI permission checks now require explicit effective permission sets in Catalog, member registration, Reports, Sessions and Store; protected Settings now requires the session-derived settings.manage decision rather than owner-role fallback. Tests include read-only Catalog with canManage=true, no-store-permissions and owner-role-without-settings.manage cases; exact Members details/QR/print permission tests also pass. This is scoped verification only; no complete module/role/branch matrix is established. This execution also removed the SessionsScreen canManage fallback: session-price editing now checks sessions.prices.manage and the embedded financial report receives only reports.financial; a mismatch regression test with sessions.create but no session-price permission passes. The Sessions permission audit also moved into the data boundary: direct module reads require sessions.view; dedicated Reports filter/detail queries require reports.view. Tests prove a user denied sessions.view cannot read session prices/details while authorized Reports-scoped options remain available. This is still a scoped audit, not the full module/branch matrix. This execution also hardened ProgramRepository: createExternalPerson requires the module create permission; updatePersonDemographics requires edit permission, so create-only cannot edit and edit-only cannot create. Regression coverage in test/program_plans_test.dart passed. This execution also hardened ProgramRepository: createExternalPerson requires the module create permission; updatePersonDemographics requires edit permission, so create-only cannot edit and edit-only cannot create. Regression coverage in test/program_plans_test.dart passed.",
+      "remainingBlockers": [
+        "Audit all remaining modules, dialog entry points, direct service writes, combined permissions, branches and permission changes during active guidance; scoped ProgramRepository checks do not establish global parity."
+      ]
+    },
+    {
+      "id": "ERR-001",
+      "module": "Error and validation help",
+      "feature": "Sanitized validation/error assistant",
+      "description": "Explain verified validation and error codes, including local sequence collisions, without raw SQL/payloads and without claiming repairs.",
+      "dependencies": [
+        "KNOW-001",
+        "SEC-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/navigation_service.dart",
+        "lib/app/widgets/assistant_workspace.dart",
+        "test/assistant_workspace_conversation_test.dart"
+      ],
+      "requiredPermissions": [
+        "same as affected screen/entity"
+      ],
+      "requiredTests": [
+        "error category fixtures",
+        "redaction",
+        "uncertain outcome handling",
+        "no automatic DB repair"
+      ],
+      "verificationEvidence": "Known SQLite sync_outbox.sequence conflict has safe Arabic guidance and regression coverage; assistant output does not expose SQL/payloads or recommend clearing/retrying the outbox. Exhaustive error-source classification and validation coverage remain incomplete.",
+      "remainingBlockers": [
+        "Inventory other validation, permission, storage, network and sync error codes; structured classification/redaction and uncertain-outcome coverage remain incomplete."
+      ]
+    },
+    {
+      "id": "COV-001",
+      "module": "Coverage discovery",
+      "feature": "Verified module completion matrix",
+      "description": "Discover actual modules/routes/tabs/dialogs/forms/fields/buttons/actions/roles/permissions/rules/validations/errors and verify each module slice.",
+      "dependencies": [
+        "BASE-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/**",
+        "test/**",
+        "docs/reports/logic-fit-assistant-inventory-1.0.67.json"
+      ],
+      "requiredPermissions": [
+        "inventory all effective permissions"
+      ],
+      "requiredTests": [
+        "registry/component parity",
+        "documented vs discovered coverage audit"
+      ],
+      "verificationEvidence": "Existing JSON inventory explicitly reports denominator incomplete; current matrix has incomplete denominators.",
+      "remainingBlockers": [
+        "full source discovery"
+      ]
+    },
+    {
+      "id": "COV-002",
+      "module": "Stable UI targets",
+      "feature": "Reusable contextual target metadata",
+      "description": "Register applicable fields, buttons, tabs, filters, dialog actions, dashboard widgets/charts/tables and wizard stages without text/coordinate matching.",
+      "dependencies": [
+        "GUIDE-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "lib/app/catalog_screens.dart",
+        "lib/features/sessions/presentation"
+      ],
+      "requiredPermissions": [
+        "screen access"
+      ],
+      "requiredTests": [
+        "target uniqueness/visibility",
+        "RTL/LTR/resize/scroll/dialog",
+        "Explain Mode cannot trigger operation"
+      ],
+      "verificationEvidence": "139 unique target IDs observed by the foundation test. Latest live widget tests exercise Nutrition and Training editor targets, employee account operations and Reports exact-row selection. Coverage denominator across all screens and controls remains unknown.",
+      "remainingBlockers": [
+        "Complete application-wide screen/control inventory and target verification remain open."
+      ]
+    },
+    {
+      "id": "PREF-001",
+      "module": "Local preferences",
+      "feature": "Account-scoped presentation preferences",
+      "description": "Keep local UI preferences out of SQLite and Sync Outbox, scoped to the correct user; do not store sensitive transcript data in ordinary preferences.",
+      "dependencies": [],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "assistant local preferences",
+        "lib/app/widgets/workspace_sidebar.dart"
+      ],
+      "requiredPermissions": [
+        "active account identity"
+      ],
+      "requiredTests": [
+        "user scoping",
+        "no outbox writes"
+      ],
+      "verificationEvidence": "Existing architecture/report confirms SharedPreferences for presentation preferences and no business DB/outbox schema changes.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "PERF-001",
+      "module": "Performance",
+      "feature": "Flutter Profile-mode measurements",
+      "description": "Measure interactions, UI/raster frames, rebuilds, memory and resource cleanup; resolve measured bottlenecks.",
+      "dependencies": [
+        "BASE-002",
+        "SIDEBAR-001"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "integration_test/profile_motion_test.dart",
+        "test_driver/integration_test.dart",
+        "docs/reports/profile-motion-2026-12-02.json",
+        "lib/app/widgets/workspace_sidebar.dart",
+        "lib/app/widgets/assistant_workspace.dart",
+        "test/assistant_record_search_test.dart"
+      ],
+      "requiredPermissions": [],
+      "requiredTests": [
+        "Windows Profile capture for sidebar, navigation, command palette, assistant, launcher and guide",
+        "production dashboard and tables/charts",
+        "global record search and chat scroll",
+        "longer memory/resource cleanup sampling"
+      ],
+      "verificationEvidence": "Fresh current-source Flutter Profile captured 2026-12-06T16:21Z on HP ProBook 445 G8 / Ryzen 7 5800U / Radeon / Windows 11 Pro, 1920x1080 DPR1, 60Hz Windows CIM, 16.67ms budget; synthetic dashboard/report fixture, in-memory SQLite, 50 synthetic members and report page capped at 25. Actual app: 279 frames, total p50/p95/p99 8.895/25.932/55.131ms; 30/279 (10.75%) over budget. UI build p95/p99 15.342/38.456ms; raster callbacks are not full GPU timing. Dashboard route p95 36.708ms; Reports 25.932ms; exact record selection 38.307ms with 1ms search service and 112ms end-to-end selection. Hover p95 18.263ms and 0 workspace-page builds. Full values and limitations: docs/reports/profile-motion-2026-12-06.json.",
+      "remainingBlockers": [
+        "Dashboard, Reports, exact selection and sidebar hover p95 exceed 16.67ms; UI-build spikes remain, and this sample does not isolate all causes.",
+        "GPU timeline, production-scale dataset, and long-session memory/resource stability remain unmeasured; no performance optimization is verified."
+      ]
+    },
+    {
+      "id": "TEST-001",
+      "module": "Verification",
+      "feature": "Regression suite and skipped tests",
+      "description": "Preserve 289-pass baseline, test new behavior, run applicable full suites and classify all 12 skipped cases without counting them passed.",
+      "dependencies": [
+        "all implementation rows"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "test/**",
+        "integration_test/**",
+        "AGENTS.md"
+      ],
+      "requiredPermissions": [],
+      "requiredTests": [
+        "flutter analyze",
+        "full flutter tests",
+        "Windows acceptance",
+        "permission/search/guide/conversation/sidebar regression"
+      ],
+      "verificationEvidence": "Final-source verification 2026-12-06: dart format on 8 touched Dart files reported 0 changes; flutter analyze --no-pub passed with 0 issues (6.2s); flutter test --no-pub passed 375 tests with 12 skipped (3:09); flutter test --no-pub integration_test/desktop_acceptance_test.dart -d windows --reporter compact passed 1 isolated workflow (2:14 total; build 45.6s). The 12 skipped cases are separately classified in skippedTestLedger and not counted as passes.",
+      "remainingBlockers": [
+        "Complete remaining manual/offline/end-to-end module acceptance; provide historical/import fixtures only if required by a migration/import release. Full functional coverage remains incomplete, so passing regression suites alone do not close product acceptance."
+      ]
+    },
+    {
+      "id": "DATA-001",
+      "module": "Data protection",
+      "feature": "Local-first and outbox safety",
+      "description": "No DB reset, unrelated migration, outbox mutation, unapproved cloud activation, permission/validation bypass or business calculation change.",
+      "dependencies": [],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "AGENTS.md",
+        "lib/data",
+        "lib/features"
+      ],
+      "requiredPermissions": [
+        "existing business permissions"
+      ],
+      "requiredTests": [
+        "review source diff for schema/outbox changes",
+        "existing service tests"
+      ],
+      "verificationEvidence": "Current implementation report states no SQLite migration/business record/Outbox/Supabase changes in prior work.",
+      "remainingBlockers": []
+    },
+    {
+      "id": "REL-001",
+      "module": "Release",
+      "feature": "Windows release and installation gate",
+      "description": "After applicable completion, build/validate version/runtime hashes, backup/rollback, safely install to permanent path and verify SQLite/outbox unchanged.",
+      "dependencies": [
+        "TEST-001",
+        "PERF-001",
+        "all applicable backlog requirements"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceFiles": [
+        "AGENTS.md",
+        "scripts/**",
+        "dist/TOP-GYM"
+      ],
+      "requiredPermissions": [],
+      "requiredTests": [
+        "release build",
+        "hash and version check",
+        "post-install smoke",
+        "database integrity and outbox comparison"
+      ],
+      "verificationEvidence": "2026-12-06 scoped release: Analyze passed; full tests 377 passed/12 skipped; isolated Windows Acceptance passed 1 workflow; Release executable version 1.0.68+20261206; 25 runtime files SHA-256 matched after startup; SQLite integrity ok, FK violations 0, schema 18, all 62 table fingerprints and 125 pending outbox rows unchanged. Backup and 30-file rollback verified before install.",
+      "remainingBlockers": [
+        "The broad Assistant/Smart Sidebar module, manual/offline, and knowledge coverage requirements remain open; this scoped release is not full product acceptance."
+      ]
+    },
+    {
+      "id": "AI-RESUME-001",
+      "module": "Assistant and Guided Workflows",
+      "feature": "Secure resumable guided workflow state",
+      "description": "Persist the active registered workflow ID and current step in the secure user/workspace-scoped store; revalidate current effective permissions and destination on restore; restore paused, never replay completion events, and require explicit user resumption.",
+      "dependencies": [
+        "CONVO-001",
+        "GUIDE-001",
+        "SEC-001"
+      ],
+      "status": "VERIFIED",
+      "sourceFiles": [
+        "lib/app/navigation/assistant_conversation_store.dart",
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "lib/app/widgets/workspace_sidebar.dart",
+        "lib/app/widgets/assistant_workspace.dart",
+        "test/assistant_conversation_store_test.dart",
+        "test/assistant_navigation_foundation_test.dart",
+        "test/workspace_workflow_persistence_test.dart",
+        "test/assistant_workspace_conversation_test.dart"
+      ],
+      "requiredPermissions": [
+        "all permissions defined by the selected workflow",
+        "current route permission"
+      ],
+      "requiredTests": [
+        "DPAPI snapshot store isolation",
+        "invalid permission scope rejection",
+        "restore paused in a fresh shell/session",
+        "explicit resume navigates to current step",
+        "no persisted completion event reuse"
+      ],
+      "verificationEvidence": "Store tests verify identity, workspace and permission-scope isolation; engine test verifies paused restore and no skipped step; shell widget test closes/recreates the shell and restores the guide at the saved step as paused; assistant widget test verifies explicit resume navigates to the workflow route. Full suite passed 330 tests.",
+      "remainingBlockers": []
+    }
+  ],
+  "currentCountEvidence": {
+    "workflows": "49 registered definitions verified by test/assistant_navigation_foundation_test.dart; not proof of complete workflow denominator.",
+    "targetIds": "139 unique registered target IDs verified by the same foundation test; not proof of complete UI target coverage.",
+    "actions": "46 registered definitions verified by the same foundation test; not proof of source action parity.",
+    "searchTypes": "26 registered record types; 26 entity-type exact-selection paths now have focused UI/query evidence. Permission/branch/deleted-record verification remains incomplete for some entities.",
+    "tests": "Combined targeted assistant/search/sidebar/motion/shell/Store run passed 60 tests; later sidebar (2), Command Palette/Quick Create (2), assistant Settings (1) and focused app-shell golden tests passed; Analyze passed. Historical 339 passed/12 skipped is not current-source verification.",
+    "reportExactSelection": "Eight report search kinds are verified in ReportsScreen: selected stable ID is present, a second row is absent; exact query tests use the real branch-scoped GymRepository.",
+    "nutritionTrainingE2E": "Targeted program_plans_test.dart covers meal/food selection, serving quantity/unit, ordering, exercise selection, prescription, reordering and persisted save/retry outcomes.",
+    "employeeOperations": "Targeted users_access_screen_test.dart covers account edit, status, password reset, audit review and exact employee navigation on isolated local data.",
+    "installedVersion": "1.0.68+20261206",
+    "storeReturn": "Both sale_return and purchase_return exact-record selection are asserted in test/store_widget_test.dart.",
+    "releaseRuntimeFiles": "25/25 build files SHA-256 matched the installed runtime after startup.",
+    "releaseDataSafety": "SQLite integrity ok; 0 foreign-key violations; schema 18; all 62 table fingerprints match the pre-install backup; 206 members, 2 local staff, 125 pending outbox rows unchanged.",
+    "releaseArtifacts": "C:\\Users\\B-SMART\\AppData\\Local\\Temp\\top-gym-alpha\\backups\\pre-install-1.0.68-20261206-212611.sqlite (SQLite backup); C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\.rollback\\TOP-GYM-before-1.0.68-20261206-212611 (30-file runtime rollback, SHA-256 verified).",
+    "finalTests": "flutter analyze --no-pub passed; flutter test --no-pub passed 377 with 12 skipped; isolated Windows Acceptance passed 1 workflow.",
+    "profileAfterIndexedStackChange": "docs/reports/profile-motion-2026-12-06-final-release.json; measured candidate was reverted due widget lifecycle regressions, so these metrics are not represented as final installed-source measurements.",
+    "latestProfileInterpretation": "Metrics above are the one measured lazy-mount candidate, which was reverted after widget lifecycle regressions; they are not claimed for the installed stable route stack."
+  },
+  "latestObservedCounts": {
+    "guidedWorkflows": 49,
+    "stableGuideTargetIds": 139,
+    "actionDefinitions": 46,
+    "searchableRecordTypes": 26,
+    "subscriptionExactRecordSearch": "verified in isolated SQLite: both route.activeSubscriptions.view and members.details required; query and selection are branch-scoped; stale ID and mismatched parent rejected; exact existing subscription-history row highlighted",
+    "subscriptionRenewalRetryAndCancel": "Member workflow widget suite passed 24 tests. Failed renewal keeps the draft open; a successful retry completes only after repository save. Canceling the dialog closes the guide and clears its stale target.",
+    "fullFlutterTestsPassed": 377,
+    "fullFlutterTestsSkipped": 12,
+    "flutterAnalyze": "passed 2026-12-06 after final source changes; 0 issues",
+    "windowsAcceptance": "passed 2026-12-06: isolated Windows Debug Acceptance, 1 workflow, 2m40s; disposable SQLite fixture",
+    "windowsDpapiTest": "passed",
+    "fullTestSuiteRunThisExecution": true,
+    "flutterProfileMeasurementsRecorded": true,
+    "windowsProfileHarness": "passed (final source, 2026-12-03T14:16Z; synthetic shell and actual TopGymApp; profile-motion-2026-12-03-followup.json)",
+    "profilePageBuildsDuringSidebarHover": 0,
+    "profileMemoryRssDeltaBytes": 8347648,
+    "latestAcceptanceElapsedSeconds": 87,
+    "releaseBuild": "passed: flutter build windows --release --no-pub --dart-define=TOP_GYM_ALPHA=true; executable metadata 1.0.68+20261206",
+    "installation": "installed and startup verified at dist/TOP-GYM/TOP-GYM.exe; 25 runtime SHA-256 matches",
+    "memberRegistrationTargetsVerified": 21,
+    "memberRegistrationTestHitWarnings": "resolved in widget-test interaction: uses verified visible in-control taps; no warnings in focused run",
+    "catalogPermissionTest": "passed (explicit view-only grants on package, membership type and price screens)",
+    "memberRecordPermissionTest": "passed (selection recheck and QR/member-print UI gates)",
+    "profileShellHoverP95Ms": 19.974,
+    "profileReportsRouteP95Ms": 29.474,
+    "profileDashboardRouteP95Ms": 36.798,
+    "profileExactRecordNavigationP95Ms": 30.555,
+    "profileActualDashboardScrollP95Ms": 16.238,
+    "profileRecordSearchLatencyMs": 1,
+    "profileActualAppFrames": 282,
+    "profileActualAppP95TotalMs": 25.058,
+    "profileActualAppFramesOver16_67ms": 26,
+    "profileActualAppPercentOver16_67ms": 9.22,
+    "profileExactRecordSelectionP95Ms": 25.109,
+    "profileRecordSearchServiceLatencyMs": 1,
+    "profileRecordSelectionUiLatencyMs": 97,
+    "reportsRowsUseLazyList": true,
+    "assistantArabicMojibakeLiteralsRepaired": 43,
+    "assistantOutboxErrorArabicWidgetTest": "passed",
+    "lastCompleteFlutterTestsPassedBeforeCurrentChanges": 339,
+    "lastCompleteFlutterTestsSkipped": 12,
+    "focusedFlutterTestsPassedThisExecution": 102,
+    "profileMeasurementsThisExecution": "docs/reports/profile-motion-2026-12-06-final-release.json; single profile after IndexedStack change, candidate reverted after regression",
+    "employeeCreationWorkflow": "widget E2E passed with isolated in-memory DB; successful provisionStaff result completed the guide",
+    "programEditorGuides": "workout and nutrition stage-target widget tests passed; existing creation failure/retry E2E still passes",
+    "programEditGuides": "focused foundation test verifies Arabic request matching, view+edit permission gating and stage events for both modules; isolated Flutter widget E2E selects exact existing Workout and Nutrition records, opens each editor and verifies a new version before guide completion",
+    "programEditWorkflowTestsPassedThisExecution": 57,
+    "noProductionDataChanges": true,
+    "noSqliteSchemaOrOutboxChanges": true,
+    "noSupabaseOrExternalAiActivation": true,
+    "subscriptionWorkflowFocusedTestsPassedThisExecution": 55,
+    "employeePermissionWorkflow": "widget/repository E2E passed using isolated in-memory SQLite; requires route.usersAccess.view and users.permissions.manage; owner/service checks preserved",
+    "employeePermissionWorkflowTargets": 4,
+    "subscriptionUnfreezeWorkflow": "actual UI and repository widget test passed on isolated in-memory SQLite; freeze row is persisted as resumed and the guide only completes after success",
+    "subscriptionFocusedTestsPassed": 52,
+    "subscriptionRecordTypesAdded": 1,
+    "programManagementGuides": "Workout/Nutrition status and confirmed archive E2E passed on isolated SQLite; PDF preview/export targets tested for both, forced save failure remained retryable, successful retry completed workflow.",
+    "programPdfLifecycleFix": "localized PDF generation moved from initState to didChangeDependencies; bilingual preview/export widget test passed for both plan kinds.",
+    "programManagementFocusedTestsPassedThisExecution": 60,
+    "windowsAcceptanceThisExecution": true,
+    "exactReportKindsUiSelectionVerified": 8,
+    "exactReportKindsUiSelectionEvidence": "test/assistant_report_record_selection_test.dart: attendance, sessions, freezes, subscriptions, collections, refunds, adjustments and balances each open only the selected stable-ID row while a second row is excluded.",
+    "exactRecordTypeUiCoverage": "The 26 registered entity types have focused exact selection coverage across member/catalog/subscription, Store, employee, session-price, nutrition/training plan and eight report-kind tests. Full permission/branch isolation parity across every type remains open.",
+    "storeReturnVariantGap": "The storeReturn entity type was tested with a sale-return record; purchase-return variant needs a separate exact-selection assertion.",
+    "focusedSidebarAssistantTestsPassedThisExecution": 60,
+    "storeWidgetExactReturnVariants": "passed: exact selected sale_return and purchase_return documents opened in isolated SQLite UI",
+    "appShellPricesGolden": "passed after refreshing one expected image from current-source 8-pixel antialias rendering; exact comparison and assertions remain enabled",
+    "finalAnalyzeThisExecution": "passed after final sidebar test changes",
+    "fullFlutterTestsThisExecution": true,
+    "sidebarTestsAfterFinalAcceptanceExpansion": 2,
+    "sidebarCommandPaletteAndQuickCreateTests": "2 passed: actual WorkspaceSidebarHost Ctrl+K opens command input without page rebuild; Quick Create selects and dispatches registered action",
+    "assistantSidebarSettingsWidgetTest": "passed: launcher, Favorites and Recent switches persist per account through the actual Settings screen",
+    "profileWindowsProfileFrames": 282,
+    "fullTestSuiteElapsedSeconds": 189,
+    "installedVersion": "1.0.68+20261206",
+    "runtimeRollback": "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\.rollback\\TOP-GYM-before-1.0.68-20261206-212611; 30 files and all SHA-256 hashes verified before replacement",
+    "sqliteBackup": "C:\\Users\\B-SMART\\AppData\\Local\\Temp\\top-gym-alpha\\backups\\pre-install-1.0.68-20261206-212611.sqlite; all 62 table fingerprints match, integrity ok, foreign keys 0",
+    "postInstallData": "all 62 table fingerprints match backup; member 206, local staff 2, pending outbox 125 unchanged",
+    "profileIndexedStackCandidateDashboardP95Ms": 36.798,
+    "profileIndexedStackCandidateReportsP95Ms": 29.474,
+    "profileIndexedStackCandidateRecordSelectionP95Ms": 30.555,
+    "profileIndexedStackCandidateHoverP95Ms": 19.974,
+    "profileIndexedStackCandidateHoverWorkspaceBuilds": 0,
+    "profileIndexedStackCandidateReverted": true
+  },
+  "skippedTestLedger": [
+    {
+      "file": "test/alpha_copy_migration_test.dart",
+      "reason": "TOP_GYM_ALPHA_MIGRATION_COPY disposable v3 database copy is absent",
+      "classification": "HISTORICAL_FIXTURE_REQUIRED_NOT_RUN",
+      "releaseRelevance": "Not required for this no-schema-change assistant work; do not substitute the live database."
+    },
+    {
+      "file": "test/alpha_v16_copy_migration_test.dart",
+      "reason": "TOP_GYM_ALPHA_V16_MIGRATION_COPY disposable v15 database copy is absent",
+      "classification": "HISTORICAL_FIXTURE_REQUIRED_NOT_RUN",
+      "releaseRelevance": "Not required for this no-schema-change assistant work; do not substitute the live database."
+    },
+    {
+      "file": "test/branch_v7_copy_migration_test.dart",
+      "reason": "TOP_GYM_BRANCH_V7_MIGRATION_COPY isolated v6 copy is absent",
+      "classification": "HISTORICAL_FIXTURE_REQUIRED_NOT_RUN",
+      "releaseRelevance": "Branch migration-specific; not altered by this change."
+    },
+    {
+      "file": "test/local_supabase_sync_integration_test.dart",
+      "reason": "Explicit local Supabase URL, publishable key and service-role key/test stack are not configured",
+      "classification": "OPTIONAL_LOCAL_CLOUD_INFRASTRUCTURE_NOT_CONFIGURED",
+      "releaseRelevance": "No Supabase activation or sync changes authorized; do not configure Production."
+    },
+    {
+      "file": "test/local_staff_v10_migration_copy_test.dart",
+      "reason": "TOP_GYM_USERS_V10_MIGRATION_COPY disposable v9 database copy is absent",
+      "classification": "HISTORICAL_FIXTURE_REQUIRED_NOT_RUN",
+      "releaseRelevance": "Not required for this no-schema-change assistant work."
+    },
+    {
+      "file": "test/member_photo_storage_test.dart",
+      "reason": "LOGIC_FIT_MEMBER_PHOTO_MIGRATION_COPY fixture is absent",
+      "classification": "HISTORICAL_FIXTURE_REQUIRED_NOT_RUN",
+      "releaseRelevance": "Media migration-specific; no storage schema changed."
+    },
+    {
+      "file": "test/member_photo_storage_test.dart",
+      "reason": "LOGIC_FIT_STAFF_PHOTO_MIGRATION_COPY fixture is absent",
+      "classification": "HISTORICAL_FIXTURE_REQUIRED_NOT_RUN",
+      "releaseRelevance": "Media migration-specific; no storage schema changed."
+    },
+    {
+      "file": "test/permission_v11_migration_test.dart",
+      "reason": "TOP_GYM_ALPHA_V11_MIGRATION_COPY disposable v10 backup copy is absent",
+      "classification": "HISTORICAL_FIXTURE_REQUIRED_NOT_RUN",
+      "releaseRelevance": "No permission schema change; retain the test for migration releases."
+    },
+    {
+      "file": "test/session_v8_migration_copy_test.dart",
+      "reason": "Verified LOGIC_FIT_V7_BACKUP database copy is absent",
+      "classification": "HISTORICAL_FIXTURE_REQUIRED_NOT_RUN",
+      "releaseRelevance": "Session migration-specific; no migration was made."
+    },
+    {
+      "file": "test/store_persistence_test.dart",
+      "reason": "Verified v8 database backup fixture is absent",
+      "classification": "HISTORICAL_FIXTURE_REQUIRED_NOT_RUN",
+      "releaseRelevance": "Store migration-specific; no migration was made."
+    },
+    {
+      "file": "test/tenant_import_integration_test.dart",
+      "reason": "Explicit tenant import source and isolated destination paths are absent",
+      "classification": "ISOLATED_IMPORT_FIXTURES_REQUIRED_NOT_RUN",
+      "releaseRelevance": "No tenant import behavior changed."
+    },
+    {
+      "file": "test/training_media_import_integration_test.dart",
+      "reason": "Disposable database, manifest and image-root fixtures are absent",
+      "classification": "ISOLATED_MEDIA_FIXTURES_REQUIRED_NOT_RUN",
+      "releaseRelevance": "No training-media import behavior changed."
+    }
+  ],
+  "moduleOperationAudit": {
+    "sessionPrices": {
+      "status": "PARTIALLY_VERIFIED",
+      "supportedOperations": [
+        "create missing session price",
+        "edit amount",
+        "activate/deactivate",
+        "set/clear default subject to active-default invariant",
+        "inspect price history"
+      ],
+      "archiveOperation": {
+        "status": "NOT_APPLICABLE",
+        "evidence": "Source review of Sessions UI, session_dialogs.dart, SessionsRepository, session_prices schema, action registry and workflow registry found no session-price archive control, repository operation, archive column, assistant action, or workflow. Existing control is active/inactive; package-price archiving is a separate supported operation."
+      },
+      "evidenceFiles": [
+        "lib/features/sessions/presentation/sessions_screen.dart",
+        "lib/features/sessions/presentation/session_dialogs.dart",
+        "lib/features/sessions/data/sessions_repository.dart",
+        "lib/data/local/app_database.dart",
+        "lib/app/navigation/assistant_action_registry.dart",
+        "lib/app/navigation/guided_workflow_engine.dart",
+        "test/sessions_widget_test.dart",
+        "test/sessions_test.dart"
+      ],
+      "remainingVerification": "Complete full Catalog operation/permission denominator and denied/failed-path coverage; this finding only closes archive applicability for session prices."
+    },
+    "memberDetailPermissionAudit": {
+      "status": "VERIFIED_FOR_SCOPED_PERMISSION_FIX",
+      "evidence": "members.details is rechecked on assistant record selection; QR tab/launcher and QR print require members.qr; membership print requires members.print; tested with isolated in-memory database.",
+      "remaining": "Full Members module source-parity and permission matrix remain IN_PROGRESS."
+    },
+    "programManagement": {
+      "status": "PARTIALLY_VERIFIED",
+      "supportedOperations": [
+        "create",
+        "edit as new version",
+        "change status",
+        "archive with confirmation",
+        "PDF preview",
+        "PDF save",
+        "PDF print"
+      ],
+      "operationPermissions": {
+        "status": "module view plus module edit",
+        "archive": "module view plus module archive",
+        "pdf": "module view plus module print/export"
+      },
+      "evidence": [
+        "Current isolated widget E2E verifies Workout and Nutrition status changes and confirmed archive through the existing repositories.",
+        "PDF preview/save tests verify stable targets, keep a failed save retryable and complete only after a successful file path is returned.",
+        "Nutrition/Training editor guide tests exercise real food/meal selection, quantity/unit edits and ordering, and exercise selection/prescription/reordering through persisted plan results."
+      ],
+      "remainingVerification": "Full application screen/field/permission denominator remains open; manually verify conditional stages, cancellation, print behavior and all remaining role/branch outcomes."
+    }
+  },
+  "manualAcceptanceChecklist": [
+    {
+      "id": "screens_documented",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "Inventory denominator not established; registries and descriptions are partial."
+    },
+    {
+      "id": "fields_and_buttons_explained",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "Focused targets exist in Members/Catalog/session price only; application-wide control inventory remains incomplete."
+    },
+    {
+      "id": "effective_permissions_covered",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "Members-specific QR/details/print and scoped Catalog protections remain tested. This run additionally covered fail-closed Catalog, member registration, Reports, Sessions, Store and Settings UI gates; full application permission/branch matrix is still open."
+    },
+    {
+      "id": "guidable_operations",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "49 workflows are registered; latest targeted E2E verifies nutrition/training editor stages and employee account operations. Full operation denominator and full manual acceptance remain open."
+    },
+    {
+      "id": "assistant_guides_in_actual_screens",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "Widget verification covers employee account creation and workout/nutrition editor targets. Full manual acceptance across every workflow was not performed."
+    },
+    {
+      "id": "exact_record_navigation",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "Automated exact-selection UI coverage now spans 26 registered entity types, including all 8 report types; manual acceptance across every category was not performed. Permission/branch/deleted/stale checks remain partly outstanding."
+    },
+    {
+      "id": "conversation_persistence_after_restart",
+      "status": "IMPLEMENTED",
+      "manualVerified": false,
+      "evidence": "Automated store recreation, account/branch/permission isolation, delete/clear, disabled persistence and paused-guide restoration tests passed (12 targeted tests, plus included in final suite). This does not constitute a manual full application process-restart acceptance."
+    },
+    {
+      "id": "smart_sidebar_interactions",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "Automated targeted interactions passed for favorite ordering/account isolation, authorized recents, group collapse, pending-sync count/status callback, resize clamps, compact density, focus restore, pin/hover, active route, zero page rebuilds during hover, Ctrl+K, Quick Create dispatch and actual assistant Settings toggles. Process restart and complete manual acceptance remain incomplete."
+    },
+    {
+      "id": "offline_local_assistance",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "Local deterministic architecture exists; full disconnected application manual scenario was not executed in this run."
+    },
+    {
+      "id": "performance_measured",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "One Profile run after the IndexedStack candidate change is recorded in docs/reports/profile-motion-2026-12-06-final-release.json. Candidate p95: Dashboard 36.798ms, Reports 29.474ms, record selection 30.555ms, hover 19.974ms; hover caused 0 page builds. Candidate was reverted after widget lifecycle regressions. Stable 60 FPS is not demonstrated."
+    },
+    {
+      "id": "release_gate",
+      "status": "IN_PROGRESS",
+      "manualVerified": false,
+      "evidence": "Scoped release build/install gate passed 2026-12-06. Full Assistant/Smart Sidebar functional checklist remains incomplete and is tracked in the module backlog."
+    },
+    {
+      "id": "backup_and_rollback_before_install",
+      "status": "VERIFIED",
+      "manualVerified": true,
+      "evidence": "2026-12-06: SQLite backup and runtime rollback created before replacement; backup content matched source, rollback 30 files SHA-256 verified; post-install all 62 table fingerprints and the 125 pending outbox rows matched. See release report."
+    }
+  ],
+  "latestProfileRun": "docs/reports/profile-motion-2026-12-06-final-release.json",
+  "permissionFailClosedAudit": {
+    "status": "PARTIALLY_VERIFIED",
+    "changes": [
+      "Catalog package, membership-type and price controls fail closed when specific effective permission codes are absent, regardless of generic canManage.",
+      "Member registration, Reports, Sessions and Store UI guards fail closed when effective permission codes are absent.",
+      "Protected Settings requires an explicit session-derived settings.manage decision; role name is not a substitute.",
+      "SessionsScreen no longer accepts a broad canManage boolean: session-price edit controls require sessions.prices.manage, and embedded session reports use reports.financial only.",
+      "Session-price edit requires sessions.prices.manage; embedded report permission is reports.financial. SessionsRepository protects direct session reads with sessions.view and provides separate Reports-scoped read methods under reports.view."
+    ],
+    "tests": [
+      "test/catalog_tabs_test.dart: route-view-only permission remains read-only when canManage=true.",
+      "test/catalog_screens_visual_test.dart: positive UI fixture passes owner.permissionCodes.",
+      "test/member_registration_dialog_test.dart: effective permissions passed explicitly.",
+      "test/store_widget_test.dart: real owner.permissionCodes passed explicitly.",
+      "test/system_settings_test.dart: owner role with no effective settings permission cannot reset or edit club name.",
+      "test/sessions_widget_test.dart, test/reports_test.dart and test/permission_access_test.dart are included in the passing complete suite.",
+      "test/sessions_widget_test.dart: a caller with sessions.create but without sessions.prices.manage cannot see the session-price edit control; full sessions widget tests pass.",
+      "test/sessions_test.dart: denying sessions.view blocks session prices/details, while branch-scoped report filter options remain available to a staff user with reports.view. Profile test caught and verified removal of the reports-screen permission mismatch."
+    ],
+    "limitations": "This is not an application-wide role/action/branch permission matrix. Direct service authorization and additional modules still require systematic verification."
+  },
+  "searchableRecordTypeAudit": {
+    "registeredCount": 26,
+    "exactSelectionWidgetEvidenceCount": 26,
+    "accessMatrixStatus": "IN_PROGRESS",
+    "types": [
+      {
+        "entityType": "member",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "MembersScreen exact details selection",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "subscription",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Member history highlights exact subscription ID",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "plan",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Package details dialog selects exact package",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "type",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Membership-type details dialog selects exact type",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "price",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Pricing details dialog selects exact price",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "exercise",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Exercise detail dialog selects exact library item",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "food",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Food detail dialog selects exact library item",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "expense",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Expense detail dialog selects exact expense",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "report:attendance",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "ReportsScreen filters exact attendance row",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "report:sessions",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "ReportsScreen filters exact session row",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "report:freezes",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "ReportsScreen filters exact freeze row",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "report:subscriptions",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "ReportsScreen filters exact subscription row",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "report:collections",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "ReportsScreen filters exact collection row",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "report:refunds",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "ReportsScreen filters exact refund row",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "report:adjustments",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "ReportsScreen filters exact adjustment row",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "report:balances",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "ReportsScreen filters exact balance row",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "workoutPlan",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Workout plan detail/editor opens exact plan",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "nutritionPlan",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Nutrition plan detail/editor opens exact plan",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "employee",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Users/access selects exact account",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "sessionPrice",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Sessions highlights exact initial price row",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "storeProduct",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Store product exact detail selection",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "storeCustomer",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Store customer exact detail selection",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "storeSupplier",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Store supplier exact detail selection",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "storeSale",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Store sale exact detail selection",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "storePurchase",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "Store purchase exact detail selection",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      },
+      {
+        "entityType": "storeReturn",
+        "exactSelectionStatus": "VERIFIED",
+        "evidence": "StoreScreen opens exact selected sale-return and purchase-return documents; both variants verified through isolated StoreRepository and widget UI in test/store_widget_test.dart.",
+        "permissionBranchDeletedAndStaleMatrix": "PARTIALLY_VERIFIED; complete matrix not yet established"
+      }
+    ]
+  }
+}

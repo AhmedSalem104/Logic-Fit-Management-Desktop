@@ -1,0 +1,70 @@
+{
+  "product": "Logic Fit / TOP GYM",
+  "version": "1.0.54+20261129",
+  "releaseDate": "2026-11-29",
+  "installedAt": "2026-11-29T16:00:35+02:00",
+  "stableExecutable": "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\TOP-GYM\\TOP-GYM.exe",
+  "executableSha256": "5D4B0EB0C7B69DEDE63AD53D0E9E7C7E52DC322A484AD5811ED70AECCD0116A7",
+  "appSoSha256": "27A841EC8B2A8A7CCBDE2E447A53F1FB7591CAB94B43C2BCF00A26DB09632EAA",
+  "runtimeBundleSha256": "0e3512483e7b0622cb08a7c6c9dc98a508c0be80a3720481322c3af9a91b8fb6",
+  "runtimeBundleHashDefinition": "SHA-256 of sorted UTF-8 lines: relative-path|file-sha256 for Windows Release runtime files",
+  "runtimeFilesVerified": 25,
+  "schemaVersion": 18,
+  "installStatus": "verified",
+  "rollback": "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\.rollback\\TOP-GYM-before-1.0.53-20261129-155617",
+  "rollbackFiles": 30,
+  "rollbackBundleSha256": "13311cb35c8c23c7e8eeab23a530fc0ac6fae73a2cecc599cc2bbf301e6b05da",
+  "rollbackHashVerified": true,
+  "startupCheck": {
+    "visible": true,
+    "windowTitle": "Logic Fit",
+    "processId": 26316,
+    "processPath": "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\TOP-GYM\\TOP-GYM.exe",
+    "responding": true,
+    "leftOpen": true,
+    "elapsedSeconds": 8.17
+  },
+  "database": {
+    "path": "%TEMP%\\top-gym-alpha\\top_gym_alpha.sqlite",
+    "schemaVersion": 18,
+    "integrity": "ok",
+    "foreignKeyViolations": 0,
+    "tableCount": 62,
+    "tableCountsMatchPreInstallSnapshot": true,
+    "members": 205,
+    "subscriptions": 259,
+    "payments": 251,
+    "refunds": 3,
+    "attendanceVisits": 434,
+    "auditLogs": 4727,
+    "validPaymentsMinor": 8500968,
+    "refundsMinor": 26000,
+    "outboxRows": 110,
+    "outboxStates": {
+      "pending": 110
+    },
+    "outboxIdentityStateSha256": "1ce08e213d26fc9a92935a0b88e0b944d129d2411aa42e1be8e61482a4b7c65a",
+    "outboxMatchesPreInstallSnapshot": true,
+    "outboxSyncPerformed": false
+  },
+  "checks": {
+    "dartFormat": "PASS: changed Dart files formatted",
+    "flutterAnalyze": "PASS: no issues (83.6s)",
+    "focusedTests": "PASS: 12 tests in test/program_plans_test.dart",
+    "windowsReleaseBuild": "PASS: Windows Release 1.0.54+20261129 (101.7s)",
+    "installedRuntimeHashes": "PASS: 25/25 match validated build",
+    "installedStartup": "PASS: Logic Fit opened/responding from permanent path; left open",
+    "sqliteAfterInstall": "PASS: integrity ok; 0 FK violations; exact 62-table snapshot match",
+    "financialTotals": "PASS: payment/refund totals unchanged",
+    "outbox": "PASS: all 110 pending operations and identity/state digest unchanged; no sync/replay/ack",
+    "supabase": "UNCHANGED; synchronization not enabled"
+  },
+  "timing": {
+    "flutterAnalyzeSeconds": 83.6,
+    "focusedTestsElapsedSeconds": 20.5,
+    "windowsReleaseBuildSeconds": 101.7,
+    "installCopyAndVerificationCommandSeconds": null,
+    "startupCheckSeconds": 8.17,
+    "note": "Direct copy and first hash loop completed; the subsequent PowerShell metadata hash helper was unsupported. A compatible Python verifier then confirmed all 25 runtime files. Exact copy-only elapsed time was not captured."
+  }
+}

@@ -1,0 +1,846 @@
+{
+  "storeTitle": [
+    "المتجر",
+    "Store"
+  ],
+  "storeDashboard": [
+    "نظرة المتجر",
+    "Store overview"
+  ],
+  "storeProducts": [
+    "المنتجات",
+    "Products"
+  ],
+  "storeSales": [
+    "المبيعات ونقطة البيع",
+    "Sales & POS"
+  ],
+  "storePurchases": [
+    "المشتريات",
+    "Purchases"
+  ],
+  "storeSuppliers": [
+    "الموردون",
+    "Suppliers"
+  ],
+  "storeInventory": [
+    "المخزون",
+    "Inventory"
+  ],
+  "storeCustomers": [
+    "العملاء والحسابات",
+    "Customers & accounts"
+  ],
+  "storeReturns": [
+    "المرتجعات",
+    "Returns"
+  ],
+  "storeReports": [
+    "تقارير المتجر",
+    "Store reports"
+  ],
+  "storeSubtitle": [
+    "بيع ومخزون وحسابات مرتبطة بالفرع الحالي",
+    "Sales, stock and accounts in the current branch"
+  ],
+  "storeAdd": [
+    "إضافة",
+    "Add"
+  ],
+  "storeSave": [
+    "حفظ واعتماد",
+    "Save & post"
+  ],
+  "storeCancel": [
+    "إلغاء",
+    "Cancel"
+  ],
+  "storeClose": [
+    "إغلاق",
+    "Close"
+  ],
+  "storeEdit": [
+    "تعديل",
+    "Edit"
+  ],
+  "storeDetails": [
+    "التفاصيل",
+    "Details"
+  ],
+  "storeArchive": [
+    "إيقاف / أرشفة",
+    "Deactivate / archive"
+  ],
+  "storeActivate": [
+    "تفعيل",
+    "Activate"
+  ],
+  "storeSearch": [
+    "بحث بالاسم أو الكود أو الباركود",
+    "Search name, code or barcode"
+  ],
+  "storeRefresh": [
+    "تحديث",
+    "Refresh"
+  ],
+  "storeAll": [
+    "الكل",
+    "All"
+  ],
+  "storeActive": [
+    "النشطة",
+    "Active"
+  ],
+  "storeInactive": [
+    "المؤرشفة",
+    "Archived"
+  ],
+  "storeEmpty": [
+    "لا توجد نتائج مطابقة",
+    "No matching records"
+  ],
+  "storeRetry": [
+    "إعادة المحاولة",
+    "Retry"
+  ],
+  "storeSaved": [
+    "تم الحفظ بنجاح",
+    "Saved successfully"
+  ],
+  "storeFailed": [
+    "تعذّر الحفظ. راجع البيانات وحاول مجددًا.",
+    "Could not save. Check the entries and try again."
+  ],
+  "storeConfirm": [
+    "تأكيد الإجراء",
+    "Confirm action"
+  ],
+  "storeConfirmBody": [
+    "سيتم تسجيل هذا الإجراء باسمك في سجل التدقيق. هل تريد المتابعة؟",
+    "This action will be recorded under your account in the audit history. Continue?"
+  ],
+  "storeName": [
+    "الاسم",
+    "Name"
+  ],
+  "storeNameEn": [
+    "الاسم بالإنجليزية (اختياري)",
+    "English name (optional)"
+  ],
+  "storeBrand": [
+    "العلامة التجارية",
+    "Brand"
+  ],
+  "storeDescription": [
+    "الوصف",
+    "Description"
+  ],
+  "storeCategory": [
+    "الفئة",
+    "Category"
+  ],
+  "storeCategories": [
+    "الفئات",
+    "Categories"
+  ],
+  "storeKind": [
+    "النوع",
+    "Type"
+  ],
+  "storeSimple": [
+    "منتج بسيط",
+    "Simple product"
+  ],
+  "storeVariants": [
+    "منتج بمتغيرات",
+    "Product with variants"
+  ],
+  "storeSku": [
+    "كود SKU",
+    "SKU code"
+  ],
+  "storeBarcode": [
+    "باركود (اختياري)",
+    "Barcode (optional)"
+  ],
+  "storeAttributes": [
+    "المتغيرات: المقاس=L، اللون=أسود",
+    "Attributes: size=L, color=black"
+  ],
+  "storePrice": [
+    "سعر البيع",
+    "Selling price"
+  ],
+  "storeReorder": [
+    "حد التنبيه",
+    "Reorder point"
+  ],
+  "storeCost": [
+    "تكلفة الوحدة",
+    "Unit cost"
+  ],
+  "storeQuantity": [
+    "الكمية",
+    "Quantity"
+  ],
+  "storeMain": [
+    "المخزن الرئيسي",
+    "Main warehouse"
+  ],
+  "storeRetail": [
+    "منفذ البيع",
+    "Retail outlet"
+  ],
+  "storeQuarantine": [
+    "تالف / عزل",
+    "Damaged / quarantine"
+  ],
+  "storeSaleable": [
+    "صالح للبيع",
+    "Saleable"
+  ],
+  "storeStock": [
+    "الرصيد",
+    "Stock"
+  ],
+  "storePriceHistory": [
+    "سجل الأسعار",
+    "Price history"
+  ],
+  "storeMovements": [
+    "سجل الحركات",
+    "Movement history"
+  ],
+  "storeAddSku": [
+    "إضافة متغير / SKU",
+    "Add variant / SKU"
+  ],
+  "storePhone": [
+    "الهاتف (اختياري)",
+    "Phone (optional)"
+  ],
+  "storeEmail": [
+    "البريد (اختياري)",
+    "Email (optional)"
+  ],
+  "storeAddress": [
+    "العنوان (اختياري)",
+    "Address (optional)"
+  ],
+  "storeCustomer": [
+    "العميل",
+    "Customer"
+  ],
+  "storeSupplier": [
+    "المورد",
+    "Supplier"
+  ],
+  "storeWalkIn": [
+    "عميل عام — سداد كامل",
+    "Walk-in — full payment"
+  ],
+  "storeNewSale": [
+    "بيع جديد",
+    "New sale"
+  ],
+  "storeNewPurchase": [
+    "استلام مشتريات",
+    "Receive purchase"
+  ],
+  "storeCart": [
+    "بنود الفاتورة",
+    "Invoice lines"
+  ],
+  "storeAddLine": [
+    "إضافة بند",
+    "Add line"
+  ],
+  "storeRemove": [
+    "إزالة",
+    "Remove"
+  ],
+  "storeDiscount": [
+    "خصم الفاتورة",
+    "Invoice discount"
+  ],
+  "storeLineDiscount": [
+    "خصم البند",
+    "Line discount"
+  ],
+  "storeNone": [
+    "بدون",
+    "None"
+  ],
+  "storeAmount": [
+    "مبلغ ثابت",
+    "Fixed amount"
+  ],
+  "storePercent": [
+    "نسبة %",
+    "Percentage %"
+  ],
+  "storeValue": [
+    "القيمة",
+    "Value"
+  ],
+  "storeShipping": [
+    "الشحن — لا يوزع على تكلفة المنتج",
+    "Shipping — excluded from unit cost"
+  ],
+  "storeCash": [
+    "نقدي",
+    "Cash"
+  ],
+  "storeTransfer": [
+    "تحويل يدوي",
+    "Manual transfer"
+  ],
+  "storeWallet": [
+    "محفظة — تسجيل يدوي",
+    "Wallet — manual record"
+  ],
+  "storeCreditUse": [
+    "استخدام رصيد دائن",
+    "Use credit balance"
+  ],
+  "storeMoneyConfirmed": [
+    "أقر باستلام / دفع المبالغ الموضحة فعليًا",
+    "I confirm the displayed amounts were actually received / paid"
+  ],
+  "storeDue": [
+    "تاريخ الاستحقاق",
+    "Due date"
+  ],
+  "storeNotes": [
+    "ملاحظات",
+    "Notes"
+  ],
+  "storeTotal": [
+    "الإجمالي",
+    "Total"
+  ],
+  "storePaid": [
+    "المحصّل / المسدد",
+    "Collected / paid"
+  ],
+  "storeOutstanding": [
+    "المستحق",
+    "Outstanding"
+  ],
+  "storeNet": [
+    "صافي المبيعات",
+    "Net sales"
+  ],
+  "storeReceipt": [
+    "تسجيل دفعة",
+    "Record payment"
+  ],
+  "storeReturn": [
+    "تسجيل مرتجع",
+    "Record return"
+  ],
+  "storeRefund": [
+    "رد يدوي",
+    "Manual refund"
+  ],
+  "storeDebtReduction": [
+    "تخفيض المستحق",
+    "Reduce outstanding"
+  ],
+  "storeCredit": [
+    "رصيد دائن",
+    "Credit balance"
+  ],
+  "storeDamaged": [
+    "البضاعة المرتجعة تالفة",
+    "Returned goods are damaged"
+  ],
+  "storeReason": [
+    "السبب الإلزامي",
+    "Required reason"
+  ],
+  "storeReturnHint": [
+    "اختر كميات من الفاتورة الأصلية؛ التسوية يجب أن تساوي قيمة المرتجع بعد الخصومات.",
+    "Choose original invoice quantities. Settlement must equal the return value after discounts."
+  ],
+  "storeReturned": [
+    "سبق إرجاعه",
+    "Already returned"
+  ],
+  "storeReturnValue": [
+    "قيمة المرتجع",
+    "Return value"
+  ],
+  "storeAvailableCredit": [
+    "الرصيد الدائن المتاح",
+    "Available credit"
+  ],
+  "storeTransferStock": [
+    "تحويل مخزني",
+    "Stock transfer"
+  ],
+  "storeFrom": [
+    "من المخزن",
+    "From location"
+  ],
+  "storeTo": [
+    "إلى المخزن",
+    "To location"
+  ],
+  "storeCount": [
+    "اعتماد جرد",
+    "Approve stock count"
+  ],
+  "storeActual": [
+    "الكمية الفعلية",
+    "Actual quantity"
+  ],
+  "storeExpected": [
+    "الكمية المتوقعة",
+    "Expected quantity"
+  ],
+  "storeRevision": [
+    "نسخة الرصيد",
+    "Stock revision"
+  ],
+  "storePrint": [
+    "معاينة وطباعة PDF",
+    "Preview & print PDF"
+  ],
+  "storeSavePdf": [
+    "حفظ PDF",
+    "Save PDF"
+  ],
+  "storeAttach": [
+    "إرفاق إثبات / صورة",
+    "Attach evidence / image"
+  ],
+  "storeAttachments": [
+    "المرفقات",
+    "Attachments"
+  ],
+  "storeOpenAttachment": [
+    "فتح المرفق",
+    "Open attachment"
+  ],
+  "storePeriod": [
+    "الفترة",
+    "Period"
+  ],
+  "storeToday": [
+    "اليوم",
+    "Today"
+  ],
+  "storeWeek": [
+    "آخر 7 أيام",
+    "Last 7 days"
+  ],
+  "storeMonth": [
+    "هذا الشهر",
+    "This month"
+  ],
+  "storeYear": [
+    "هذه السنة",
+    "This year"
+  ],
+  "storeCustom": [
+    "فترة مخصصة",
+    "Custom period"
+  ],
+  "storeOffline": [
+    "محلي — لا تتم مزامنة المتجر",
+    "Local — Store synchronization is disabled"
+  ],
+  "storeEstimate": [
+    "ربح تقديري بتكلفة آخر شراء محفوظة وقت البيع، دون الشحن. الوحدات مجهولة التكلفة مستبعدة.",
+    "Estimated profit uses the last purchase cost snapshotted at sale, excluding shipping. Unknown-cost units are excluded."
+  ],
+  "storeCurrentStock": [
+    "أرصدة المخزون والذمم حالية؛ فلاتر الفترة تخص تاريخ إنشاء المستند.",
+    "Stock and outstanding balances are current; period filters use document creation dates."
+  ],
+  "storeSale": [
+    "بيع",
+    "Sale"
+  ],
+  "storePurchase": [
+    "شراء",
+    "Purchase"
+  ],
+  "storeSaleReturn": [
+    "مرتجع بيع",
+    "Sales return"
+  ],
+  "storePurchaseReturn": [
+    "مرتجع مورد",
+    "Supplier return"
+  ],
+  "storeStockTransfer": [
+    "تحويل مخزني",
+    "Stock transfer"
+  ],
+  "storeStockCount": [
+    "جرد",
+    "Stock count"
+  ],
+  "storeReceivables": [
+    "ذمم العملاء",
+    "Customer receivables"
+  ],
+  "storePayables": [
+    "ذمم الموردين",
+    "Supplier payables"
+  ],
+  "storeCollections": [
+    "التحصيلات والمدفوعات",
+    "Collections & payments"
+  ],
+  "storePerformance": [
+    "حركة المنتجات والربح التقديري",
+    "Product movement & estimated profit"
+  ],
+  "storeRecords": [
+    "السجلات",
+    "Records"
+  ],
+  "storeNumber": [
+    "الرقم",
+    "Number"
+  ],
+  "storeDate": [
+    "التاريخ",
+    "Date"
+  ],
+  "storeActor": [
+    "الموظف",
+    "Staff"
+  ],
+  "storeMethod": [
+    "الطريقة",
+    "Method"
+  ],
+  "storeLocation": [
+    "الموقع",
+    "Location"
+  ],
+  "storeCondition": [
+    "حالة البضاعة",
+    "Condition"
+  ],
+  "storeDifference": [
+    "فرق الجرد",
+    "Count difference"
+  ],
+  "storeLowStock": [
+    "أرصدة عند حد التنبيه",
+    "Stock at reorder point"
+  ],
+  "storeUnknownCost": [
+    "وحدات دون تكلفة معروفة",
+    "Units with unknown cost"
+  ],
+  "storeLastSale": [
+    "آخر بيع",
+    "Last sale"
+  ],
+  "storeProfit": [
+    "الربح التقديري",
+    "Estimated profit"
+  ],
+  "storeGross": [
+    "قيمة السلع",
+    "Gross items value"
+  ],
+  "storeRefunds": [
+    "المرتجعات",
+    "Returns"
+  ],
+  "storeNetCollections": [
+    "صافي تحصيل المبيعات",
+    "Net sales collections"
+  ],
+  "storeSupplierOutflow": [
+    "صافي المدفوع للموردين",
+    "Net supplier payments"
+  ],
+  "storeDiscounts": [
+    "الخصومات",
+    "Discounts"
+  ],
+  "storeOldPrice": [
+    "السعر السابق",
+    "Previous price"
+  ],
+  "storeNewPrice": [
+    "السعر الجديد",
+    "New price"
+  ],
+  "storePermissionDenied": [
+    "ليست لديك صلاحية لهذا الإجراء أو الفرع.",
+    "You do not have permission for this action or branch."
+  ],
+  "storeNotFound": [
+    "السجل غير موجود في هذا الفرع.",
+    "Record not found in this branch."
+  ],
+  "storeInvalidMoney": [
+    "أدخل مبلغًا صحيحًا غير سالب بحد أقصى منزلتين عشريتين.",
+    "Enter a valid nonnegative amount with at most two decimal places."
+  ],
+  "storeInvalidDiscount": [
+    "الخصم غير صالح أو أكبر من القيمة.",
+    "Discount is invalid or exceeds the applicable value."
+  ],
+  "storeEmptyCart": [
+    "أضف بندًا واحدًا على الأقل.",
+    "Add at least one line."
+  ],
+  "storeInvalidLine": [
+    "راجع الكمية والمنتج وبيانات البند.",
+    "Check quantity, product and line values."
+  ],
+  "storeReturnQuantity": [
+    "كمية المرتجع تتجاوز المتبقي من الفاتورة الأصلية.",
+    "Return quantity exceeds the remaining original quantity."
+  ],
+  "storeInvalidOperation": [
+    "معرف العملية غير صالح.",
+    "Invalid operation identifier."
+  ],
+  "storeReplayConflict": [
+    "تم استخدام معرف العملية لبيانات مختلفة. حدّث النافذة.",
+    "This operation identifier was used with different values. Reopen the form."
+  ],
+  "storeInvalidText": [
+    "هذا الحقل مطلوب أو يتجاوز الطول المسموح.",
+    "This field is required or exceeds the allowed length."
+  ],
+  "storeHasVariants": [
+    "لا يمكن تحويل منتج بعدة متغيرات إلى منتج بسيط.",
+    "A product with multiple variants cannot become a simple product."
+  ],
+  "storeInvalidBarcode": [
+    "الباركود يجب أن يكون 3–100 حرف أو رقم إنجليزي دون مسافات.",
+    "Barcode must be 3–100 ASCII letters or digits without spaces."
+  ],
+  "storeVariantRequired": [
+    "أدخل خصائص المتغير.",
+    "Enter variant attributes."
+  ],
+  "storeDuplicateSku": [
+    "الكود أو الباركود مستخدم بالفعل في الفرع.",
+    "SKU or barcode already exists in this branch."
+  ],
+  "storePartyRequired": [
+    "اختر عميلًا / موردًا مسجلًا ومفعّلًا.",
+    "Select a registered, active customer / supplier."
+  ],
+  "storeInsufficientStock": [
+    "الرصيد القابل للبيع غير كافٍ.",
+    "Insufficient saleable stock."
+  ],
+  "storeConfirmMoney": [
+    "أكد التحصيل الفعلي وراجع مبالغ الدفع والشحن.",
+    "Confirm actual receipt / payment and check payment and shipping amounts."
+  ],
+  "storeOverpayment": [
+    "المبلغ يتجاوز المستحق.",
+    "Amount exceeds the outstanding balance."
+  ],
+  "storeDueRequired": [
+    "البيع الآجل يتطلب تاريخ استحقاق صالحًا من اليوم فصاعدًا.",
+    "Credit requires a valid due date today or later."
+  ],
+  "storeInactiveProduct": [
+    "المنتج أو المتغير موقوف.",
+    "Product or SKU is inactive."
+  ],
+  "storePriceChanged": [
+    "تغيّر سعر البيع؛ حدّث البنود قبل الاعتماد.",
+    "Selling price changed. Refresh the lines before posting."
+  ],
+  "storeInsufficientCredit": [
+    "الرصيد الدائن المتاح غير كافٍ.",
+    "Insufficient available credit."
+  ],
+  "storeReturnSettlement": [
+    "راجع التسوية: مجموع الرد وتخفيض الذمة والرصيد الدائن يجب أن يساوي المرتجع دون رد أكثر مما تم دفعه.",
+    "Refund, debt reduction and credit must equal the return value and cannot exceed their eligible balances."
+  ],
+  "storeCountChanged": [
+    "تغيّر الرصيد بعد فتح الجرد؛ حدّث البيانات وأعد العد.",
+    "Stock changed after opening the count. Refresh and recount."
+  ],
+  "storeInvalidDates": [
+    "نهاية الفترة يجب أن تكون بعد البداية.",
+    "Period end must follow its start."
+  ],
+  "storeAttachmentInvalid": [
+    "ملف غير صالح. اختر JPG أو PNG أو PDF سليمًا حتى 10 ميجابايت.",
+    "Invalid file. Choose a valid JPG, PNG or PDF up to 10 MB."
+  ],
+  "storeFileDatabaseRequired": [
+    "المرفقات تحتاج قاعدة محلية محفوظة على الجهاز.",
+    "Attachments require a file-backed local database."
+  ],
+  "storeArchiveConfirm": [
+    "إيقاف السجل يمنع استخدامه في عمليات جديدة ويحفظ تاريخه.",
+    "Deactivation prevents new use and preserves history."
+  ],
+  "storeDiscard": [
+    "تجاهل التغييرات غير المحفوظة؟",
+    "Discard unsaved changes?"
+  ],
+  "storeOutOfStock": [
+    "نفد المخزون",
+    "Out of stock"
+  ],
+  "storeInvoicePaid": [
+    "مدفوعة",
+    "Paid"
+  ],
+  "storeInvoicePartial": [
+    "مدفوعة جزئيًا",
+    "Partially paid"
+  ],
+  "storeInvoiceCredit": [
+    "آجلة",
+    "Credit"
+  ],
+  "storeInvoiceReturned": [
+    "مرتجعة بالكامل",
+    "Fully returned"
+  ],
+  "storeInvoicePartialReturn": [
+    "مرتجعة جزئيًا",
+    "Partially returned"
+  ],
+  "storeGenerateBarcode": [
+    "توليد باركود",
+    "Generate barcode"
+  ],
+  "storeUnit": [
+    "وحدة البيع — كمية صحيحة",
+    "Sales unit — whole quantities"
+  ],
+  "storeUnitPiece": [
+    "قطعة",
+    "Piece"
+  ],
+  "storeUnitBox": [
+    "صندوق",
+    "Box"
+  ],
+  "storeUnitBottle": [
+    "عبوة",
+    "Bottle"
+  ],
+  "storeUnitPack": [
+    "حزمة",
+    "Pack"
+  ],
+  "storePeriodReturnsNote": [
+    "قيم المرتجعات والمؤشرات تخص تاريخ حدوثها. رصيد وحالة كل فاتورة يعكسان وضعها الحالي.",
+    "Return metrics use their actual posting dates. Each invoice balance and status reflect its current state."
+  ],
+  "storeAudit": [
+    "سجل التدقيق",
+    "Audit history"
+  ],
+  "storePaymentReversal": [
+    "عكس حركة غير صحيحة",
+    "Reverse incorrect movement"
+  ],
+  "storeAlreadyReversed": [
+    "تم عكس هذه الحركة بالفعل.",
+    "This movement is already reversed."
+  ],
+  "storeCannotReverse": [
+    "لا يمكن عكس الحركة بعد تسوية مرتجع مرتبط بها. راجع المستندات المرتبطة.",
+    "This movement cannot be reversed after a related return settlement. Review linked documents."
+  ],
+  "storeUnitHistory": [
+    "لا يمكن تغيير وحدة صنف له حركات مسجلة.",
+    "A unit with recorded movements cannot be changed."
+  ],
+  "storeInvoiceDiscount": [
+    "خصم الفاتورة",
+    "Invoice discount"
+  ],
+  "storeReferenceCost": [
+    "آخر تكلفة شراء مرجعية",
+    "Latest purchase reference cost"
+  ],
+  "storeDashboardDescription": [
+    "نظرة واضحة على المبيعات والتحصيل والمخزون في الفرع الحالي",
+    "Sales, collections and inventory for the current branch"
+  ],
+  "storeProductsDescription": [
+    "المنتجات والأكواد والأسعار والأرصدة في مكان واحد",
+    "Manage products, SKUs, prices and stock balances"
+  ],
+  "storeSalesDescription": [
+    "فواتير البيع والتحصيل والأرصدة المستحقة",
+    "Sales invoices, collections and outstanding balances"
+  ],
+  "storePurchasesDescription": [
+    "فواتير الشراء والتوريد ومدفوعات الموردين",
+    "Purchase invoices, stock receipts and supplier payments"
+  ],
+  "storeSuppliersDescription": [
+    "بيانات الموردين وحساباتهم وسجل التعاملات",
+    "Supplier profiles, accounts and transaction history"
+  ],
+  "storeInventoryDescription": [
+    "أرصدة المخزن ومنفذ البيع والتحويلات والجرد",
+    "Warehouse and retail balances, transfers and stock counts"
+  ],
+  "storeCustomersDescription": [
+    "بيانات العملاء وحساباتهم والمديونيات الموثقة",
+    "Customer profiles, accounts and documented receivables"
+  ],
+  "storeReturnsDescription": [
+    "مرتجعات البيع والشراء وتسوياتها المالية",
+    "Sales and purchase returns with their financial settlements"
+  ],
+  "storeReportsDescription": [
+    "تقارير تفصيلية بفلاتر واضحة ومعاينة وطباعة PDF",
+    "Detailed reports with filters, preview and PDF printing"
+  ],
+  "storePartyFilter": [
+    "الطرف",
+    "Party"
+  ],
+  "storeActions": [
+    "الإجراءات",
+    "Actions"
+  ],
+  "storeProfileSection": [
+    "البيانات الأساسية",
+    "Basic information"
+  ],
+  "storeCatalogSection": [
+    "الكود والتسعير",
+    "SKU and pricing"
+  ],
+  "storeInvoiceSection": [
+    "بيانات الفاتورة",
+    "Invoice information"
+  ],
+  "storeItemsSection": [
+    "بنود الفاتورة",
+    "Invoice items"
+  ],
+  "storePaymentSection": [
+    "التحصيل والتسوية",
+    "Payment and settlement"
+  ],
+  "storeSummarySection": [
+    "ملخص الفاتورة",
+    "Invoice summary"
+  ],
+  "storeReportFilters": [
+    "تخصيص التقرير",
+    "Report filters"
+  ]
+}

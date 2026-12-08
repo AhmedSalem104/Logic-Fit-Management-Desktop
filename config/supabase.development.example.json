@@ -1,0 +1,5 @@
+{
+  "SUPABASE_ENVIRONMENT": "development",
+  "SUPABASE_URL": "https://YOUR-DEVELOPMENT-REF.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_REPLACE_WITH_DEVELOPMENT_KEY"
+}

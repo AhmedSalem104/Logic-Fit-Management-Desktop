@@ -1,0 +1,157 @@
+{
+  "generatedAt": "2026-11-28",
+  "applicationVersion": "1.0.47+20261128",
+  "migrationCopyTest": {
+    "status": "PASS",
+    "schemaBefore": 16,
+    "schemaAfter": 17,
+    "importRepeatedTwice": true,
+    "existingBusinessRowsPreserved": true,
+    "financialTotalsPreserved": true,
+    "outboxRows": 110,
+    "outboxPending": 110,
+    "outboxDigestPreserved": true,
+    "sqliteIntegrity": "ok",
+    "foreignKeyErrors": 0
+  },
+  "realDatabasePreservation": {
+    "status": "PASS",
+    "errors": [],
+    "schema_before_after": [
+      16,
+      17
+    ],
+    "existing_non_audit_tables_unchanged": true,
+    "existing_audit_rows_preserved": true,
+    "audit_rows_before_after": [
+      337,
+      4382
+    ],
+    "new_media_file_rows": 2370,
+    "new_catalog_owner_links": 1675,
+    "financial_minor_totals_unchanged": true,
+    "outbox_rows_pending_digest_unchanged": true,
+    "outbox_rows": 110,
+    "outbox_pending": 110,
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": 0
+  },
+  "imageCoverage": {
+    "db_version": 17,
+    "catalogs": {
+      "muscles": {
+        "records": 297,
+        "with_images": 297,
+        "without_images": 0,
+        "unpictured_with_explanation": 0,
+        "coverage_percent": 100.0
+      },
+      "exercises": {
+        "records": 1138,
+        "with_images": 1080,
+        "without_images": 58,
+        "unpictured_with_explanation": 58,
+        "coverage_percent": 94.9
+      },
+      "foods": {
+        "records": 367,
+        "with_images": 298,
+        "without_images": 69,
+        "unpictured_with_explanation": 69,
+        "coverage_percent": 81.2
+      }
+    },
+    "exercise_start_end_pairs": 1061,
+    "identical_start_end_pairs": 0,
+    "single_pose_static_exercises": 19,
+    "exercise_link_records": 1080,
+    "unique_images": 2370,
+    "image_files_missing": 0,
+    "image_hash_mismatches": 0,
+    "provenance_rows": 2370,
+    "missing_provenance": 0,
+    "empty_provenance": 0,
+    "incomplete_curation_notes": 0,
+    "source_counts": {
+      "BodyParts3D / Anatomography": 143,
+      "RepDB": 152,
+      "Free Exercise DB": 1720,
+      "Marvin Nazari exercise illustrations": 85,
+      "Ingredient Atlas": 266,
+      "Culinary Assets": 4
+    },
+    "license_counts": {
+      "CC BY 4.0": 143,
+      "RepDB Free Tier license (commercial in-app use with attribution)": 152,
+      "Unlicense / public-domain dedication": 1720,
+      "CC0 1.0 Universal": 85,
+      "CC0-1.0": 270
+    },
+    "curation_notes": {
+      "exercises:curated_exercise_variant": 10,
+      "exercises:distinct_licensed_rom_pair": 1,
+      "exercises:isometric_single_pose": 11,
+      "exercises:licensed_single_pose_only": 3,
+      "exercises:no_verified_exercise_match": 58,
+      "exercises:static_hold_identical_source_frames": 5,
+      "foods:generic_ingredient_image": 91,
+      "foods:no_verified_food_match": 69,
+      "muscles:regional_anatomy_map": 164
+    },
+    "outbox_states": {
+      "pending": 110
+    },
+    "sqlite_integrity": "ok",
+    "foreign_key_issues": 0,
+    "errors": []
+  },
+  "persistentImageDirectory": "%LOCALAPPDATA%\\LogicFit\\training-library",
+  "databaseBackup": {
+    "path": "%TEMP%\\top-gym-alpha\\backups\\top_gym_alpha.before_training_media_v17_20261128-140209.sqlite",
+    "sha256": "15ef1221a2c8e8357cc0c2de4414d0db921ca20bc0cd56240450cc4aaaf25063",
+    "verified": true
+  },
+  "focusedTests": {
+    "trainingMedia": "PASS (3 tests)",
+    "trainingCatalogCrud": "PASS",
+    "trainingCatalogAuthorizationAndRollback": "PASS",
+    "trainingCatalogResponsiveWidget": "NOT COMPLETED; stopped after it remained active without completing, so no pass is claimed"
+  },
+  "analyze": "PASS; no issues",
+  "windowsBuild": {
+    "status": "PASS",
+    "path": "build/windows/x64/runner/Release/TOP-GYM.exe",
+    "sha256": "6C394F54A2635B844D09E333F653E308870314F7E0586A0F250CC1A1A7ABC9D4"
+  },
+  "installation": {
+    "status": "VERIFIED",
+    "stableExecutable": "dist/TOP-GYM/TOP-GYM.exe",
+    "version": "1.0.47+20261128",
+    "runtimeFilesVerified": 25,
+    "executableSha256": "6C394F54A2635B844D09E333F653E308870314F7E0586A0F250CC1A1A7ABC9D4",
+    "runtimeBundleSha256": "0A0B0C1261081028666460AB02FAC26A220B7FDB3D5EECA54C5FC8295195F6C3",
+    "startupWindowTitle": "Logic Fit",
+    "startupProcessId": 36164,
+    "applicationLeftOpen": true,
+    "rollbackPath": "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\.rollback\\TOP-GYM-before-training-media-20261128-141011",
+    "databaseBackup": "%TEMP%\\top-gym-alpha\\backups\\top_gym_alpha.before_training_media_v17_20261128-140209.sqlite",
+    "startupScreen": "Staff login screen; no credentials entered; application left open."
+  },
+  "libraryUiInspection": {
+    "status": "NOT_VERIFIED_INTERACTIVELY",
+    "reason": "The installed app opened at staff login. No credentials were supplied or entered. Database coverage, file hashes, repositories, and startup were verified."
+  },
+  "timingsSeconds": {
+    "flutterFormat": 0.19,
+    "flutterAnalyze": 5.9,
+    "migrationCopyAndReplayTest": 11.7,
+    "trainingMediaTests": 6.3,
+    "catalogCrudAndAuthorizationTests": 11.6,
+    "fullRealDatabaseImport": 250,
+    "windowsReleaseBuild": 77.7,
+    "installedRuntimeCopyAndInitialHashVerification": 1.6,
+    "stableStartupCheck": 8.7,
+    "postStartupSqliteAndMediaAudit": 1.4,
+    "repositoryAuditAndimplementation": "not separately timed"
+  }
+}

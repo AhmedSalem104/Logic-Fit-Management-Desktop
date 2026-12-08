@@ -1,0 +1,102 @@
+﻿[
+    {
+        "path":  "app_links_plugin.dll",
+        "sha256":  "D8D700A25C785EECB1D3F9334CBE5FC3EED72E859D49DC1F63E61CF0B16EA2FD"
+    },
+    {
+        "path":  "camera_desktop_plugin.dll",
+        "sha256":  "5CD292E4CB1E1EF0C157D39003454DD885C616A9F6A7110B03AF4E1F02972EAC"
+    },
+    {
+        "path":  "file_selector_windows_plugin.dll",
+        "sha256":  "4BAC43B6E5FEF350CE37E834CDE009B47EC3728C700E7E3D08E4F98091FAEBB4"
+    },
+    {
+        "path":  "flutter_windows.dll",
+        "sha256":  "890B23404E770D3A01A978E6EE8DBEEF9006C85C39A9F5D75E3F91E5BCF3BB80"
+    },
+    {
+        "path":  "flutter_zxing.dll",
+        "sha256":  "A4D8DCA75B17F1CB610073440CE06237DE19AD4695D47679B05821D919AB1FD7"
+    },
+    {
+        "path":  "native_assets.json",
+        "sha256":  "B7884DE7608F0D9ACEBF6C2F99E0B33FB82B6CFE86AB2FF9CA504F82AED25251"
+    },
+    {
+        "path":  "pdfium.dll",
+        "sha256":  "0C88EBACC0393FD45FC3E7B35E31E72C9E55B633A846A7ECF4085694DBA68ABD"
+    },
+    {
+        "path":  "printing_plugin.dll",
+        "sha256":  "416697DAE90121A9CDE3EE837213675C06B83C8A7DDE63A43F8CC6B2CCA48A8D"
+    },
+    {
+        "path":  "sqlite3.dll",
+        "sha256":  "2BF39F2AADAFDC59A90B260F582A8FCCEBC5B89EB94175FDBAA9148C1E1F084D"
+    },
+    {
+        "path":  "TOP-GYM.exe",
+        "sha256":  "3760A32A0496357FA01C087D0DCEEBD539AEB7BC908637D5CECA10C7C102A4CB"
+    },
+    {
+        "path":  "url_launcher_windows_plugin.dll",
+        "sha256":  "006B06429FA869F0DBC59D550D1A0DCAF5F27EC1B4E9CFBAAB063BC589A9CEF6"
+    },
+    {
+        "path":  "data\\app.so",
+        "sha256":  "D582A3C9BB82A9B2D5BBA315F0926B621938CAC89591DB570E0C155030E1FED1"
+    },
+    {
+        "path":  "data\\icudtl.dat",
+        "sha256":  "998367809A821D595928089C197B3F7959F0420F81F79D4D0DAEE53378492ED5"
+    },
+    {
+        "path":  "data\\flutter_assets\\AssetManifest.bin",
+        "sha256":  "161EAFF0DBF5BBB5838AD3C7DBFAF354741E031C16328CFD24DE1E2E382B782A"
+    },
+    {
+        "path":  "data\\flutter_assets\\FontManifest.json",
+        "sha256":  "1CBC0EEB5FDC313C0D921130CE14B6E5841F408FF6D022D055B7D62F54F0FB90"
+    },
+    {
+        "path":  "data\\flutter_assets\\NativeAssetsManifest.json",
+        "sha256":  "4AC70F7D67ABB2FFC105D2CABFDEE68C9AA138D132107E5BE4949C539F7CE379"
+    },
+    {
+        "path":  "data\\flutter_assets\\NOTICES.Z",
+        "sha256":  "35D8E3DDF21E1502A28EA48237F71B785D617957DFD0E2498E83F16CF5B670B2"
+    },
+    {
+        "path":  "data\\flutter_assets\\assets\\branding\\logic_fit_app_icon.png",
+        "sha256":  "687AC1B73D9AFFD3A9EA7F4373AF0DF45D297DBFF3FADE0882E63FB878FB3182"
+    },
+    {
+        "path":  "data\\flutter_assets\\assets\\fonts\\Cairo-Variable.ttf",
+        "sha256":  "667C987182391C91F4E57A2F455B1794FB5E3EE6CA4EF3383E86BB690FA9C964"
+    },
+    {
+        "path":  "data\\flutter_assets\\assets\\images\\login_gym_background_v2.jpg",
+        "sha256":  "0D689ADBE68389FA07491544575D2A768877F5BEE102FEF2DF337C7B942AA9C6"
+    },
+    {
+        "path":  "data\\flutter_assets\\fonts\\MaterialIcons-Regular.otf",
+        "sha256":  "D9865B671A09D683D13A863089D8825E0F61A37696CE5D7D448BC8023AA62453"
+    },
+    {
+        "path":  "data\\flutter_assets\\packages\\cupertino_icons\\assets\\CupertinoIcons.ttf",
+        "sha256":  "67C44FE9183B002E79DDE7F6977E2988661C9A3E4A3C5FCE968787EFDBED823C"
+    },
+    {
+        "path":  "data\\flutter_assets\\packages\\material_ui\\shaders\\ink_sparkle.frag",
+        "sha256":  "1FE8436A743884CB65078FE8C7B38E18F5365F2A2961270916F426FD13C604AF"
+    },
+    {
+        "path":  "data\\flutter_assets\\shaders\\ink_sparkle.frag",
+        "sha256":  "1FE8436A743884CB65078FE8C7B38E18F5365F2A2961270916F426FD13C604AF"
+    },
+    {
+        "path":  "data\\flutter_assets\\shaders\\stretch_effect.frag",
+        "sha256":  "62A899FF4E168AC6CA888CE7C2F40E5D3FBF8CA20A1C3DED781A116A6D7907E2"
+    }
+]

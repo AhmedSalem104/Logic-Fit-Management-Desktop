@@ -1,0 +1,41 @@
+﻿{
+  "date": "2026-12-01",
+  "version": "1.0.66+20261201",
+  "request": "Settings form layout correction and global currency/number formatting",
+  "build": {
+    "command": "flutter build windows --release --no-pub --dart-define=TOP_GYM_ALPHA=true",
+    "result": "passed",
+    "elapsed_seconds": 108,
+    "output": "build/windows/x64/runner/Release",
+    "version_metadata": "1.0.66+20261201"
+  },
+  "checks": {
+    "dart_format": "passed on changed Dart files",
+    "flutter_analyze": {"result": "passed", "elapsed_seconds": 14, "diagnostics": 0},
+    "focused_tests": {"result": "passed", "cases": 60, "elapsed_seconds": 58, "notes": "58-test focused batch plus the program compact-width and nutrition PDF snapshot checks; the additional checks were run separately."}
+  },
+  "install": {
+    "status": "installed and verified",
+    "stable_path": "dist/TOP-GYM/TOP-GYM.exe",
+    "robocopy_exit_code": 3,
+    "build_files_hash_matched": 25,
+    "rollback_path": "dist/.rollback/TOP-GYM-before-20261201-135409",
+    "rollback_file_count": 30,
+    "rollback_hashes_verified": true,
+    "startup_check": {"result": "passed", "window_title": "Logic Fit", "left_open_for_user": true}
+  },
+  "sqlite": {
+    "path": "%TEMP%\\top-gym-alpha\\top_gym_alpha.sqlite",
+    "schema_changed": false,
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "tables_compared": 62,
+    "all_table_row_hashes_match": true,
+    "outbox_count": 123,
+    "outbox_states": {"pending": 123},
+    "outbox_ids_states_sequences_match": true,
+    "outbox_max_sequence": 123,
+    "supabase_or_sync_touched": false
+  },
+  "timing_note": "Repository audit and implementation timing were not separately measured; no estimates are supplied."
+}

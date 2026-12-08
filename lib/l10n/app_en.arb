@@ -1,0 +1,2962 @@
+{
+  "@@locale": "en",
+  "overrideReasona2ec7d": "\nOverride reason: {arg0}",
+  "@overrideReasona2ec7d": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "total8ad761": "   |   Total: {arg0}",
+  "@total8ad761": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "total6462fc": " · Total: {arg0}",
+  "@total6462fc": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "voided6042df": " • Voided",
+  "atLeastCharactersc995ab": "At least 12 characters",
+  "days3788bb": "14 days",
+  "months5232eb": "3 months",
+  "daysc2b335": "30 days",
+  "monthsced5db": "6 months",
+  "daysaee15f": "60 days",
+  "days17eb7e": "7 days",
+  "inOuta0e58b": "{arg0}  •  {arg1}\nIn {arg2}   •   Out {arg3}{arg4}",
+  "@inOuta0e58b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      },
+      "arg3": {
+        "type": "String"
+      },
+      "arg4": {
+        "type": "String"
+      }
+    }
+  },
+  "egp7dd6df": "{arg0} EGP",
+  "@egp7dd6df": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "egp9a31e7": "{arg0} EGP",
+  "@egp9a31e7": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "minfaf1ec": "{arg0} min",
+  "@minfaf1ec": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "hMin64eca9": "{arg0} h {arg1} min",
+  "@hMin64eca9": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursa189bf": "{arg0} hours",
+  "@hoursa189bf": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "rows43b7e0": "{arg0} rows",
+  "@rows43b7e0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "results4b1f2a": "{arg0} results{arg1}",
+  "@results4b1f2a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "days931d38": "{arg0} days",
+  "@days931d38": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "originalPriceDiscountTotal3fd964": "{arg0} • {arg1} — {arg2} • {arg3}\nOriginal price {arg4} • Discount {arg5} • Total {arg6}",
+  "@originalPriceDiscountTotal3fd964": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      },
+      "arg3": {
+        "type": "String"
+      },
+      "arg4": {
+        "type": "String"
+      },
+      "arg5": {
+        "type": "String"
+      },
+      "arg6": {
+        "type": "String"
+      }
+    }
+  },
+  "refunded97642d": "{arg0} • {arg1} • Refunded {arg2}{arg3}",
+  "@refunded97642d": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      },
+      "arg3": {
+        "type": "String"
+      }
+    }
+  },
+  "by681255": "{arg0} • By {arg1}{arg2}",
+  "@by681255": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "egpdabbf8": "{arg0}.{arg1} EGP",
+  "@egpdabbf8": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "lastDays349de9": "Last 7 days",
+  "lastServerReceiptf95583": "Last server receipt",
+  "latestMembership9e618f": "Latest membership",
+  "lastServerConfirmation3180bf": "Last server confirmation: {arg0}",
+  "@lastServerConfirmation3180bf": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "lastUpdated2723fb": "Last updated",
+  "lastModified2d56dc": "Last modified",
+  "lastSync859be3": "Last sync {arg0} {arg1}",
+  "@lastSync859be3": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "lastSavedSync1e6fe4": "Last saved sync",
+  "recentRenewalsf673dd": "Recent renewals",
+  "recentCollections025f5a": "Recent collections",
+  "enterAClubNameAndChecke8ed15": "Enter a club name and check the selected values.",
+  "enterAValidUsernameee51ab": "Enter a valid username",
+  "enterYourEmailAddressAndPasswordfacbf9": "Enter your email address and password.",
+  "enterTheAmountPaymentMethodAnd635d0c": "Enter the amount, payment method and actual collection date.",
+  "enterAValidNonNegativePrice757c57": "Enter a valid non-negative price",
+  "enterAValidNonNegativeDiscount54c4c8": "Enter a valid non-negative discount",
+  "enterAValueFromTo80a752": "Enter a value from 1 to 120",
+  "enterAValidAmount2d9235": "Enter a valid amount",
+  "enterAnAmountGreaterThanZero72e216": "Enter an amount greater than zero",
+  "enterANonNegativeAmountWithb7d087": "Enter a non-negative amount with up to two decimal places",
+  "archiveb42d1d": "Archive",
+  "archiveBranch11ff18": "Archive branch",
+  "archiveThisBranchdaf628": "Archive this branch?",
+  "archiveeb5c62": "Archive",
+  "outstandingBalances7054e2": "Outstanding balances",
+  "calendarMonthsdcbc28": "calendar months",
+  "calendarMonthsWithAnInclusiveEnd36d170": "calendar months, with an inclusive end date",
+  "addTheFirstMemberToStart3f27f8": "Add the first member to start managing memberships.",
+  "askForConfirmationBeforeSensitiveActions33a86d": "Ask for confirmation before sensitive actions.",
+  "uniqueMembers05a7cf": "Unique members",
+  "systemNavigationColors41145b": "System & navigation colors",
+  "createTheFirstLocalOwnerAccount9aaf84": "Create the first local owner account. No internet connection is required.",
+  "membershipTypes07f04a": "Membership types",
+  "days194c9f": "days",
+  "calendarDaysdd2a1d": "calendar days",
+  "calendarDaysWithAnInclusiveEnd8b2469": "calendar days, with an inclusive end date",
+  "sVisitWasAutomaticallyClosedAfterbc438e": "{arg0}''s visit was automatically closed after 60 minutes.",
+  "@sVisitWasAutomaticallyClosedAfterbc438e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "action1cba3a": "Action",
+  "totalMembersb24e3a": "Total members",
+  "totalSyncedMembersca6cbf": "Total synced members",
+  "totalValidRefunds5e6f16": "Total valid refunds",
+  "totalValidPayments0297af": "Total valid payments",
+  "totalAmountDuebb198e": "Total amount due",
+  "totalMemberVisitsToday62e498": "Total member visits today",
+  "hidePassword7fbdeb": "Hide password",
+  "managePricesForEachPackageAnd604723": "Manage prices for each package and membership duration",
+  "membershipTypesd10739": "Membership types",
+  "members456389": "Members",
+  "packagesPricing3efddd": "Packages & pricing",
+  "manageBranchesSectionsc5c9c5": "Manage branches & sections",
+  "manageBranchesStaffAccessAndMember0ab21a": "Manage branches, staff access and member sections. Changes are saved locally.",
+  "manageGymPackagesAndTheirStatusf2a366": "Manage gym packages and their status",
+  "manageMemberCheckInsAndCheckouts5fe659": "Manage member check-ins and checkouts quickly and accurately",
+  "packagesLinkedToASavedMembership741adf": "Packages linked to a saved membership are archived automatically to preserve history.",
+  "ifThisPriceIsUsedBya1c1bb": "If this price is used by a saved membership, the old price is archived and a new version is created.",
+  "inAppNotificationsec0eb1": "In-app notifications",
+  "add5e3a3f": "Add",
+  "addPackage349747": "Add package",
+  "addCharge2c32c0": "Add charge",
+  "addPrice9cc229": "Add price",
+  "addAPriceForThisPackagec0d525": "Add a price for this package and duration",
+  "addMember37be3b": "Add member",
+  "addBranchef80f4": "Add branch",
+  "addMembershipType93292c": "Add membership type",
+  "showPassword6e7844": "Show password",
+  "retry2e47b5": "Retry",
+  "setUpOwnerAccounta3e8a1": "Set up owner account",
+  "settings516bd3": "{arg0} settings",
+  "@settings516bd3": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "displayPreferences0d7594": "Display preferences",
+  "waiver1ebdf6": "Waiver",
+  "waiverSettlement3df7b5": "Waiver / settlement",
+  "separateWaiversOrChargesWithA98dd39": "Separate waivers or charges, with a reason recorded in the audit history.",
+  "waiveOutstandingBalance0e46d9": "Waive outstanding balance",
+  "close5bf826": "Close",
+  "dismissNotification6f0f58": "Dismiss notification",
+  "closePreview03f658": "Close preview",
+  "automaticCheckouts8a9191": "Automatic checkouts",
+  "cancele776b0": "Cancel",
+  "cancelMembershipcad2ca": "Cancel membership",
+  "cancelCurrentMembershipc7efa7": "Cancel current membership",
+  "cancelFreezeAndRestoreAllowance88994d": "Cancel freeze and restore allowance",
+  "unpinSidebar2ea509": "Unpin sidebar",
+  "accessibilityMotione3bcee": "Accessibility & motion",
+  "createOwnerAccountaa0f77": "Create owner account",
+  "paymentReceipt81f5c7": "Payment receipt",
+  "collectionReceiptb14e11": "Collection receipt",
+  "deactivatePackagef5477d": "Deactivate package",
+  "reduceNonEssentialLogicFitInterface2ab804": "Reduce non-essential Logic Fit interface animations.",
+  "deactivatePrice620446": "Deactivate price",
+  "deactivateBranch3a15ad": "Deactivate branch",
+  "deactivateMembershipType0f84f1": "Deactivate membership type",
+  "searchByNamePhoneMemberCodeaf05c7": "Search by name, phone, member code or QR",
+  "searchForAMemberAndSelectbc6945": "Search for a member and select a result to view their membership and check in or out.",
+  "leaveAtZeroToSkipRecording68e8fb": "Leave at zero to skip recording a payment",
+  "selectMembership350dc7": "Select membership",
+  "selectAPackageDurationAndStart583883": "Select a package, duration and start date",
+  "selectAPackageAndDurationEarly188691": "Select a package and duration. Early renewal starts after the last booked day.",
+  "chooseFormatsThatFitYourDaily528c7c": "Choose formats that fit your daily workflow.",
+  "chooseABranch38cd78": "Choose a branch",
+  "chooseLanguageDateAndTimeFormats829e83": "Choose language, date and time formats, and table density.",
+  "selectAnActivePackage0e994d": "Select an active package",
+  "selectAnActivePackageAndMembershipdd9568": "Select an active package and membership type.",
+  "chooseAValidJpgPngOr88880c": "Choose a valid JPG, PNG, or WebP image.",
+  "selectPaymentMethodc073b7": "Select payment method",
+  "chooseAPaletteAndTheDefault7cdaf9": "Choose a palette and the default appearance.",
+  "selectAnActiveDuration9104f7": "Select an active duration",
+  "selectMembershipType4f1abd": "Select membership type",
+  "choosee08ca2": "Choose",
+  "chooseColor9d7bba": "Choose color",
+  "selectStartDate1b77a4": "Select start date",
+  "selectEndDatec236a5": "Select end date",
+  "uploadImage8ebd6c": "Upload image",
+  "resumeMembershipf7d1fb": "Resume membership",
+  "resumeThisMembershipdf34ce": "Resume this membership?",
+  "override153b92": "Override",
+  "overridesba959b": "Overrides",
+  "attendanceOverrides2ef572": "Attendance overrides",
+  "useAvailableCamerad5fcf0": "Use available camera",
+  "startWithALetterFollowedBye685ad": "Start with a letter, followed by letters or numbers",
+  "useACodeSuchAsGym0efcc6": "Use a code such as gym_only",
+  "useHourTimefcf102": "Use 24-hour time",
+  "refundLinkedToAReversedPaymentbf7c65": "Refund linked to a reversed payment",
+  "refund6f729e": "Refund — {arg0}",
+  "@refund6f729e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "restoreMembershipb30138": "Restore membership",
+  "restoreCancelledMembershipd51b6a": "Restore cancelled membership",
+  "restoreThisMembership53b17e": "Restore this membership?",
+  "restoreDefaultsbdf450": "Restore defaults",
+  "useDefaultImagef0d4fa": "Use default image",
+  "restoreMember49af83": "Restore member",
+  "restoreThisMember5ed6fc": "Restore this member?",
+  "restoreBranch522230": "Restore branch",
+  "restoreTheMemberBeforeRenewing36d1b1": "Restore the member before renewing",
+  "restoreTheMemberBeforeFreezing62fe35": "Restore the member before freezing",
+  "restoreTheMemberBeforeEditingTheir1bf9fe": "Restore the member before editing their membership",
+  "restoreTheMemberAndMembershipBeforecdecdb": "Restore the member and membership before correcting details.",
+  "allThreeLifetimeFreezesHaveBeen1cc14e": "All three lifetime freezes have been used",
+  "memberNamecd9e58": "Member name",
+  "memberNameIsRequirede59194": "Member name is required",
+  "branchNameb73ce0": "Branch name",
+  "branchNameIsRequired9332ac": "Branch name is required",
+  "username794f68": "Username",
+  "incorrectUsernameOrPasswordb7b814": "Incorrect username or password.",
+  "clubNamef628b2": "Club name",
+  "cancelledMembership3443f8": "Cancelled membership",
+  "newSubscriptions470a2c": "New subscriptions",
+  "setTheDefaultPageSizeAnd9659d9": "Set the default page size and information density.",
+  "clickTheCardToOpenThe4acff8": "Click the card to open the camera",
+  "clickToCorrectTheDate26ea32": "Click to correct the date",
+  "authorizeAttendanceOverridea1f07a": "Authorize attendance override",
+  "confirmAndRecord4a76f6": "Confirm and record",
+  "enterAMemberNamePhoneNumber4bb297": "Enter a member name, phone number or code first.",
+  "enterAReasonc40f5d": "Enter a reason",
+  "newest362995": "Newest",
+  "outstandingBalances69bc28": "Outstanding balances",
+  "lastDays551b43": "Last 7 days",
+  "pricesd3d452": "Prices",
+  "missingPrices2c75c4": "Missing prices",
+  "pricesComeFromTheCurrentCatalog20dfbb": "Prices come from the current catalog and are saved as immutable membership snapshots",
+  "members8beec9": "Members",
+  "membersRegisteredAtTheGym6339ea": "Members registered at the gym",
+  "membersCurrentlyInside2e82e0": "Members currently inside",
+  "thisActionIsUnavailableForThed9d93a": "This action is unavailable for the current member status or permissions",
+  "actions732b0b": "Actions",
+  "totalAmountDue1eae39": "Total amount due",
+  "total713714": "Total: 3",
+  "currentOccupancy7b8cea": "Current occupancy",
+  "versionDeviceLocalSettingsb638c1": "Version 1.0.14 - device-local settings",
+  "lightnessb4b4d3": "Lightness",
+  "settings90b6c8": "Settings",
+  "cloudAccessIsNotConfiguredData57b0d8": "Cloud access is not configured. Data is stored locally.",
+  "override458386": "Override",
+  "override379b79": "Override: {arg0}",
+  "@override379b79": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "overrides0b81f9": "Overrides",
+  "refund83e3bd": "Refund",
+  "name0a9249": "Name",
+  "namePhoneOrMemberCode89031f": "Name, phone or member code",
+  "displayName3caee8": "Display name",
+  "fullName27694d": "Full name *",
+  "fullNameIsRequiredc58ec1": "Full name is required",
+  "arabicNameeabe3c": "Arabic name *",
+  "nameIsRequired0925fc": "Name is required",
+  "nameContactNumberAndRegistrationDetails261436": "Name, contact number and registration details",
+  "nameContactNumberAndRegistrationInformation40521e": "Name, contact number and registration information",
+  "membership289feb": "Membership",
+  "membership227e28": "Membership *",
+  "operationalMembership2400bb": "Operational membership",
+  "currentMembershipf9a69e": "Current membership",
+  "memberships004eb9": "Memberships",
+  "newSubscriptionsAndRenewals84ec05": "New subscriptions and renewals",
+  "currentFutureAndHistoricalMemberships307606": "Current, future and historical memberships",
+  "activeMembershipsae156e": "Active memberships",
+  "activeMemberships66c56f": "Active memberships",
+  "subscriptionsRenewals12fb40": "Subscriptions & renewals",
+  "expiry653f67": "Expiry",
+  "inclusiveEndDateCalculatedFromDurationd5bbbb": "Inclusive end date — calculated from duration",
+  "expiringWithin26e992": "Expiring within",
+  "expires9f506c": "Expires: {arg0}",
+  "@expires9f506c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "packagesbb94fc": "Packages",
+  "packagebcbc89": "Package",
+  "package1052fa": "Package *",
+  "packageDurationaebbaa": "Package / duration",
+  "currentRecordedPackageeb6792": "Current / recorded package",
+  "packageDuration3a47b7": "Package & duration",
+  "packageec0546": "Package: {arg0}",
+  "@packageec0546": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "findAMembera2ceab": "Find a member",
+  "searchce7961": "Search: {arg0}",
+  "@searchce7961": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "start76f96e": "Start",
+  "startsb1159f": "Starts: {arg0}",
+  "@startsb1159f": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "email0915ef": "Email",
+  "cloudEnvironmentb28ad6": "Cloud environment",
+  "profilec47369": "Profile",
+  "confirmations517da1": "Confirmations",
+  "dated94d70": "Date",
+  "dateTimea7bc8a": "Date & time",
+  "next2fa619": "Next",
+  "textContrastAutomaticallyUsesBlackOr3bccd0": "Text contrast automatically uses black or white.",
+  "freezec54209": "Freeze",
+  "collections03c2fc": "Collections",
+  "cashCollections89a358": "Cash collections",
+  "dailyCollections2ecad8": "Daily collections",
+  "todayFinanceAttendance7cedaa": "Today: finance & attendance",
+  "bankTransfers5dff5b": "Bank transfers",
+  "registration26dded": "Registration",
+  "adjustments639b8c": "Adjustments",
+  "netAdjustmentsf611b8": "Net adjustments",
+  "saturationecb252": "Saturation",
+  "sectionsAreOptionalAndDoNot6be97d": "Sections are optional and do not affect membership or attendance.",
+  "financialDetails95599d": "Financial details",
+  "generalPreferencese36b37": "General preferences",
+  "localPreferencesDoNotAlterMembership52e80e": "Local preferences do not alter membership or accounting rules.",
+  "reportsAnalytics610438": "Reports & analytics",
+  "reportsFinanceb47f7d": "Reports & finance",
+  "thisReportExceedsRecordsSelectA512ce2": "This report exceeds 20,000 records. Select a shorter period to print.",
+  "navigateScreens5b2305": "Navigate screens",
+  "tablesListsbf61f6": "Tables & lists",
+  "statusd63704": "Status",
+  "operationalStatus3a403b": "Operational status",
+  "currentStatusAndLatestMembershipBalancea2dbc6": "Current status and latest membership balance",
+  "statusDaysRemaining856dfc": "Status & days remaining",
+  "currentMembers817e01": "Current members",
+  "maximumAvailableEgp68861e": "Maximum available: {arg0} EGP",
+  "@maximumAvailableEgp68861e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "thisAccountIsInactiveOrDoes0002c8": "This account is inactive or does not exist.",
+  "attendancecf0121": "Attendance",
+  "dailyAttendance5e7022": "Daily attendance",
+  "attendanceCheckout9e99a9": "Attendance & checkout",
+  "checkout642d83": "Checkout",
+  "discount57092d": "Discount",
+  "discount59356c": "Discount %",
+  "discountd74dc3": "Discount (%)",
+  "discountEgp766ee7": "Discount (EGP)",
+  "discountExceedsThePriceb9e575": "Discount exceeds the price",
+  "discountExceedsTheBasePriceb5a347": "Discount exceeds the base price",
+  "discountEgp069bb9": "Discount EGP",
+  "invalidDiscountOrDiscountExceedsTheef202e": "Invalid discount or discount exceeds the price",
+  "discountExceedsTheBasePriceb0dd0c": "Discount exceeds the base price.",
+  "checkIn3337f2": "Check-in",
+  "enterBranche20ea0": "Enter branch",
+  "paymentsRefundsAndAdjustmentsNewestFirstd0f99a": "Payments, refunds and adjustments — newest first",
+  "paymentExceedsTheFinalPrice8f83e8": "Payment exceeds the final price",
+  "initialPaymentEgpc9e4f1": "Initial payment (EGP)",
+  "paymentExceedsTheFinalAmounta644ed": "Payment exceeds the final amount",
+  "paymentCannotBeNegative4c7c24": "Payment cannot be negative",
+  "homeb986d8": "Home",
+  "remainingBalancec3ce01": "Remaining balance",
+  "outstandingBalanceb63d2e": "Outstanding balance",
+  "thisCodeIdentifiesTheMemberOnly3a8613": "This code identifies the member only. Check membership status before check-in.",
+  "visitsafdacb": "Visits",
+  "currentlyOpenVisits61b76b": "Currently open visits",
+  "visitsAndUniqueMembersInThec75f91": "Visits and unique members in the period",
+  "visits808e6d": "Visits: {arg0}",
+  "@visits808e6d": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "visite3e096": "Visit",
+  "previousf533eb": "Previous",
+  "reasona2e93d": "Reason",
+  "reasonRequired74c124": "Reason (required)",
+  "reasonAndDocumentationa78693": "Reason and documentation *",
+  "priceb6aa0c": "Price",
+  "basePrice3b1bd6": "Base price",
+  "savedBasePriced564cd": "Saved base price",
+  "originalPrice351ce2": "Original price",
+  "savedOriginalPriceEgpdbbe54": "Saved original price — EGP",
+  "theNewPriceIsBelowThe891ae5": "The new price is below the net amount paid. Record an audited refund first.",
+  "currentPrice6bed37": "Current price",
+  "savedPriceDiscountTotalc42122": "Saved price {arg0}, discount {arg1}, total {arg2}",
+  "@savedPriceDiscountTotalc42122": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "pricesLinkedToSavedMembershipsAre139e6d": "Prices linked to saved memberships are archived automatically. Historical prices remain unchanged.",
+  "finalPrice2a0b3e": "Final price",
+  "calculatedFinalPrice3c0900": "Calculated final price",
+  "savedFinalPricefc696b": "Saved final price",
+  "priceInEgp61bba0": "Price in EGP *",
+  "priceAfterDiscount5640e8": "Price after discount",
+  "priceDiscountInitialPaymentAndRemaining059567": "Price, discount, initial payment and remaining balance",
+  "pricingPayment94d9d7": "Pricing & payment",
+  "nextPagedaebc8": "Next page",
+  "previousPagef42b4e": "Previous page",
+  "defaultRowsPerPage3a6147": "Default rows per page",
+  "method30bc75": "Method",
+  "arabic997063": "Arabic",
+  "arabicEnglish8be038": "Arabic / English",
+  "member02e6a3": "Member",
+  "memberCode2f73db": "Member / code",
+  "activeMemberships348fd9": "Active memberships",
+  "membershipIsAManagerMustAuthorize588e4e": "Membership is {arg0}. A manager must authorize an override.",
+  "@membershipIsAManagerMustAuthorize588e4e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "membershipIsAlreadyFrozen537658": "Membership is already frozen",
+  "operationf8046d": "Operation",
+  "addressbaffa4": "Address",
+  "addressOptionalddb9db": "Address (optional)",
+  "backToSignIn9f1666": "Back to sign in",
+  "period42cd7d": "Period",
+  "theNewPeriodExcludesRecordedVisits1eccf0": "The new period excludes recorded visits and cannot be applied.",
+  "theNewPeriodExcludesFreezeHistorybbabed": "The new period excludes freeze history and cannot be applied.",
+  "thisPeriodOverlapsAnExistingMembershipfa2eda": "This period overlaps an existing membership or renewal.",
+  "activeBranch196287": "Active branch",
+  "thisBranchDoesNotExistOr9916c7": "This branch does not exist or is archived.",
+  "branchesAvailableToYourAccountAnd31a37a": "Branches available to your account and sections in the active branch.",
+  "branchesSectionsbbfe90": "Branches & sections",
+  "filter835e19": "Filter: {arg0}",
+  "@filter835e19": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionOptional93a9e8": "Section (optional)",
+  "value7a5d97": "Value *",
+  "cameraIsActivePointItAtdc9d1b": "Camera is active. Point it at the member''s code.",
+  "all11fdef": "All",
+  "code9fcc5a": "Code",
+  "codeDuration5a2d62": "Code / duration",
+  "uniqueCodead0ff5": "Unique code *",
+  "invalidCodef5b5cc": "Invalid code",
+  "useEnglishLettersNumbersOrHyphens441a58": "Use 1–40 English letters, numbers or hyphens for the code.",
+  "applicationLanguaged76522": "Application language",
+  "languageDisplayd3a0e6": "Language & display",
+  "primaryColorf5a58e": "Primary color",
+  "secondaryColorfca9ef": "Secondary color",
+  "archived5867aa": "Archived",
+  "archived86d9d8": "Archived",
+  "organization7fe370": "Organization",
+  "collectionsShowActualPaymentsReceivedExcluding45d76d": "Collections show actual payments received, excluding voided payments.",
+  "refunds3a5afa": "Refunds",
+  "actualReceiptsAndRecordedVisitsToday030734": "Actual receipts and recorded visits today",
+  "amount070521": "Amount",
+  "amountCollected24b270": "Amount collected",
+  "amountPaidEgp7bf7bc": "Amount paid (EGP)",
+  "amountInEgpdde17b": "Amount in EGP *",
+  "amountExceedsTheAvailableLimitf776ff": "Amount exceeds the available limit",
+  "salesByPackagee06168": "Sales by package",
+  "salesByMembershipType8f27f4": "Sales by membership type",
+  "operationalFollowUp9488ef": "Operational follow-up",
+  "balance557f73": "Balance",
+  "balanceDueOnRecordedMemberships6a687a": "Balance due on recorded memberships",
+  "freezesRemainingOfc33b54": "Freezes remaining: {arg0} of 3",
+  "@freezesRemainingOfc33b54": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "balanceLatestMembership45ba42": "Balance — latest membership",
+  "balancef0914b": "Balance: {arg0}",
+  "@balancef0914b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "frozenb8f852": "Frozen",
+  "archivedMembersace474": "Archived members",
+  "durationfbd816": "Duration",
+  "definedDuration86870a": "Defined duration",
+  "durationCalculatedUsingMembershipTypeRules68dce0": "Duration: {arg0} • Calculated using membership type rules",
+  "@durationCalculatedUsingMembershipTypeRules68dce0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "durations364c98": "Durations",
+  "paid5706b1": "Paid: {arg0}",
+  "@paid5706b1": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsReceivedExcludingVoidedAmounts140673": "Payments received, excluding voided amounts",
+  "paymentsAccount8328d1": "Payments & account",
+  "refundsa391f3": "Refunds",
+  "cloudDataFlowsFromTheManagemente2e185": "Cloud data flows from the management device. Records cannot be edited in the owner portal.",
+  "moreActions937dc2": "More actions",
+  "morePages521ba5": "More pages",
+  "amountDuecfbd76": "Amount due",
+  "used0793f2": "Used: {arg0}",
+  "@used0793f2": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "usedacfd39": "Used: {arg0} / 3",
+  "@usedacfd39": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "refundsd2279a": "Refunds",
+  "members65a78e": "Members",
+  "darkModeb5dbf3": "Dark mode",
+  "lightModeb29185": "Light mode",
+  "appearanceBrandingf64005": "Appearance & branding",
+  "reversed8dae5e": "Reversed",
+  "receipts5a1cd4": "Receipts",
+  "collectionsAfterRefunds137542": "Collections after refunds",
+  "cancelled41273c": "Cancelled",
+  "profile2f1419": "Profile",
+  "savedProfileMembershipsAndFinancialSummary322678": "Saved profile, memberships and financial summary",
+  "expired11207a": "Expired",
+  "staffMember130fe1": "Staff member",
+  "inactiveb94d33": "Inactive",
+  "percentageCannotExceed242ee4": "Percentage cannot exceed 100%",
+  "activec7a84f": "Active",
+  "activeb05e63": "Active",
+  "system1a543a": "System",
+  "cashAndTransfer1f4bd8": "Cash and transfer",
+  "end4d4677": "End",
+  "type033626": "Type",
+  "typesReferencedByPreviousMembershipsAre9ab18c": "Types referenced by previous memberships are archived to preserve historical durations.",
+  "phone760c65": "Phone",
+  "phone514032": "Phone: {arg0}",
+  "@phone514032": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "unit53d4c7": "Unit *",
+  "descriptiona9965b": "Description",
+  "descriptionOptional21a1bc": "Description (optional)",
+  "todayb76444": "Today",
+  "todayOnlyebb4c1": "Today only",
+  "waitingForInputScanTheCode2acb1f": "Waiting for input: scan the code with a USB reader, then press Enter. Keyboard-mode scanner connections cannot be detected.",
+  "visitAutomaticallyClosedAfterMinutes95d4d1": "Visit automatically closed after 60 minutes.",
+  "yourStaffSessionHasExpiredSignb5be3a": "Your staff session has expired. Sign in again.",
+  "yourSessionHasExpiredSignIn8d12a1": "Your session has expired. Sign in and try again.",
+  "checkout106dfb": "Checkout",
+  "checkoutStaffcfd3ef": "Checkout {arg0} • {arg1} • Staff {arg2}",
+  "@checkoutStaffcfd3ef": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "automaticCheckouta213b8": "Automatic checkout",
+  "manualCheckouts890c98": "Manual checkouts",
+  "checkedOut2b621a": "Checked out",
+  "checkedOut638b15": "Checked out",
+  "packagef9c2d3": "Package",
+  "awaitingCheckout61fcb3": "Awaiting checkout",
+  "scannerNotActivated914ae2": "Scanner not activated",
+  "searchByNamePhoneOrMember979c52": "Search by name, phone or member code",
+  "searchAttendanceByMemberCodeOrfb9488": "Search attendance by member code or date",
+  "searchNamePhoneOrMemberCode2b32c5": "Search name, phone or member code",
+  "searchf71a2f": "Search {arg0}",
+  "@searchf71a2f": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "searchMembershipTypesbd306d": "Search membership types",
+  "searchPricesb7aaca": "Search prices",
+  "searchPackages8ddc9c": "Search packages",
+  "searchAttendanceHistorybeb5f0": "Search attendance history",
+  "startupb7c33d": "Startup",
+  "freezeStart24af0f": "Freeze start",
+  "membershipStart0bd829": "Membership start",
+  "periodStart4eff93": "Period start",
+  "noMembership45130e": "No membership",
+  "noPackage668df4": "No package",
+  "noSection2aa369": "No section",
+  "noDiscount575b30": "No discount",
+  "noMembershipbc5f86": "No membership",
+  "brandOrangee42a49": "Brand orange",
+  "memberQrCard201865": "Member QR card",
+  "noActiveMembership820349": "No active membership",
+  "noActiveMembership6766c6": "No active membership",
+  "ownerPortala9c1e5": "Owner portal",
+  "ownerPortalIsNotConfigured00c4d6": "Owner portal is not configured",
+  "ownerPortal195220": "{arg0} owner portal",
+  "@ownerPortal195220": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "receiptDetails1f1588": "Receipt details",
+  "membershipDetails7be2bb": "Membership details",
+  "contactRegistrationDetails402107": "Contact & registration details",
+  "memberDetails8df84a": "Member details",
+  "memberMembershipAndInitialPaymentIn715f96": "Member, membership and initial payment in one transaction",
+  "branchAndContactDetails68316b": "Branch and contact details",
+  "clubInformationf7e4f3": "Club information",
+  "clubIdentity5c576a": "Club identity",
+  "readOnlyDataLastSuccessfulSync58501d": "Read-only data • Last successful sync: {arg0}",
+  "@readOnlyDataLastSuccessfulSync58501d": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "confirm911aaf": "Confirm",
+  "confirmRefund818346": "Confirm refund",
+  "confirmBeforeDeletionOrCancellationa232dc": "Confirm before deletion or cancellation",
+  "confirmMembershipFreeze00a4e6": "Confirm membership freeze?",
+  "membershipCreationDate155755": "Membership creation date",
+  "createdOn070d26": "Created on",
+  "refundDate456b40": "Refund date",
+  "expiryDate4ea6e4": "Expiry date",
+  "inclusiveEndDate0d2bc7": "Inclusive end date",
+  "startDate0173a7": "Start date",
+  "suggestedStartDatec42851": "Suggested start date",
+  "earlyRenewalDatesAreSuggestedAutomaticallydc55cf": "Early renewal dates are suggested automatically to preserve booked days",
+  "collectionDatefbb60d": "Collection date",
+  "collectionDateb9239c": "Collection date *",
+  "collectedOn127a5a": "Collected on {arg0}",
+  "@collectedOn127a5a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "actualCollectionDateb31ffd": "Actual collection date",
+  "registrationDate53187a": "Registration date",
+  "registrationDateMustBeBetweenThe4d0dcf": "Registration date must be between the year 2000 and today.",
+  "adjustmentDate18e4bb": "Adjustment date",
+  "lastModifiedSharedCatalogAcrossBranchesaea7d4": "Last modified · Shared catalog across branches",
+  "refundDatebae64c": "Refund date",
+  "visitDate1f21d3": "Visit date",
+  "visitDateInCairoTime9af53a": "Visit date in Cairo time",
+  "transactionDateea54bc": "Transaction date",
+  "membershipStartDateCurrentBalance7c2e01": "Membership start date · Current balance",
+  "theseDatesOverlapAnExistingMembership90ec64": "These dates overlap an existing membership. Change the start date.",
+  "discountsAndPaymentsRequireFinancialPermission1c91f8": "Discounts and payments require financial permission. Ask an authorized manager to complete the financial details.",
+  "expiredOrFrozenMembershipsRequireManagerf6b9ac": "Expired or frozen memberships require manager approval.",
+  "pinSidebarOpenef748e": "Pin sidebar open",
+  "discardChangesf2a1be": "Discard changes?",
+  "discardChanges39364a": "Discard changes",
+  "renewalc0dfca": "Renewal",
+  "renewMembershipe83340": "Renew membership",
+  "renewals62636a": "Renewals",
+  "freeze46b8ec": "Freeze",
+  "memberFreezescdfa05": "Member freezes",
+  "freezeMembershipc95008": "Freeze membership",
+  "needsReviewa02b82": "Needs review",
+  "refresh4309a7": "Refresh",
+  "refreshMembershipTypesdd7ba9": "Refresh membership types",
+  "refreshPricesb4ca2b": "Refresh prices",
+  "refreshPackagesf617dc": "Refresh packages",
+  "refreshData0c93c7": "Refresh data",
+  "refreshAnalyticsc10fad": "Refresh analytics",
+  "refreshReport71ce0c": "Refresh report",
+  "refreshBranches5ff0d8": "Refresh branches",
+  "refreshDashboardData86ea3f": "Refresh dashboard data",
+  "refreshAttendancef69797": "Refresh attendance",
+  "transferCollectionsc87229": "Transfer collections",
+  "cashCollections0dd01f": "Cash collections",
+  "checkYourConnectionAndOwnerPermissions28fa5c": "Check your connection and owner permissions, then try again. Service details: {arg0}",
+  "@checkYourConnectionAndOwnerPermissions28fa5c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "checkTheNameAndPhoneNumberb1999a": "Check the name and phone number. Both are required.",
+  "periodAnalyticsffe0f6": "Period analytics",
+  "transfer0326e4": "Transfer",
+  "customizeBrandSidebarAndTopBarcf4a23": "Customize brand, sidebar and top bar colors.",
+  "register52e5ae": "Register",
+  "signOut8710d6": "Sign out",
+  "signIn8c6117": "Sign in",
+  "checkOut9402ad": "Check out",
+  "recordManualCheckout30e86d": "Record manual checkout",
+  "checkIn766900": "Check in",
+  "staffSignIn94a222": "Staff sign-in",
+  "recordPayment6c3708": "Record payment",
+  "registerNewMember6299fb": "Register new member",
+  "financialAdjustmentf2e774": "Financial adjustment",
+  "documentedFinancialAdjustment41a187": "Documented financial adjustment",
+  "localOperationSqlite7cbf72": "Local operation • SQLite",
+  "correctMembershipDetails84208e": "Correct membership details",
+  "auditedCorrectionToThisMembershipPayments08f8c3": "Audited correction to this membership. Payments and history are preserved.",
+  "filterBySectioneebc53": "Filter by section",
+  "section732bf8": "Section",
+  "localClubDetailsAppearInThed49b58": "Local club details appear in the header and supported documents.",
+  "theseDetailsAppearInSupportedApp20b70f": "These details appear in supported app areas and documents.",
+  "visitsSynchronizedToTheAuthorizedCloud74f979": "Visits synchronized to the authorized cloud data model appear here.",
+  "editb4f76c": "Edit",
+  "onlyTheOwnerCanChangeSystemf327e3": "Only the owner can change system settings and club information.",
+  "editPackage600bab": "Edit package",
+  "correctPackageDurationDatesPriceAnd2e7232": "Correct package, duration, dates, price and discount",
+  "editPrice0d6a30": "Edit price",
+  "editBranch9b51a9": "Edit branch",
+  "editMemberDetails08651b": "Edit member details",
+  "editBranchDetails9e700d": "Edit branch details",
+  "changingARenewalDateRequiresManagerec0950": "Changing a renewal date requires manager permission.",
+  "onlyTheOwnerCanChangeBranch4dbc25": "Only the owner can change branch permissions.",
+  "editMembershipTypebce0eb": "Edit membership type",
+  "failed99c695": "Failed",
+  "couldNotCompleteTheOperationPlease724212": "Could not complete the operation. Please try again.",
+  "couldNotPrepareReport6e6d43": "Could not prepare report: {arg0}",
+  "@couldNotPrepareReport6e6d43": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotCancelMembershipae3fa0": "Could not cancel membership: {arg0}",
+  "@couldNotCancelMembershipae3fa0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotCancelFreezeded7c0": "Could not cancel freeze: {arg0}",
+  "@couldNotCancelFreezeded7c0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotResumeMembership368665": "Could not resume membership: {arg0}",
+  "@couldNotResumeMembership368665": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotRestoreMembershipbf5d05": "Could not restore membership: {arg0}",
+  "@couldNotRestoreMembershipbf5d05": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "localSearchFailedPleaseTryAgainf58350": "Local search failed. Please try again.",
+  "codeNotRecognized19c209": "Code not recognized",
+  "couldNotRenewMembership672942": "Could not renew membership: {arg0}",
+  "@couldNotRenewMembership672942": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotFreezeMembership944673": "Could not freeze membership: {arg0}",
+  "@couldNotFreezeMembership944673": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadPricesc2457c": "Could not load prices: {arg0}",
+  "@couldNotLoadPricesc2457c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadMembers74a7cf": "Could not load members",
+  "couldNotLoadPackagesAndPrices20fc85": "Could not load packages and prices: {arg0}",
+  "@couldNotLoadPackagesAndPrices20fc85": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadPackagesAndDurationscb9b28": "Could not load packages and durations. Close this dialog and try again.",
+  "couldNotLoadData9528b6": "Could not load data: {arg0}",
+  "@couldNotLoadData9528b6": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadAnalytics99bc1e": "Could not load analytics",
+  "couldNotLoadReport5ab0b5": "Could not load report\n{arg0}",
+  "@couldNotLoadReport5ab0b5": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadVisits49662a": "Could not load visits: {arg0}",
+  "@couldNotLoadVisits49662a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadTheSelectedImagef171ba": "Could not load the selected image.",
+  "couldNotLoadBranchesd548e5": "Could not load branches: {arg0}",
+  "@couldNotLoadBranchesd548e5": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadMemberDataece66c": "Could not load member data: {arg0}",
+  "@couldNotLoadMemberDataece66c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadThisMemberRefreshb444e4": "Could not load this member. Refresh and try again.",
+  "couldNotLoadOwnerDatac2de17": "Could not load owner data",
+  "couldNotLoadMemberHistory1a705b": "Could not load member history",
+  "couldNotLoadSummarya32e3a": "Could not load summary: {arg0}",
+  "@couldNotLoadSummarya32e3a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotRecordRefunda3b68a": "Could not record refund: {arg0}",
+  "@couldNotRecordRefunda3b68a": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotRecordCheckoute2a87f": "Could not record checkout: {arg0}",
+  "@couldNotRecordCheckoute2a87f": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotCheckInAVisit874564": "Could not check in. A visit may already exist for today.",
+  "signInFailedCheckYourCredentialsc15b39": "Sign-in failed. Check your credentials and owner account status.",
+  "couldNotRecordPaymentf08efd": "Could not record payment: {arg0}",
+  "@couldNotRecordPaymentf08efd": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotStartCamera9b6640": "Could not start camera: {arg0}",
+  "@couldNotStartCamera9b6640": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSwitchBranchda8f26": "Could not switch branch: {arg0}",
+  "@couldNotSwitchBranchda8f26": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotChangeLanguage5d15db": "Could not change language: {arg0}",
+  "@couldNotChangeLanguage5d15db": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotCompleteActione75d12": "Could not complete action: {arg0}",
+  "@couldNotCompleteActione75d12": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotInitializeTheLocalDatabase7ae448": "Could not initialize the local database",
+  "couldNotSavePdf06d9fd": "Could not save PDF: {arg0}",
+  "@couldNotSavePdf06d9fd": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveSettingsLocallyYour0f481e": "Could not save settings locally. Your changes remain visible so you can retry.",
+  "couldNotSaveAdjustmentb2ee53": "Could not save adjustment: {arg0}",
+  "@couldNotSaveAdjustmentb2ee53": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveChange09a3f3": "Could not save change: {arg0}",
+  "@couldNotSaveChange09a3f3": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "aDatabaseErrorPreventedSavingTheb44b15": "A database error prevented saving. The entire operation was rolled back. Retry or cancel editing.",
+  "couldNotSaveMemberQrPdfba9649": "Could not save member QR PDF: {arg0}",
+  "@couldNotSaveMemberQrPdfba9649": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSavePdfFileda787c": "Could not save PDF file: {arg0}",
+  "@couldNotSavePdfFileda787c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotOpenMemberProfilee811c6": "Could not open member profile: {arg0}",
+  "@couldNotOpenMemberProfilee811c6": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotReadStaffAccountsFromb4fab8": "Could not read staff accounts from the local database. Retry.",
+  "couldNotLoadOwnerDashboard95dfad": "Could not load owner dashboard",
+  "printingFailed00a6d9": "Printing failed: {arg0}",
+  "@printingFailed00a6d9": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotPrintMemberQr9781eb": "Could not print member QR: {arg0}",
+  "@couldNotPrintMemberQr9781eb": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "membershipDurationsAndExpiryDateRulesf2c64f": "Membership durations and expiry date rules",
+  "assignMemberSectionf6ee7b": "Assign member section",
+  "theMembershipHasChangedCloseAnd718e23": "The membership has changed. Close and reopen this dialog.",
+  "toggleTheme52667a": "Toggle theme",
+  "visitDetails2eab70": "Visit details",
+  "membershipDetailsb5c2a0": "Membership details",
+  "syncDetails6a014e": "Sync details: {arg0}",
+  "@syncDetails6a014e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "activatePackage4e9d11": "Activate package",
+  "activatePrice2b091f": "Activate price",
+  "activateBranchf14acb": "Activate branch",
+  "activateMembershipTypef81d55": "Activate membership type",
+  "reduceTransitionsAndRespectTheWindowsb3b85b": "Reduce transitions and respect the Windows animation preference.",
+  "reduceMotionf0efe7": "Reduce motion",
+  "automaticbbf6d1": "Automatic",
+  "todaySVisitWasAutomaticallyClosed370df4": "Today''s visit was automatically closed. A second visit is not allowed.",
+  "signInAttemptsAreTemporarilyLockede6216e": "Sign-in attempts are temporarily locked. Try again after the lockout period.",
+  "memberDetailsUpdated7e3cee": "Member details updated.",
+  "memberRegistered936ee9": "Member {arg0} registered.",
+  "@memberRegistered936ee9": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "checkedOut169b94": "{arg0} checked out.",
+  "@checkedOut169b94": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "membershipFreezeRecorded0d4c0a": "Membership freeze recorded.",
+  "checkedInSuccessfullyaa6bef": "{arg0} checked in successfully.",
+  "@checkedInSuccessfullyaa6bef": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "todaySVisitIsAlreadyClosed031391": "Today''s visit is already closed. A second visit is not allowed.",
+  "thisMemberAlreadyVisitedTodayA86c53b": "This member already visited today. A second visit is not allowed.",
+  "pdfSavedTo0babfc": "PDF saved to: {arg0}",
+  "@pdfSavedTo0babfc": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "branchSettingsSavedLocally5d6de9": "Branch settings saved locally.",
+  "settingsSavedOnThisDevice9a1438": "Settings saved on this device.",
+  "changeSaved7615f2": "Change saved.",
+  "changesSavedLocally528574": "Changes saved locally.",
+  "membershipCorrectionSaved0b6c48": "Membership correction saved.",
+  "pdfSaved351fa8": "PDF saved: {arg0}",
+  "@pdfSaved351fa8": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "readAccessWasDeniedOrThe7f725f": "Read access was denied or the connection failed. Records cannot be edited in this portal.",
+  "visited9de1e6": "Visited",
+  "visitedToday36505b": "Visited today",
+  "noticea44859": "Notice",
+  "expiringSoon4b5b4a": "Expiring soon",
+  "dateFormat61b1ec": "Date format",
+  "receiptsByPaymentMethodab4045": "Receipts by payment method",
+  "statusIsDeterminedByTheActual1a2033": "Status is determined by the actual start date.",
+  "membershipsUseTheirStoredStatusAnda0d968": "Memberships use their stored status and inclusive dates. Collections show money actually received.",
+  "generatingCodec97e11": "Generating code…",
+  "lookingForAnAvailableCamera5b816a": "Looking for an available camera…",
+  "verifyingTheLocalAccount10bb7a": "Verifying the local account…",
+  "checkingOwnerPermissionsea9b56": "Checking owner permissions",
+  "loading3f2dc4": "Loading",
+  "saving78179f": "Saving",
+  "saving97f917": "Saving…",
+  "synchronizing5a17a6": "Synchronizing",
+  "loadingTodaySVisitsPleaseWait2cb96d": "Loading today''s visits. Please wait and try again.",
+  "loadingOwnerDashboarde058d1": "Loading owner dashboard",
+  "signingIna48a7f": "Signing in",
+  "openingBranchb31b13": "Opening branch…",
+  "new89465c": "New",
+  "newRenewals913b93": "New {arg0}  ·  Renewals {arg1}",
+  "@newRenewals913b93": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "tryAdjustingTheSearchOrSelected3093c8": "Try adjusting the search or selected period.",
+  "otherMembershipStatusese6397a": "Other membership statuses",
+  "membershipStatus82c319": "Membership status",
+  "membershipStatusAfterRegistrationc03630": "Membership status after registration",
+  "membershipStatus9b0434": "Membership status: {arg0}",
+  "@membershipStatus9b0434": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "membershipHealth29f810": "Membership health",
+  "synchronizationStatus13ede8": "Synchronization status",
+  "current534c74": "Current",
+  "chooseAnImageSmallerThanMbcd9de3": "Choose an image smaller than 6 MB.",
+  "chooseTheFirstScreenAfterSigningd78787": "Choose the first screen after signing in.",
+  "deleteOrArchivePackage5349cb": "Delete or archive package",
+  "deleteOrArchiveThisPackaged2b388": "Delete or archive this package?",
+  "deleteOrArchivePricecf0ace": "Delete or archive price",
+  "deleteOrArchiveThisPricecb930a": "Delete or archive this price?",
+  "deleteOrArchiveMembershipType46b367": "Delete or archive membership type",
+  "deleteOrArchiveThisMembershipType05e328": "Delete or archive this membership type?",
+  "deleteMemberRecoverable25de57": "Delete member (recoverable)",
+  "deleteThisMemberb58f7f": "Delete this member?",
+  "startWithAnEnglishLetterThen378e21": "Start with an English letter, then use letters or numbers (2–20 characters).",
+  "lowercaseEnglishLettersNumbersAndUnderscoresc60e12": "Lowercase English letters, numbers and underscores",
+  "latestMembershipAccount6e53b8": "Latest membership account",
+  "cloudAccountIsSignedInLiveeba75b": "Cloud account is signed in. Live connectivity is not confirmed.",
+  "thisStaffAccountIsInactiveOr50f19d": "This staff account is inactive or does not exist.",
+  "followSystem88528b": "Follow system",
+  "save56ee6e": "Save",
+  "savePdfd65acb": "Save PDF",
+  "saveSettingsa5b447": "Save settings",
+  "saveRenewal1d3bb2": "Save renewal",
+  "saveAdjustment51dc11": "Save adjustment",
+  "saveCorrection0a6889": "Save correction",
+  "saveChanges41097c": "Save changes",
+  "saveMemberMembershipccc0bd": "Save member & membership",
+  "inputActiveUsbConnectionUnverified68ca5e": "Input active • USB connection unverified",
+  "aboutThisApp152594": "About this app",
+  "configureThisDeviceAndTheLocal951ffc": "Configure this device and the local workspace appearance.",
+  "error6a2ef8": "Error",
+  "syncErrore46b4b": "Sync error",
+  "loginBackgroundce6368": "Login background",
+  "insideGymdeff6d": "Inside gym",
+  "insideGyme6186f": "Inside gym",
+  "currentlyInside2ca27b": "Currently inside",
+  "dark7766dc": "Dark",
+  "checkInc9cbc8": "Check-in",
+  "inOutd9f69c": "In {arg0}  •  Out {arg1}",
+  "@inOutd9f69c": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "readOnlyAccessDataAccessIs7e7c8a": "Read-only access. Data access is restricted by the owner account and Supabase RLS policies.",
+  "huecc6596": "Hue",
+  "paymentfb13a0": "Payment",
+  "reversedPaymentbae434": "Reversed payment",
+  "reversedPayment49db1b": "Reversed payment — {arg0}",
+  "@reversedPayment49db1b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "payment11fcb8": "Payment — {arg0}",
+  "@payment11fcb8": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "minb03018": "min",
+  "invalidStaffRole69b274": "Invalid staff role.",
+  "reviewColorsAndContrastBeforeSavingce28e9": "Review colors and contrast before saving.",
+  "reviewTheSettingsBeforeSavingdc714e": "Review the settings before saving.",
+  "menfa2c36": "Men",
+  "refund3a4ff1": "Refund {arg0}",
+  "@refund3a4ff1": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "partialOrFullRefundFromThecddf3e": "Partial or full refund from the selected payment.",
+  "refundPaymentae3d48": "Refund payment",
+  "charge9ceb0d": "Charge",
+  "additionalChargeAdjustmentf4187c": "Additional charge / adjustment",
+  "recordedAdjustmentChargesd806af": "Recorded adjustment charges",
+  "memberCode8522fb": "Member code",
+  "transactionId6ee25c": "Transaction ID",
+  "mobileNumberMustStartWithOr8e4c9d": "Mobile number must start with 010, 011, 012 or 015",
+  "mobileNumberMustContainDigits44b7be": "Mobile number must contain 11 digits",
+  "phoneNumber211cce": "Phone number",
+  "phoneNumber0a630f": "Phone number *",
+  "thisPhoneNumberIsAlreadyAssigned1469ea": "This phone number is already assigned to another member",
+  "thisPhoneNumberBelongsToAnother535f16": "This phone number belongs to another member. Use a different number.",
+  "phoneNumberIsRequirede9030f": "Phone number is required",
+  "phoneNumberMustContainDigitsOnlyfdac82": "Phone number must contain digits only",
+  "previouslySavedNumberAValidNumbera6f366": "Previously saved number. A valid number is required when changing it.",
+  "digitEgyptianMobileNumber60b6aa": "11-digit Egyptian mobile number",
+  "qrCode6a4cd5": "QR code",
+  "unknownQrCodeOrNoMatching0bbdfe": "Unknown QR code or no matching member. The code must contain TOPGYM:<member identifier>.",
+  "memberQr462e6c": "Member QR",
+  "membershipCode9549f2": "Membership code",
+  "memberCodeQrc4a758": "Member code / QR",
+  "useCorrectionToChangeMembershipDetailsd44362": "Use correction to change membership details with a documented reason. End dates and totals are calculated automatically. Catalog changes do not reprice this membership.",
+  "todaySVisits91d82b": "Today''s visits",
+  "uniqueVisitsdef6f9": "Unique visits",
+  "active939bb4": "Active",
+  "membershipCancellationReason3cae4e": "Membership cancellation reason",
+  "reasonForCancellingTheFreezeAndf79e49": "Reason for cancelling the freeze and restoring the allowance",
+  "cancellationReason271557": "Cancellation reason *",
+  "overrideReasonad3296": "Override reason",
+  "overrideReasonRequired44eca5": "Override reason (required)",
+  "correctionReason630b4c": "Correction reason *",
+  "correctionReasonIsRequiredd23f87": "Correction reason is required",
+  "aMembershipCorrectionReasonIsRequired7931b8": "A membership correction reason is required.",
+  "reasonForCorrectingCodeRegistrationDatef51b58": "Reason for correcting code / registration date *",
+  "aReasonForCorrectingTheCode10e062": "A reason for correcting the code or registration date is required.",
+  "theMembershipWillBeRestoredWithoutb2d55d": "The membership will be restored without creating payments or changing financial history.",
+  "unsavedMemberProfileChangesWillBeb3ab60": "Unsaved member profile changes will be discarded.",
+  "attendanceHistory8cd9c6": "Attendance history",
+  "aServerReceiptConfirmsThatAn55d53f": "A server receipt confirms that an operation was received; it does not prove that canonical cloud tables match. SQLite remains local-first, and this screen does not start synchronization.",
+  "transactionHistory003826": "Transaction history",
+  "actualRecordsCurrentBranchPrintAll0fd9ee": "Actual records · Current branch · Print all matching results",
+  "signInToContinueToLogic26e5d4": "Sign in to continue to Logic Fit.",
+  "price0d11b6": "Price",
+  "missingPriceb3650d": "Missing price",
+  "yearMonthDay3278ea": "Year / month / day",
+  "annual019ca7": "Annual",
+  "paymentHistoryWillRemainUnchangeddd2cca": "Payment history will remain unchanged.",
+  "theMemberWillBeHiddenFrom219d5a": "The member will be hidden from the list. Memberships, payments and attendance are preserved, and the member can be restored.",
+  "women73bf44": "Women",
+  "attendanceWillAppearHereAfterThe3d6714": "Attendance will appear here after the first visit is recorded.",
+  "theMemberWillReturnToThe40ed7c": "The member will return to the active member list with their history preserved.",
+  "theActiveFreezeWillEndTodaybe7b27": "The active freeze will end today. The freeze allowance remains used.",
+  "theFreezeWillRunFromTo7d5fc6": "The freeze will run from {arg0} to {arg1}. Membership expiry will not change. {arg2} freezes are available before this freeze.",
+  "@theFreezeWillRunFromTo7d5fc6": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "operationalAccessToWillStopHistorical5a96e9": "Operational access to “{arg0}” will stop. Historical records are preserved.",
+  "@operationalAccessToWillStopHistorical5a96e9": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "startupScreenca5c36": "Startup screen",
+  "includesTheFinalDay0d1763": "Includes the final day",
+  "calendarMonth8cf648": "calendar month",
+  "monthly564ef2": "Monthly",
+  "netCollectionsb2baaa": "Net collections",
+  "netPaidLatestMembership7068c6": "Net paid — latest membership",
+  "netReceiptsByDayee276e": "Net receipts by day",
+  "netToday38f844": "Net today",
+  "todaySNetCollections5ff3c4": "Today''s net collections",
+  "validAsOfTodayf802eb": "Valid as of today",
+  "valid911d3d": "Valid",
+  "zeroDoesNotCreateAPayment2062c7": "Zero does not create a payment",
+  "rowsPerPagecb1ce0": "Rows per page",
+  "staffAccessToThisBranch53cc6c": "Staff access to this branch",
+  "deviceLocalImageUpToMb3dd7b3": "Device-local image, up to 6 MB.",
+  "withinTheCurrentAlertWindow5fd2a2": "Within the current alert window",
+  "printa37bb6": "Print",
+  "printPdf9eff1c": "Print / PDF",
+  "printQrb3611c": "Print QR",
+  "printReceipt15f05c": "Print receipt",
+  "printMembershipb89a96": "Print membership",
+  "calculationMethode86eeb": "Calculation method",
+  "paymentMethodc37662": "Payment method",
+  "paymentMethod8f5474": "Payment method *",
+  "warmIvoryfe77de": "Warm ivory",
+  "recordedVisitsabcb07": "Recorded visits",
+  "rowsPerPage702170": "Rows per page",
+  "results9d4e16": "Results: {arg0}{arg1}",
+  "@results9d4e16": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "adjustTheSearchOrFiltersceddcb": "Adjust the search or filters.",
+  "showingOfMembersbec703": "Showing {arg0}–{arg1} of {arg2} members",
+  "@showingOfMembersbec703": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      },
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "viewPackageDetails903b9b": "View package details",
+  "viewPriceDetailscfae11": "View price details",
+  "viewMemberDetails693118": "View member details",
+  "viewMembershipTypeDetailsd77099": "View membership type details",
+  "viewQrCode2fc999": "View QR code",
+  "viewMemberTransactionHistory2e1273": "View member & transaction history",
+  "membere010be": "Member {arg0}",
+  "@membere010be": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "unknownMemberff475f": "Unknown member",
+  "activeMembershipsdbe2a8": "Active memberships",
+  "membershipsExpiringSoon4f58da": "Memberships expiring soon",
+  "operationsRequiringReviewf88af6": "Operations requiring review: {arg0}",
+  "@operationsRequiringReviewf88af6": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingOperations9d38e1": "Pending operations",
+  "pendingOperationse3982b": "Pending operations ({arg0})",
+  "@pendingOperationse3982b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingOperations8000a8": "Pending operations: {arg0}",
+  "@pendingOperations8000a8": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "primary1e7603": "Primary",
+  "secondary68604c": "Secondary",
+  "reversedOn272cc0": "Reversed on {arg0}",
+  "@reversedOn272cc0": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "invalided30af": "Invalid",
+  "unavailablee0578d": "Unavailable",
+  "notSpecifiedb2c702": "Not specified",
+  "notRecorded217215": "Not recorded",
+  "youAreNotAuthorizedToRead303978": "You are not authorized to read reports as another employee.",
+  "unclassified3c6aa5": "Unclassified",
+  "notConfigured09498f": "Not configured",
+  "light1dccac": "Light",
+  "invalidDateRangeOrPaginationbc1b2b": "Invalid date range or pagination.",
+  "customPeriod7f6599": "Custom period",
+  "softCharcoal3e85c8": "Soft charcoal",
+  "lifetimeFreezeAllowance63c72c": "Lifetime freeze allowance",
+  "lifetimeAllowance63bc4c": "Lifetime allowance",
+  "uniqueCorrectingItDoesNotChange9b014a": "Unique. Correcting it does not change the UUID or QR code.",
+  "invalidReportFilterf3eaad": "Invalid report filter.",
+  "upcoming7d08ec": "Upcoming",
+  "usbReaderManualInput3af373": "USB reader / manual input",
+  "expiringSoon64a41a": "Expiring soon",
+  "expiringSoon0795b5": "Expiring soon",
+  "expiringSoon26a4c9": "Expiring soon",
+  "loadingTheLatestDataAvailableTo668024": "Loading the latest data available to this authorized account.",
+  "readCodeaa0793": "Read code",
+  "fromSavedPaymentsRefundsAndAdjustments413178": "From saved payments, refunds and adjustments",
+  "brandAppearancePresetsfa8694": "Brand & appearance presets",
+  "subscriptionValueByDurationc621d6": "Subscription value by duration",
+  "subscriptionValueByPackage6442a7": "Subscription value by package",
+  "salesValuedae06b": "Sales value",
+  "discountValuef8b823": "Discount value (%)",
+  "discountValueEgp2f7898": "Discount value (EGP)",
+  "savedDiscountValue0630a5": "Saved discount value",
+  "invalidValuecd079d": "Invalid value",
+  "membershipCatalog10ccd4": "Membership catalog",
+  "displayDensity54b4ce": "Display density",
+  "deepNavy1a0fc0": "Deep navy",
+  "allSectionsdec9dc": "All sections",
+  "allPackagesc52f37": "All packages",
+  "allDatesa214cd": "All dates",
+  "allStatuses8029f6": "All statuses",
+  "allHistory242aae": "All history",
+  "allDurationse3fb59": "All durations",
+  "password7ba22c": "Password",
+  "passwordIsRequired0f7b7b": "Password is required",
+  "memberCode94741d": "Member code",
+  "membershipCodee04b7d": "Membership code",
+  "thisMembershipCodeIsAlreadyIn8c7529": "This membership code is already in use.",
+  "thisMembershipCodeIsAlreadyIn7ac213": "This membership code is already in use. Refresh and try again.",
+  "membershipCodeIsRequiredada2bf": "Membership code is required",
+  "branchCodeae8127": "Branch code",
+  "branchCode86a30b": "Branch code: {arg0}",
+  "@branchCode86a30b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "branchCodeCannotBeChanged6c2d7e": "Branch code: {arg0} · Cannot be changed",
+  "@branchCodeCannotBeChanged6c2d7e": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "permanentCodeSetAtRegistration10927c": "Permanent code set at registration",
+  "youDoNotHavePermissionTod4be27": "You do not have permission to record this payment or discount.",
+  "youDoNotHavePermissionTo8d5ec0": "You do not have permission to renew memberships",
+  "youDoNotHavePermissionTo4b5487": "You do not have permission to freeze memberships",
+  "noOutstandingBalancesbd2d7e": "No outstanding balances.",
+  "noApprovedOverrideReasonsAreAvailableff7a83": "No approved override reasons are available locally.",
+  "noMatchingMembershipTypes3c090a": "No matching membership types.",
+  "noMatchingPackagesa2c8f9": "No matching packages.",
+  "noDataForThisPeriod2644da": "No data for this period",
+  "noRecentRenewals1ebfdc": "No recent renewals.",
+  "noRenewalsInThisPeriod8721ee": "No renewals in this period.",
+  "noFinancialTransactionsForThisMemberbe6e7e": "No financial transactions for this member.",
+  "noFinancialTransactionsRecordedd5b8dc": "No financial transactions recorded.",
+  "noVisitsTodayefdcaf": "No visits today",
+  "noMatchingVisitsa4e40d": "No matching visits",
+  "noMatchingVisitsToday415f8c": "No matching visits today",
+  "noRecordsMatchTheseFilters205cf4": "No records match these filters.",
+  "noMatchingRecordsCheckActivePackages5990c4": "No matching records. Check active packages and durations.",
+  "noMembershipsExpireWithinDays7d3258": "No memberships expire within {arg0} days.",
+  "@noMembershipsExpireWithinDays7d3258": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "noActiveMembershipToFreezef9b9dc": "No active membership to freeze",
+  "noBranchesAreAvailableToThis1bbdbf": "No branches are available to this account.",
+  "noActiveBranchesAreAvailableTo4b8600": "No active branches are available to this account. Contact the owner.",
+  "noOrganizationIsLinkedToThise74bb0": "No organization is linked to this account",
+  "noRecentCollectionsc978e5": "No recent collections.",
+  "noCollectionsInThisPeriodbd900f": "No collections in this period.",
+  "noNotes6401ab": "No notes",
+  "noResults02c3f5": "No results",
+  "noMatchingMemberIsAvailableWithin317266": "No matching member is available within this account''s read permissions.",
+  "inactiveBranchesCannotBeModified046c6b": "Inactive branches cannot be modified.",
+  "archivedMembersCannotCheckInd1d8a9": "Archived members cannot check in.",
+  "archivedMembersCannotBeEditedRestore4d1e43": "Archived members cannot be edited. Restore the member first.",
+  "youDoNotHaveAccessToe3a492": "You do not have access to this branch.",
+  "none87e8e1": "None",
+  "noMembersYet0302a9": "No members yet",
+  "selfRegistrationIsUnavailableAnAdministrator51c011": "Self-registration is unavailable. An administrator assigns owner accounts and organization permissions outside this app.",
+  "thisMemberHasNoCurrentOr61883d": "This member has no current or historical memberships.",
+  "noActiveMembership3dfb15": "No active membership",
+  "noMembershipIsAvailableForA12f63c": "No membership is available for a payment.",
+  "noSavedMembershipForThisMemberb89c22": "No saved membership for this member.",
+  "noRecordedMembershipForThisMember035b48": "No recorded membership for this member.",
+  "thereIsNoActiveMembershipTo562bb6": "There is no active membership to freeze.",
+  "noFreezeHistorya740cf": "No freeze history",
+  "noPriceRecordedbb14b2": "No price recorded",
+  "noActivePriceExistsForThe1afa86": "No active price exists for the selected package and duration.",
+  "noActivePriceExistsForThis9b9db8": "No active price exists for this package and type. Update prices and try again.",
+  "noActivePriceForThisSelection717df9": "No active price for this selection",
+  "noActivePriceForThisSelection6e996e": "No active price for this selection. Check packages and pricing.",
+  "noMembershipTypeHasAnActive4f30a3": "No membership type has an active price for this package",
+  "noDescriptionHasBeenAddedTo9c9bb1": "No description has been added to this package.",
+  "applicationLanguage9a6e57": "Application language",
+  "savedMembershipSnapshotsWithoutRepricingFromc22fa6": "Saved membership snapshots, without repricing from the current catalog",
+  "monitoringOnlyThisScreenDoesNot2b955a": "Monitoring only. This screen does not connect to or change the cloud environment.",
+  "notSynchronizedca2f9c": "Not synchronized",
+  "noSuccessfulSyncHasBeenRecordedd3a517": "No successful sync has been recorded.",
+  "noSuccessfulSyncHasReachedThis03e2aa": "No successful sync has reached this account yet.",
+  "noPrinterSelected63e09a": "No printer selected.",
+  "noMemberMatchesThisNamePhone3dcc21": "No member matches this name, phone number or code.",
+  "noAvailableCameraFound38e74d": "No available camera found.",
+  "noCameraFoundUseAUsba1c081": "No camera found. Use a USB reader or manual search.",
+  "notCheckedOutYete4dcc5": "Not checked out yet",
+  "notSignedInToTheCloud30bb6e": "Not signed in to the cloud.",
+  "noVisitToday82a5e3": "No visit today",
+  "theMemberRecordNoLongerExistsb912c7": "The member record no longer exists. Refresh and try again.",
+  "registrationWasNotSavedCheckThec2cd93": "Registration was not saved. Check the details or permissions, then try again.\n{arg0}",
+  "@registrationWasNotSavedCheckThec2cd93": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "noPaymentsWillBeRecreated3cd5f5": "No payments will be recreated.",
+  "dashboard2d36ae": "Dashboard",
+  "operationsDashboardaa1e3f": "Operations dashboard",
+  "sidebarColor0cec4b": "Sidebar color",
+  "topBarColor86a0ad": "Top bar color",
+  "youDoNotHavePermissionTob9df3d": "You do not have permission to view this report.",
+  "youDoNotHavePermissionTo119831": "You do not have permission to edit members. Check your staff account permissions.",
+  "archived9742be": "Archived",
+  "archived09783f": "Archived",
+  "currentMembershipStatusAcrossAllMembers5334f5": "Current membership status across all members",
+  "activityMetrics8efb4f": "Activity metrics",
+  "stillInsideGym5f12fa": "Still inside gym",
+  "refundsf747ec": "Refunds",
+  "fixedAmount98046a": "Fixed amount",
+  "fixedAmountInEgp231a37": "Fixed amount in EGP",
+  "newSubscriptionSales2c503c": "New subscription sales",
+  "renewalSales0ddd48": "Renewal sales",
+  "followUpb1f6bc": "Follow-up",
+  "continueEditingde68b9": "Continue editing",
+  "daysRemaining7cbaed": "{arg0} days remaining",
+  "@daysRemaining7cbaed": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "inactivebafc44": "Inactive",
+  "frozenf71313": "Frozen",
+  "frozen415d68": "Frozen",
+  "frozen682415": "Frozen",
+  "deleted376db6": "Deleted",
+  "recorded15f0f9": "Recorded",
+  "localdd7793": "Local",
+  "localSyncNotConfigured612a72": "Local - sync not configured",
+  "subscriptionsAndRenewalsChartfdb7a9": "Subscriptions and renewals chart",
+  "dailyAttendanceChart05073f": "Daily attendance chart",
+  "dailyNetCollectionsChart075393": "Daily net collections chart",
+  "duration5f08c1": "Duration",
+  "paidad29ae": "Paid",
+  "validPaymentsed5545": "Valid payments",
+  "charge03cb19": "Charge",
+  "reviewResumeFreezef2457c": "Review / resume freeze",
+  "reviewFreezee73861": "Review freeze",
+  "reviewPaymentsRefundf12530": "Review payments / refund",
+  "welcomeYourAccountPermissionsApplyToffb678": "Welcome {arg0}. Your account permissions apply to the selected branch.",
+  "@welcomeYourAccountPermissionsApplyToffb678": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "comfortable924e7a": "Comfortable",
+  "workspace81c6aa": "Workspace",
+  "future43c389": "Future",
+  "membershipDocumente6d7eb": "Membership document",
+  "documentIssuedBy581636": "Document issued by {arg0}",
+  "@documentIssuedBy581636": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "recorded68d77d": "Recorded",
+  "scanQrBarcode2d9d96": "Scan QR / barcode",
+  "scanAQrCodeOrSearchd2a65f": "Scan a QR code or search for a member",
+  "scanQrWithCamerae4ea88": "Scan QR with camera",
+  "clearSearch2d8ed6": "Clear search",
+  "scanMemberCardf9b727": "Scan member card",
+  "compact388058": "Compact",
+  "matchTopBarToSidebar93c0d0": "Match top bar to sidebar",
+  "previewc1c472": "Preview {arg0}",
+  "@previewc1c472": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "preview9ed80b": "Preview · {arg0}",
+  "@preview9ed80b": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "buttonPreview07d9be": "Button preview",
+  "loginBackgroundPreview6bd0a6": "Login background preview",
+  "membershipPrintPreview5d8939": "Membership print preview",
+  "livePreviewb0cb8e": "Live preview",
+  "recordId386538": "Record ID",
+  "reversedde4486": "Reversed",
+  "clubInformationa779c6": "Club information",
+  "versionAndDeviceLocalConfigurationInformation912619": "Version and device-local configuration information.",
+  "informationabeb5f": "Information",
+  "openUntil143178": "Open until {arg0}",
+  "@openUntil143178": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "activea41566": "Active",
+  "notes480656": "Notes",
+  "notesOptional46e5ed": "Notes (optional)",
+  "membershipSummary255066": "Membership summary",
+  "dailyClubOperationsAndFinancialOverview6040b7": "Daily club operations and financial overview",
+  "cancelled91b1e1": "Cancelled",
+  "memberProfilesMembershipsAndFinancialHistorye154b2": "Member profiles, memberships and financial history",
+  "expireda6ed2a": "Expired",
+  "expired17a45a": "Expired",
+  "upToTwoDecimalPlacesea1e31": "Up to two decimal places",
+  "configuredLiveConnectionUnconfirmed54fc8a": "Configured - live connection unconfirmed",
+  "approvedDuringAMembershipFreezef3cc54": "Approved during a membership freeze",
+  "otherAdministrativeApproval0da4d1": "Other administrative approval",
+  "expiredMembershipApproval3a55d8": "Expired membership approval",
+  "staffMember510d61": "Staff member",
+  "formerStaffMember197ae2": "Former staff member",
+  "inactive499473": "Inactive",
+  "inactive5db7cc": "Inactive",
+  "mixed16bce1": "Mixed",
+  "success2eb748": "Success",
+  "percentage90227f": "Percentage",
+  "active41b054": "Active",
+  "activeExpiringSoonab4a28": "Active — expiring soon",
+  "active6cf44b": "Active",
+  "halfMonthd10b20": "Half month",
+  "overview90a91c": "Overview",
+  "cashbaaa80": "Cash",
+  "freezeEnddda772": "Freeze end",
+  "membershipEnd72c160": "Membership end",
+  "periodEndd6d0b0": "Period end",
+  "adjustmentType82b170": "Adjustment type *",
+  "checkoutTypede06f0": "Checkout type",
+  "discountType4941cb": "Discount type",
+  "recordTypef69b2d": "Record type",
+  "membershipTypeba6625": "Membership type",
+  "membershipType8a3489": "Membership type *",
+  "membershipTypeDurationb00f8f": "Membership type & duration",
+  "contactPhone3175e2": "Contact phone",
+  "contactPhoneOptionalad1ea5": "Contact phone (optional)",
+  "thisFieldIsRequired4ec41f": "This field is required",
+  "thisMonthb75238": "This month",
+  "thisYear795ee8": "This year",
+  "theseValuesAreReadOnlyUse112797": "These values are read-only. Use payment, refund or adjustment actions to record an audited financial transaction. Editing the profile will not change them.",
+  "defaultAppearance94d85f": "Default appearance",
+  "checkoutTimedc1d15": "Checkout time",
+  "checkInTimed0b04b": "Check-in time",
+  "thisBuildRequiresASupabaseUrle10780": "This build requires a Supabase URL and publishable key at build time. Do not enter credentials in an unconfigured build.",
+  "theInterfaceDirectionChangesImmediatelyWith20a2ac": "The interface direction changes immediately with the language.",
+  "theInterfaceAndReadingDirectionUpdate47ebb6": "The interface and reading direction update immediately.",
+  "loadingOrganizationsAuthorizedByTheServer9b6a49": "Loading organizations authorized by the server for this account.",
+  "theLatestRecordsOfEachTyped20a77": "The latest 500 records of each type are shown. Use the local management app to access older history.",
+  "passwordMustBeAtLeastCharactersa72123": "Password must be at least 12 characters",
+  "aSupabaseAdministratorMustLinkThisc07287": "A Supabase administrator must link this user to an active owner role. Read-only access cannot grant permissions.",
+  "manualff83aa": "Manual",
+  "thisCodeIdentifiesTheMemberOnlyc4ddd9": "This code identifies the member only. Verify membership status before check-in.",
+  "signInToViewReportsaac0fb": "Sign in to view reports.",
+  "aFreezeMayStartTodayOr508d6f": "A freeze may start today or earlier within the membership period. Freezing does not extend expiry.",
+  "brandAndClubDetailsAreOwnere177f7": "Brand and club details are owner-only. Staff can change the theme mode.",
+  "staffMayRegisterAMemberWithoutf06796": "Staff may register a member without payment. Payments and discounts require financial permission.",
+  "expiresbae8d2": "Expires {arg0}",
+  "@expiresbae8d2": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "daysefc446": "days",
+  "dayMonthYear239f89": "Day / month / year",
+  "useThisCodeToFindThe6f136f": "Use this code to find the member profile. Verify membership status before check-in.",
+  "manageTheMembershipUsingTheAuthorizedb44d3f": "Manage the membership using the authorized renewal or cancellation actions.",
+  "sessionsTitle": "Sessions management",
+  "sessionsSubtitle": "Independent day-pass prices and actual receipts for the current branch",
+  "sessionPrices": "Session prices",
+  "sessionHistory": "Sessions history",
+  "sessionReport": "Single sessions report",
+  "sessionAdd": "Add session",
+  "sessionQuick": "Quick session",
+  "sessionOptional": "Name and phone are optional. No member or subscription is created.",
+  "sessionName": "Trainee name (optional)",
+  "sessionPhone": "Phone (optional)",
+  "sessionWhatsapp": "Available on WhatsApp",
+  "sessionPackage": "Session package",
+  "sessionPrice": "Approved session price",
+  "sessionCollected": "Amount collected",
+  "sessionConfirm": "Register session — payment received",
+  "sessionConfirmZero": "Register without collection",
+  "sessionShortfall": "Uncollected amount status",
+  "sessionComplimentary": "Documented waiver / complimentary",
+  "sessionUncollected": "Uncollected — no receivable",
+  "sessionNoDebt": "The uncollected difference is not a receivable. No debt is assigned to an anonymous visitor.",
+  "sessionActualVisit": "This session is an actual visit now",
+  "sessionDefault": "Default quick-session package",
+  "sessionNoPrice": "No default package has an approved price. Configure session prices first.",
+  "sessionNeedsApproval": "Price not approved",
+  "sessionPriceHistory": "Price change history",
+  "sessionPriceSaved": "Session price saved",
+  "sessionSaved": "Session and collection saved",
+  "sessionPermissionDenied": "You do not have permission to manage session prices or cancel sessions.",
+  "sessionInvalidPrice": "Enter a valid nonnegative price. The default package must be enabled.",
+  "sessionUnavailable": "This package or session price is unavailable.",
+  "sessionInvalidOperation": "Invalid operation ID. Close the dialog and try again.",
+  "sessionReplayConflict": "This operation ID was already used with different details.",
+  "sessionInvalidInput": "Name or notes exceed the allowed length.",
+  "sessionPriceChanged": "The approved price changed. Reopen the dialog to confirm the new price.",
+  "sessionInvalidCollection": "Enter an amount between zero and the session price, select a method, and confirm receipt.",
+  "sessionShortfallRequired": "Select the uncollected amount status.",
+  "sessionReasonRequired": "A cancellation reason is required.",
+  "sessionNotFound": "Session not found in the current branch.",
+  "sessionPaid": "Paid",
+  "sessionPartial": "Partially collected",
+  "sessionUnpaid": "Unpaid",
+  "sessionCancelled": "Cancelled",
+  "sessionId": "Session ID",
+  "sessionVisitor": "Trainee",
+  "sessionAnonymous": "Anonymous visitor",
+  "sessionSales": "Session sales value",
+  "sessionCount": "Sessions count",
+  "sessionAverage": "Average session value",
+  "sessionDue": "Documented receivables",
+  "sessionNet": "Net session collections",
+  "sessionVisits": "Day-pass visits (separate from member visits)",
+  "sessionRefunded": "Amount refunded",
+  "sessionCancel": "Cancel and refund collected amount",
+  "sessionCancelConfirm": "This cancels the session and refunds its remaining collection. Confirm the actual refund and enter a reason.",
+  "sessionCancelDone": "Session cancelled and refund recorded",
+  "sessionPriceNote": "Session prices are separate from subscription prices. Changes never affect past sessions.",
+  "sessionDefaultNote": "Choose one enabled package as the quick-registration default.",
+  "sessionSource": "Single session",
+  "subscriptionSource": "Subscription",
+  "collectionSource": "Collection source",
+  "sessionAllPackages": "All packages",
+  "sessionAllStaff": "All employees",
+  "sessionBranchScope": "Showing the branch selected above. Use the branch switcher to view another authorized branch.",
+  "sessionNewest": "Newest first",
+  "sessionOldest": "Oldest first",
+  "sessionDaily": "Sessions by day",
+  "sessionByPackage": "Sessions by package",
+  "sessionPaused": "Paused",
+  "sessionDefaultShort": "Default",
+  "sessionEditPrice": "Edit price",
+  "sessionPriceHistoryHint": "Review who changed each price and when",
+  "sessionStatistics": "Detailed metrics and breakdowns",
+  "sessionDateStaff": "Date & staff",
+  "sessionActions": "Actions",
+  "sessionDetails": "Session details",
+  "sessionSearch": "Search name, phone or session ID",
+  "sessionPeriodLabel": "Period",
+  "sessionMoreFilters": "Package, staff & order",
+  "sessionOrder": "Order",
+  "sessionVisitorSection": "Visitor details — optional",
+  "sessionCollectionSection": "Session & collection",
+  "storeTitle": "Store",
+  "storeDashboard": "Store overview",
+  "storeProducts": "Products",
+  "storeSales": "Sales & POS",
+  "storePurchases": "Purchases",
+  "storeSuppliers": "Suppliers",
+  "storeInventory": "Inventory",
+  "storeCustomers": "Customers & accounts",
+  "storeReturns": "Returns",
+  "storeReports": "Store reports",
+  "storeSubtitle": "Sales, stock and accounts in the current branch",
+  "storeAdd": "Add",
+  "storeSave": "Save & post",
+  "storeCancel": "Cancel",
+  "storeClose": "Close",
+  "storeEdit": "Edit",
+  "storeDetails": "Details",
+  "storeArchive": "Deactivate / archive",
+  "storeActivate": "Activate",
+  "storeSearch": "Search name, code or barcode",
+  "storeRefresh": "Refresh",
+  "storeAll": "All",
+  "storeActive": "Active",
+  "storeInactive": "Archived",
+  "storeEmpty": "No matching records",
+  "storeRetry": "Retry",
+  "storeSaved": "Saved successfully",
+  "storeFailed": "Could not save. Check the entries and try again.",
+  "storeConfirm": "Confirm action",
+  "storeConfirmBody": "This action will be recorded under your account in the audit history. Continue?",
+  "storeName": "Name",
+  "storeNameEn": "English name (optional)",
+  "storeBrand": "Brand",
+  "storeDescription": "Description",
+  "storeCategory": "Category",
+  "storeCategories": "Categories",
+  "storeKind": "Type",
+  "storeSimple": "Simple product",
+  "storeVariants": "Product with variants",
+  "storeSku": "SKU code",
+  "storeBarcode": "Barcode (optional)",
+  "storeAttributes": "Attributes: size=L, color=black",
+  "storePrice": "Selling price",
+  "storeReorder": "Reorder point",
+  "storeCost": "Unit cost",
+  "storeQuantity": "Quantity",
+  "storeMain": "Main warehouse",
+  "storeRetail": "Retail outlet",
+  "storeQuarantine": "Damaged / quarantine",
+  "storeSaleable": "Saleable",
+  "storeStock": "Stock",
+  "storePriceHistory": "Price history",
+  "storeMovements": "Movement history",
+  "storeAddSku": "Add variant / SKU",
+  "storePhone": "Phone (optional)",
+  "storeEmail": "Email (optional)",
+  "storeAddress": "Address (optional)",
+  "storeCustomer": "Customer",
+  "storeSupplier": "Supplier",
+  "storeWalkIn": "Walk-in — full payment",
+  "storeNewSale": "New sale",
+  "storeNewPurchase": "Receive purchase",
+  "storeCart": "Invoice lines",
+  "storeAddLine": "Add line",
+  "storeRemove": "Remove",
+  "storeDiscount": "Invoice discount",
+  "storeLineDiscount": "Line discount",
+  "storeNone": "None",
+  "storeAmount": "Fixed amount",
+  "storePercent": "Percentage %",
+  "storeValue": "Value",
+  "storeShipping": "Shipping — excluded from unit cost",
+  "storeCash": "Cash",
+  "storeTransfer": "Manual transfer",
+  "storeWallet": "Wallet — manual record",
+  "storeCreditUse": "Use credit balance",
+  "storeMoneyConfirmed": "I confirm the displayed amounts were actually received / paid",
+  "storeDue": "Due date",
+  "storeNotes": "Notes",
+  "storeTotal": "Total",
+  "storePaid": "Collected / paid",
+  "storeOutstanding": "Outstanding",
+  "storeNet": "Net sales",
+  "storeReceipt": "Record payment",
+  "storeReturn": "Record return",
+  "storeRefund": "Manual refund",
+  "storeDebtReduction": "Reduce outstanding",
+  "storeCredit": "Credit balance",
+  "storeDamaged": "Returned goods are damaged",
+  "storeReason": "Required reason",
+  "storeReturnHint": "Choose original invoice quantities. Settlement must equal the return value after discounts.",
+  "storeReturned": "Already returned",
+  "storeReturnValue": "Return value",
+  "storeAvailableCredit": "Available credit",
+  "storeTransferStock": "Stock transfer",
+  "storeFrom": "From location",
+  "storeTo": "To location",
+  "storeCount": "Approve stock count",
+  "storeActual": "Actual quantity",
+  "storeExpected": "Expected quantity",
+  "storeRevision": "Stock revision",
+  "storePrint": "Preview & print PDF",
+  "storeSavePdf": "Save PDF",
+  "storeAttach": "Attach evidence / image",
+  "storeAttachments": "Attachments",
+  "storeOpenAttachment": "Open attachment",
+  "storePeriod": "Period",
+  "storeToday": "Today",
+  "storeWeek": "Last 7 days",
+  "storeMonth": "This month",
+  "storeYear": "This year",
+  "storeCustom": "Custom period",
+  "storeOffline": "Local — Store synchronization is disabled",
+  "storeEstimate": "Estimated profit uses the last purchase cost snapshotted at sale, excluding shipping. Unknown-cost units are excluded.",
+  "storeCurrentStock": "Stock and outstanding balances are current; period filters use document creation dates.",
+  "storeSale": "Sale",
+  "storePurchase": "Purchase",
+  "storeSaleReturn": "Sales return",
+  "storePurchaseReturn": "Supplier return",
+  "storeStockTransfer": "Stock transfer",
+  "storeStockCount": "Stock count",
+  "storeReceivables": "Customer receivables",
+  "storePayables": "Supplier payables",
+  "storeCollections": "Collections & payments",
+  "storePerformance": "Product movement & estimated profit",
+  "storeRecords": "Records",
+  "storeNumber": "Number",
+  "storeDate": "Date",
+  "storeActor": "Staff",
+  "storeMethod": "Method",
+  "storeLocation": "Location",
+  "storeCondition": "Condition",
+  "storeDifference": "Count difference",
+  "storeLowStock": "Stock at reorder point",
+  "storeUnknownCost": "Units with unknown cost",
+  "storeLastSale": "Last sale",
+  "storeProfit": "Estimated profit",
+  "storeGross": "Gross items value",
+  "storeRefunds": "Returns",
+  "storeNetCollections": "Net sales collections",
+  "storeSupplierOutflow": "Net supplier payments",
+  "storeDiscounts": "Discounts",
+  "storeOldPrice": "Previous price",
+  "storeNewPrice": "New price",
+  "storePermissionDenied": "You do not have permission for this action or branch.",
+  "storeNotFound": "Record not found in this branch.",
+  "storeInvalidMoney": "Enter a valid nonnegative amount with at most two decimal places.",
+  "storeInvalidDiscount": "Discount is invalid or exceeds the applicable value.",
+  "storeEmptyCart": "Add at least one line.",
+  "storeInvalidLine": "Check quantity, product and line values.",
+  "storeReturnQuantity": "Return quantity exceeds the remaining original quantity.",
+  "storeInvalidOperation": "Invalid operation identifier.",
+  "storeReplayConflict": "This operation identifier was used with different values. Reopen the form.",
+  "storeInvalidText": "This field is required or exceeds the allowed length.",
+  "storeHasVariants": "A product with multiple variants cannot become a simple product.",
+  "storeInvalidBarcode": "Barcode must be 3–100 ASCII letters or digits without spaces.",
+  "storeVariantRequired": "Enter variant attributes.",
+  "storeDuplicateSku": "SKU or barcode already exists in this branch.",
+  "storePartyRequired": "Select a registered, active customer / supplier.",
+  "storeInsufficientStock": "Insufficient saleable stock.",
+  "storeConfirmMoney": "Confirm actual receipt / payment and check payment and shipping amounts.",
+  "storeOverpayment": "Amount exceeds the outstanding balance.",
+  "storeDueRequired": "Credit requires a valid due date today or later.",
+  "storeInactiveProduct": "Product or SKU is inactive.",
+  "storePriceChanged": "Selling price changed. Refresh the lines before posting.",
+  "storeInsufficientCredit": "Insufficient available credit.",
+  "storeReturnSettlement": "Refund, debt reduction and credit must equal the return value and cannot exceed their eligible balances.",
+  "storeCountChanged": "Stock changed after opening the count. Refresh and recount.",
+  "storeInvalidDates": "Period end must follow its start.",
+  "storeAttachmentInvalid": "Invalid file. Choose a valid JPG, PNG or PDF up to 10 MB.",
+  "storeFileDatabaseRequired": "Attachments require a file-backed local database.",
+  "storeArchiveConfirm": "Deactivation prevents new use and preserves history.",
+  "storeDiscard": "Discard unsaved changes?",
+  "storeOutOfStock": "Out of stock",
+  "storeInvoicePaid": "Paid",
+  "storeInvoicePartial": "Partially paid",
+  "storeInvoiceCredit": "Credit",
+  "storeInvoiceReturned": "Fully returned",
+  "storeInvoicePartialReturn": "Partially returned",
+  "storeGenerateBarcode": "Generate barcode",
+  "storeUnit": "Sales unit — whole quantities",
+  "storeUnitPiece": "Piece",
+  "storeUnitBox": "Box",
+  "storeUnitBottle": "Bottle",
+  "storeUnitPack": "Pack",
+  "storePeriodReturnsNote": "Return metrics use their actual posting dates. Each invoice balance and status reflect its current state.",
+  "storeAudit": "Audit history",
+  "storePaymentReversal": "Reverse incorrect movement",
+  "storeAlreadyReversed": "This movement is already reversed.",
+  "storeCannotReverse": "This movement cannot be reversed after a related return settlement. Review linked documents.",
+  "storeUnitHistory": "A unit with recorded movements cannot be changed.",
+  "storeInvoiceDiscount": "Invoice discount",
+  "storeReferenceCost": "Latest purchase reference cost",
+  "storeDashboardDescription": "Sales, collections and inventory for the current branch",
+  "storeProductsDescription": "Manage products, SKUs, prices and stock balances",
+  "storeSalesDescription": "Sales invoices, collections and outstanding balances",
+  "storePurchasesDescription": "Purchase invoices, stock receipts and supplier payments",
+  "storeSuppliersDescription": "Supplier profiles, accounts and transaction history",
+  "storeInventoryDescription": "Warehouse and retail balances, transfers and stock counts",
+  "storeCustomersDescription": "Customer profiles, accounts and documented receivables",
+  "storeReturnsDescription": "Sales and purchase returns with their financial settlements",
+  "storeReportsDescription": "Detailed reports with filters, preview and PDF printing",
+  "storePartyFilter": "Party",
+  "storeActions": "Actions",
+  "storeProfileSection": "Basic information",
+  "storeCatalogSection": "SKU and pricing",
+  "storeInvoiceSection": "Invoice information",
+  "storeItemsSection": "Invoice items",
+  "storePaymentSection": "Payment and settlement",
+  "storeSummarySection": "Invoice summary",
+  "storeReportFilters": "Report filters",
+  "usersAndAccess": "Users & Access",
+  "usersAccessSubtitle": "Manage employee accounts, roles and branch access in one place.",
+  "usersTab": "Users",
+  "roleMatrixTab": "Roles & permissions",
+  "usersAuditTab": "Admin audit",
+  "createEmployee": "Add employee",
+  "editEmployee": "Edit employee account",
+  "searchUsers": "Search name, username or phone",
+  "allUsers": "All",
+  "activeUsers": "Active",
+  "inactiveUsers": "Inactive",
+  "filterByRole": "Role",
+  "filterByBranch": "Branch",
+  "accountCount": "Accounts",
+  "enabledCount": "Active",
+  "disabledCount": "Disabled",
+  "ownerRole": "Owner",
+  "managerRole": "Branch manager",
+  "staffRole": "Staff",
+  "roleOwnerSummary": "Full administration across branches, system settings and users.",
+  "roleManagerSummary": "Operational and financial management within assigned branches.",
+  "roleStaffSummary": "Member and attendance operations within assigned branches.",
+  "roleManagementTitle": "Preset roles",
+  "readOnlyPresetRoles": "Roles are fixed to protect access. Per-user permission exceptions are not enabled.",
+  "capability": "Capability",
+  "capabilityUsers": "Manage users",
+  "capabilityBranches": "Manage branches",
+  "capabilityFinance": "Financial operations",
+  "capabilityOperations": "Members & attendance",
+  "capabilityStore": "Store & inventory",
+  "capabilityReports": "Reports",
+  "allowed": "Allowed",
+  "notAllowed": "Not allowed",
+  "accountName": "Employee name",
+  "loginName": "Login username",
+  "phoneOptional": "Phone (optional)",
+  "egyptianPhoneOptionalHint": "Enter an Egyptian mobile number or leave this field blank.",
+  "bootstrapCredentialNotice": "I acknowledge that these login credentials are private and must be kept secure.",
+  "bootstrapAckRequired": "Confirm that you will keep the login credentials secure.",
+  "accountRole": "Role",
+  "branchAccess": "Allowed branches",
+  "preferredBranch": "Default branch",
+  "accountStatus": "Account status",
+  "enabledStatus": "Active",
+  "disabledStatus": "Disabled",
+  "lastSignIn": "Last sign-in",
+  "neverSignedIn": "Never signed in",
+  "actions": "Actions",
+  "basicInfo": "Basic information",
+  "accessAndBranches": "Role & branches",
+  "statusAndPermissions": "Status & permissions",
+  "effectivePermissions": "Effective access summary",
+  "assignAtLeastBranch": "Choose at least one active branch.",
+  "ownerAllBranches": "All branches",
+  "selectPreferredBranch": "Choose a default branch",
+  "temporaryPassword": "Temporary password",
+  "generateTemporaryPassword": "Generate temporary password",
+  "temporaryPasswordShownOnce": "The password is shown once after saving. Give it to the employee directly; they must change it at first sign-in.",
+  "passwordStrengthHint": "At least 12 characters",
+  "saveUser": "Save account",
+  "cancel": "Cancel",
+  "refresh": "Refresh",
+  "noUsersFound": "No matching accounts.",
+  "noAuditEntries": "No administrative changes have been recorded.",
+  "usernameAlreadyUsed": "That username is already in use.",
+  "egyptianPhoneInvalid": "Enter a valid Egyptian mobile number or leave the field empty.",
+  "userSaveFailed": "Could not save the account. Check the details and try again.",
+  "userActionDenied": "You are not authorized to perform this action.",
+  "userSaved": "Employee details saved.",
+  "userCreated": "Employee account created.",
+  "confirmDisableTitle": "Disable this employee account?",
+  "confirmDisableBody": "The employee will no longer be able to sign in. Their activity history will remain.",
+  "confirmRevokeTitle": "Confirm role or branch change",
+  "confirmRevokeBody": "The employee may lose access to screens or branches. Continue?",
+  "disableAccount": "Disable account",
+  "enableAccount": "Enable account",
+  "resetPasswordAction": "Reset password",
+  "passwordResetDone": "A new temporary password was created. Give it to the employee directly.",
+  "profile": "My profile",
+  "saveProfile": "Save profile",
+  "changePassword": "Change password",
+  "currentPassword": "Current password",
+  "newPassword": "New password",
+  "confirmPassword": "Confirm password",
+  "passwordsDoNotMatch": "Passwords do not match.",
+  "profileSaved": "Profile saved.",
+  "profileSaveFailed": "Could not save the profile. Check the current password and try again.",
+  "requiredPasswordTitle": "Password change required",
+  "requiredPasswordText": "A temporary password was assigned to this account. Change it now to continue to a branch.",
+  "temporaryPasswordIncorrect": "The temporary password is incorrect.",
+  "passwordChanged": "Password updated.",
+  "auditActor": "By",
+  "auditAction": "Action",
+  "auditTarget": "Record",
+  "auditDate": "Date and time",
+  "auditBranch": "Branch",
+  "userRoleOwner": "Owner",
+  "userRoleManager": "Branch manager",
+  "userRoleStaff": "Staff",
+  "status": "Status",
+  "roleAssignedBranches": "Allowed branches",
+  "defaultBranch": "Default branch",
+  "auditBootstrap": "Initial owner account was set up",
+  "auditBranchAccessGranted": "Branch access granted",
+  "auditBranchAccessRevoked": "Branch access revoked",
+  "auditUserCreated": "Employee account created",
+  "auditAccountUpdated": "Employee role or access updated",
+  "auditPasswordReset": "Employee password reset",
+  "auditProfileUpdated": "Profile updated",
+  "auditPasswordChanged": "Password changed",
+  "clear": "Clear",
+  "createdAt": "Created",
+  "nextPage": "Next page",
+  "previousPage": "Previous page",
+  "resultsCount": "Results: {arg0}",
+  "@resultsCount": {
+    "placeholders": {
+      "arg0": {
+        "type": "String"
+      }
+    }
+  },
+  "continueAction": "Continue",
+  "userPermissionsTab": "User permissions",
+  "permissionEmployee": "Employee",
+  "permissionScreenVisibility": "Show screen",
+  "permissionSelectAll": "Select available permissions",
+  "permissionResetDefaults": "Restore role defaults",
+  "permissionSave": "Save permissions",
+  "permissionSaveSuccess": "User permissions saved",
+  "permissionDefaultsRestored": "Role defaults restored",
+  "permissionOwnerOnly": "Owner only",
+  "permissionOwnerOnlyExplanation": "These operations are protected and cannot be delegated.",
+  "noStaffForPermissions": "No employees are available for permission editing.",
+  "permissionCreate": "Create",
+  "permissionEdit": "Edit",
+  "permissionDetails": "View details",
+  "permissionRenew": "Renew membership",
+  "permissionRecordPayment": "Record payment",
+  "permissionRefund": "Refund or reverse payment",
+  "permissionAdjustBalance": "Financial adjustment",
+  "permissionFreeze": "Freeze or resume",
+  "permissionCancelFreeze": "Cancel freeze",
+  "permissionCancel": "Cancel operation",
+  "permissionRestore": "Restore operation",
+  "permissionArchive": "Archive",
+  "permissionPrint": "Print",
+  "permissionQr": "View QR code",
+  "permissionCreateSubscription": "Create subscription",
+  "permissionCorrectSubscription": "Correct subscription",
+  "permissionCheckIn": "Check in",
+  "permissionCheckOut": "Check out",
+  "permissionAttendanceOverride": "Authorize attendance override",
+  "permissionAttendanceHistory": "View attendance history",
+  "permissionChangeStatus": "Activate or deactivate",
+  "permissionDelete": "Delete unused item",
+  "permissionManageSessionPrices": "Manage session prices",
+  "permissionFinancialData": "View financial data",
+  "permissionExport": "Export reports",
+  "permissionManageBranches": "Manage branches",
+  "permissionClassifyMembers": "Classify members into sections",
+  "permissionManageSettings": "Manage system settings",
+  "permissionManageProducts": "Manage products",
+  "permissionSell": "Create sale",
+  "permissionCollect": "Collect payment",
+  "permissionManagePurchases": "Manage purchases",
+  "permissionManageInventory": "Manage inventory",
+  "permissionManageCustomers": "Manage customers and balances",
+  "permissionManageReturns": "Manage returns",
+  "permissionManageUserAccounts": "Manage user accounts",
+  "permissionManagePermissions": "Manage permissions",
+  "permissionViewAudit": "View audit log",
+  "permissionAction": "Perform action",
+  "permissionActionsControl": "Available actions on this screen",
+  "permissionKeepOneScreen": "At least one screen must remain available.",
+  "permissionDiscount": "Apply discounts",
+  "expensesTitle": "Expenses",
+  "expensesSubtitle": "Record and review branch expenses and their financial impact",
+  "expenseAdd": "Add expense",
+  "expenseEdit": "Edit expense",
+  "expenseDetails": "Expense details",
+  "expenseDescription": "Description",
+  "expenseDate": "Expense date",
+  "expenseSaved": "Expense recorded",
+  "expenseUpdated": "Expense updated",
+  "expenseVoided": "Expense voided; its financial history was preserved",
+  "expenseVoidAction": "Void expense",
+  "expenseVoidConfirm": "This expense will be excluded from totals while its record and void reason are retained.",
+  "expenseVoidReason": "Reason for voiding",
+  "expenseVoidReasonHint": "Enter a clear, concise reason",
+  "expenseVoidedStatus": "Voided",
+  "expenseVoidedBy": "Voided by",
+  "expenseCount": "Expense count",
+  "expensesTotal": "Total expenses",
+  "expensesEmpty": "No expenses match these filters",
+  "expenseRequired": "This field is required",
+  "expenseDescriptionTooLong": "Description must be 180 characters or fewer",
+  "expenseInvalidAmount": "Enter a valid amount greater than zero",
+  "expensePermissionDenied": "You are not authorized to perform this expense action",
+  "expenseInvalidPage": "Invalid page settings",
+  "expenseInvalidFilter": "Invalid expense filters",
+  "expenseNotFound": "Expense was not found in this branch",
+  "expenseAlreadyVoided": "This expense has already been voided",
+  "expenseConflict": "Expense changed since it was opened. Refresh and try again",
+  "expenseIdempotencyConflict": "Operation identifier was reused with different data",
+  "expenseInvalidDescription": "Check the expense description and notes",
+  "expenseInvalidMethod": "Unsupported expense payment method",
+  "expenseFutureDate": "An expense cannot be dated in the future",
+  "expenseInvalidVoidReason": "A void reason is required and limited to 240 characters",
+  "expenseCreate": "Record expense",
+  "expenseEditPermission": "Edit expense",
+  "expenseVoidPermission": "Void expense while preserving its record",
+  "permissionCreateExpense": "Record expenses",
+  "permissionEditExpense": "Edit expenses",
+  "permissionVoidExpense": "Void expenses while preserving records",
+  "refreshExpenses": "Refresh expenses",
+  "searchExpenses": "Search expenses",
+  "netAfterRefundsAndExpenses": "Net cash flow after refunds and expenses",
+  "currencyEgp": "EGP",
+  "allExpenseMethods": "All methods",
+  "memberPhoto": "Profile photo",
+  "memberPhotoOptionalHint": "Optional — choose an image from this device or take one with the camera",
+  "choosePhotoFromDevice": "Choose from device",
+  "takeMemberPhoto": "Open camera",
+  "changeMemberPhoto": "Change photo",
+  "removeMemberPhoto": "Remove photo",
+  "saveMemberPhoto": "Save photo",
+  "cancelPhotoEditing": "Cancel",
+  "memberPhotoPreview": "Photo preview",
+  "memberPhotoNotSelected": "No photo selected",
+  "memberPhotoCameraUnavailable": "No camera is available on this device.",
+  "memberPhotoCameraError": "Could not start the camera. Check its connection and Windows permissions.",
+  "memberPhotoUnsupportedFormat": "Choose a JPG, PNG, or WebP image.",
+  "memberPhotoInvalidImage": "The image could not be read. Choose a valid image file.",
+  "memberPhotoTooLarge": "The image is too large. The maximum size before compression is 8 MB.",
+  "memberPhotoCapture": "Take photo",
+  "memberPhotoRetake": "Retake",
+  "memberPhotoCameraReady": "Camera ready",
+  "memberPhotoSaved": "Profile photo saved.",
+  "memberPhotoRemoved": "Profile photo removed.",
+  "memberPhotoStorageLocation": "Photos are stored locally on this device.",
+  "supportedMemberPhotoFormats": "JPG, PNG, or WebP images",
+  "trainingAndNutrition": "Training & Nutrition",
+  "trainingExercises": "Exercises",
+  "trainingMuscles": "Muscles",
+  "trainingFoods": "Nutrition Foods",
+  "trainingExercisesSubtitle": "Manage exercises, equipment and movement instructions.",
+  "trainingMusclesSubtitle": "Manage muscle groups and their exercise associations.",
+  "trainingFoodsSubtitle": "Manage foods and nutrition values per serving.",
+  "trainingAddExercise": "Add exercise",
+  "trainingAddMuscle": "Add muscle",
+  "trainingAddFood": "Add food",
+  "trainingEdit": "Edit",
+  "trainingDelete": "Delete",
+  "trainingDetails": "Details",
+  "trainingInstructionsAndTips": "Instructions and tips",
+  "trainingDescriptions": "Descriptions",
+  "foodNutritionValues": "Nutrition per serving",
+  "yes": "Yes",
+  "no": "No",
+  "trainingRefresh": "Refresh data",
+  "trainingSearch": "Search records",
+  "trainingStatusAll": "All",
+  "trainingStatusActive": "Active",
+  "trainingStatusInactive": "Inactive",
+  "trainingStatusArchived": "Archived",
+  "trainingNoResults": "No matching records.",
+  "trainingLoadError": "Could not load data. Try again.",
+  "trainingSave": "Save",
+  "trainingCancel": "Cancel",
+  "trainingConfirmDelete": "Confirm deletion",
+  "trainingDeletePrompt": "Delete this record?",
+  "trainingCreated": "Record added.",
+  "trainingUpdated": "Changes saved.",
+  "trainingDeleted": "Record deleted.",
+  "trainingArchived": "This item is referenced by exercises, so it was archived to preserve data.",
+  "trainingArabicName": "Arabic name",
+  "trainingEnglishName": "English name",
+  "trainingCategory": "Category",
+  "trainingBodyPart": "Body part",
+  "trainingDescriptionArabic": "Arabic description",
+  "trainingDescriptionEnglish": "English description",
+  "trainingIcon": "Icon name",
+  "trainingEquipment": "Equipment",
+  "trainingDifficulty": "Difficulty",
+  "trainingMovementPattern": "Movement pattern",
+  "trainingTargetMuscle": "Target muscle",
+  "trainingNoMuscle": "No specific muscle",
+  "trainingArchivedTargetMuscle": "Current linked muscle is inactive or unavailable",
+  "trainingSecondaryMuscles": "Secondary muscles (JSON)",
+  "trainingInstructionsArabic": "Arabic instructions (JSON)",
+  "trainingInstructionsEnglish": "English instructions (JSON)",
+  "trainingTipsArabic": "Arabic tips (JSON)",
+  "trainingTipsEnglish": "English tips (JSON)",
+  "trainingMistakesArabic": "Arabic common mistakes (JSON)",
+  "trainingMistakesEnglish": "English common mistakes (JSON)",
+  "trainingSetsRange": "Suggested sets",
+  "trainingRepsRange": "Suggested reps",
+  "trainingRestSeconds": "Rest (seconds)",
+  "trainingTempo": "Tempo",
+  "trainingVideoUrl": "Video URL",
+  "trainingHighImpact": "High impact exercise",
+  "foodServingSize": "Serving size",
+  "foodServingUnit": "Serving unit",
+  "foodCalories": "Calories",
+  "foodProtein": "Protein (g)",
+  "foodCarbs": "Carbohydrates (g)",
+  "foodFat": "Fat (g)",
+  "foodFiber": "Fiber (g)",
+  "foodSugar": "Sugar (g)",
+  "foodSodium": "Sodium (mg)",
+  "foodCategory": "Food category",
+  "trainingRecordCount": "Records",
+  "trainingImageLibrary": "Image library",
+  "trainingImageLibrarySubtitle": "Reusable, consistently prepared images for training and nutrition catalogs.",
+  "trainingImageUpload": "Upload image",
+  "trainingImageSearch": "Search image library",
+  "trainingImageNameAr": "Image name in Arabic",
+  "trainingImageNameEn": "Image name in English",
+  "trainingImageChoose": "Choose image",
+  "trainingImageSelect": "Use image",
+  "trainingImagePreview": "Preview",
+  "trainingImageNoResults": "There are no images in the library yet.",
+  "trainingImageNoAssigned": "No image is linked to this item yet.",
+  "trainingImageUsedCount": "Linked to {count} items",
+  "trainingImageUnused": "Unused",
+  "trainingImageDeleteUnused": "Delete unused image",
+  "trainingImageDeleteConfirm": "Permanently delete this image from the library?",
+  "trainingImageRequiredMuscle": "Add an image showing the muscle location before saving.",
+  "trainingImageRequiredExercise": "Add both the exercise start and end images.",
+  "trainingImageRequiredFood": "Add a primary image for this food item.",
+  "trainingImageMap": "Muscle location",
+  "trainingImageStart": "Start position",
+  "trainingImageEnd": "End position",
+  "trainingImageCover": "Primary image",
+  "trainingImageGallery": "Additional images",
+  "trainingImageRemove": "Remove image from item",
+  "trainingImageUploadError": "The image could not be saved. Check its format and storage space, then retry.",
+  "trainingImageTooLarge": "The image is too large. Maximum input size is 16 MB.",
+  "trainingImageUnsupported": "Supported formats: JPG, PNG and WebP.",
+  "trainingImageInvalid": "The selected image could not be read.",
+  "trainingImageOpenError": "Could not open the image file.",
+  "trainingImageDimensions": "{width} × {height}",
+  "trainingImageStorageInfo": "Images are stored locally outside the app folder, compressed, and matching content is reused automatically.",
+  "trainingImageSource": "Image source",
+  "trainingImageSourceUrl": "Source URL",
+  "trainingImageLicense": "License",
+  "trainingImageLicenseUrl": "License URL",
+  "trainingImageAttribution": "Attribution / usage note",
+  "trainingImageCredit": "Creator credit",
+  "trainingImageLicenseUnverified": "User-provided · license unverified",
+  "trainingImageNoLicensedMatch": "No verified, commercially usable match has been linked yet. This item needs image curation.",
+  "trainingImageCurationReview": "Image curation",
+  "trainingImageProvenance": "Source and license details",
+  "trainingImageSelectSource": "Source and license are recorded with every imported library image.",
+  "workoutPlansTitle": "Workout Plans",
+  "nutritionPlansTitle": "Nutrition Plans",
+  "workoutPlansSubtitle": "Create versioned workout plans for members or external clients.",
+  "nutritionPlansSubtitle": "Compare energy equations, set targets and build meals from the food library.",
+  "workoutPlansCreate": "Create workout plan",
+  "nutritionPlansCreate": "Create nutrition plan",
+  "programSearch": "Search plans",
+  "programAll": "All",
+  "programDraft": "Draft",
+  "programActive": "Active",
+  "programCompleted": "Completed",
+  "programStopped": "Stopped",
+  "programArchive": "Archive",
+  "programArchiveConfirm": "This plan will be archived and all its versions retained.",
+  "programNoPlans": "No plans yet",
+  "programNoPlansHint": "Choose a member or create an independent profile to begin.",
+  "programVersion": "Version",
+  "programUpdated": "Updated",
+  "programTablePlan": "Plan",
+  "programTablePerson": "Person",
+  "programTableOverview": "Plan overview",
+  "programTableActions": "Actions",
+  "programWorkflowStep": "Step {arg0} of {arg1}",
+  "@programWorkflowStep": {
+    "placeholders": {
+      "arg0": {},
+      "arg1": {}
+    }
+  },
+  "programPreviousStep": "Previous",
+  "programNextStep": "Next",
+  "programPerson": "Person",
+  "programChooseMember": "Choose member",
+  "programSearchMembers": "Search by name, phone or member code",
+  "programCreateExternal": "Create independent person profile",
+  "programExternalName": "Person name",
+  "programPhone": "Phone (optional)",
+  "programGender": "Sex",
+  "programBirthDate": "Date of birth",
+  "programMale": "Male",
+  "programFemale": "Female",
+  "programMemberLink": "Linked member",
+  "programExternalOnly": "Independent profile; no membership or attendance is created.",
+  "programMetrics": "Body measurements",
+  "programWeight": "Weight (kg)",
+  "programHeight": "Height (cm)",
+  "programBodyFat": "Body fat (%)",
+  "programLeanMass": "Lean mass (kg)",
+  "programAddMeasurement": "Save measurement dated today",
+  "programTitle": "Plan name",
+  "programGoal": "Training goal",
+  "programCustomGoal": "Custom goal",
+  "programLevel": "Level",
+  "programBeginner": "Beginner",
+  "programIntermediate": "Intermediate",
+  "programAdvanced": "Advanced",
+  "programStartDate": "Start date",
+  "programEndDate": "End date",
+  "programDurationDays": "Duration (days)",
+  "programDaysPerWeek": "Training days per week",
+  "programCoachNotes": "Coach notes",
+  "programWeeklySchedule": "Weekly schedule",
+  "workoutViewFocus": "Focus",
+  "workoutViewBoard": "Board",
+  "workoutViewWeekly": "Weekly",
+  "workoutShowLibrary": "Show exercise library",
+  "workoutHideLibrary": "Hide exercise library",
+  "workoutExerciseLibrary": "Exercise library",
+  "workoutRefreshLibrary": "Refresh library",
+  "workoutLibraryAll": "All",
+  "workoutLibraryFavorites": "Favorites",
+  "workoutLibraryRecent": "Recently added",
+  "workoutFilterCategory": "Category",
+  "workoutLibraryEmpty": "No exercises are available in the library.",
+  "workoutExercise": "Exercise",
+  "workoutFavorite": "Add to favorites",
+  "workoutUnconfiguredDays": "Unconfigured days",
+  "workoutConfiguredDays": "configured days",
+  "workoutDayUnconfigured": "Unconfigured",
+  "workoutOpenExerciseLibrary": "Choose from library",
+  "workoutDayInstructions": "Day instructions",
+  "workoutDuplicateExercise": "Duplicate exercise",
+  "workoutMoveTo": "Move to",
+  "workoutAdvancedSets": "Individual set details",
+  "workoutAddSet": "Add set",
+  "workoutSetType": "Set type",
+  "workoutWarmupSet": "Warm-up",
+  "workoutWorkingSet": "Working",
+  "workoutDropSet": "Drop set",
+  "programConvertRestConfirmTitle": "Convert this to a rest day?",
+  "programConvertRestConfirmBody": "This removes the exercises for this day from the plan. You can immediately undo this from the Undo button.",
+  "programTemplateName": "Template name",
+  "workoutTemplateSaved": "Workout template saved.",
+  "workoutReplaceScheduleTitle": "Replace the current schedule?",
+  "workoutReplaceScheduleBody": "The template will replace the current days. You can immediately undo this change.",
+  "workoutPdfIllustrated": "Illustrated plan",
+  "workoutPdfCompact": "Compact plan",
+  "workoutPdfCoach": "Coach edition",
+  "workoutPdfAnalytics": "Coach training summary",
+  "programAddDay": "Add training day",
+  "programCopyDay": "Copy day",
+  "programRestDay": "Rest day",
+  "programTrainingDay": "Training day",
+  "programDayName": "Day name",
+  "programTargetMuscles": "Target muscles",
+  "programChooseMuscles": "Choose muscles",
+  "programSearchMuscles": "Search muscles",
+  "programNoTargetMuscles": "No target muscles selected",
+  "programNoMuscleResults": "No muscles match your search",
+  "programMusclesSelected": "selected",
+  "programApplySelection": "Apply selection",
+  "programClearSearch": "Clear search",
+  "programAddExercise": "Add exercise",
+  "programSearchExercises": "Search exercises",
+  "programExercises": "Exercises",
+  "programSets": "Sets",
+  "programReps": "Reps / range",
+  "programTargetWeight": "Target weight (kg)",
+  "programRestSeconds": "Rest (seconds)",
+  "programTempo": "Tempo",
+  "programDurationSeconds": "Duration (seconds)",
+  "programEquipment": "Equipment",
+  "programInstructions": "Instructions",
+  "programWarnings": "Safety notes",
+  "programReplace": "Replace",
+  "programRemove": "Remove",
+  "programReorder": "Drag to reorder",
+  "programPreview": "Plan preview",
+  "programExerciseCount": "Exercises",
+  "programSetCount": "Total sets",
+  "programTrainingOverlapWarning": "Target muscles repeat during the week; review recovery spacing.",
+  "programNoOverlapWarning": "No repeated target muscles detected",
+  "programSaveDraft": "Save draft",
+  "programSaveActive": "Save and activate",
+  "programSave": "Save",
+  "programCancel": "Cancel",
+  "programCopy": "Copy plan",
+  "programCopyTitle": "New copy name",
+  "programSaveTemplate": "Save as template",
+  "programApplyTemplate": "Apply template",
+  "programNoTemplates": "No saved templates",
+  "programHistory": "Version history",
+  "programSaveSuccess": "Plan saved as a new version.",
+  "programSaveFailed": "The plan could not be saved. Check the fields and permissions, then retry.",
+  "programSaved": "Changes saved",
+  "programEdit": "Edit / create new version",
+  "programPrint": "Preview / print PDF",
+  "programPrintNotAllowed": "You are not allowed to print plans.",
+  "nutritionProfile": "Measurement profile",
+  "nutritionEquations": "Energy equation comparison",
+  "nutritionCompare": "Compare equations",
+  "nutritionMethod": "Selected equation",
+  "nutritionMifflin": "Mifflin-St Jeor",
+  "nutritionHarris": "Revised Harris-Benedict",
+  "nutritionKatch": "Katch-McArdle",
+  "nutritionCunningham": "Cunningham RMR",
+  "nutritionRequires": "Requires",
+  "nutritionBmr": "Basal metabolic rate (BMR)",
+  "nutritionRmr": "Resting metabolic rate (RMR)",
+  "nutritionTdee": "Daily energy expenditure (TDEE)",
+  "nutritionActivity": "Activity level",
+  "nutritionActivitySedentary": "Sedentary",
+  "nutritionActivityLight": "Light activity",
+  "nutritionActivityModerate": "Moderate activity",
+  "nutritionActivityHigh": "High activity",
+  "nutritionActivityVeryHigh": "Very high activity",
+  "nutritionFactor": "Activity factor",
+  "nutritionGoal": "Nutrition goal",
+  "nutritionFatLoss": "Fat loss",
+  "nutritionMaintenance": "Weight maintenance",
+  "nutritionWeightGain": "Weight gain",
+  "nutritionMuscleGain": "Muscle gain",
+  "nutritionCustomGoal": "Custom goal",
+  "nutritionAdjustment": "Deficit / surplus (kcal/day)",
+  "nutritionAdjustmentPercent": "Adjustment from TDEE",
+  "nutritionTargetCalories": "Daily calorie target",
+  "nutritionMacros": "Macronutrient targets",
+  "nutritionMacroModePercent": "Percentages",
+  "nutritionMacroModeGrams": "Grams",
+  "nutritionProtein": "Protein",
+  "nutritionCarbs": "Carbohydrates",
+  "nutritionFat": "Fat",
+  "nutritionMacroTarget": "Target",
+  "nutritionMacroActual": "In meals",
+  "nutritionMacroDifference": "Difference from calorie target",
+  "nutritionCaloriesTarget": "Target calories",
+  "nutritionMealPlan": "Meal schedule",
+  "nutritionMealAdd": "Add meal",
+  "nutritionMealName": "Meal name",
+  "nutritionFoodAdd": "Add food",
+  "nutritionFoodSearch": "Search food library",
+  "nutritionFoodQuantity": "Quantity",
+  "nutritionFoodUnit": "Unit",
+  "nutritionServing": "serving",
+  "nutritionPerServing": "Values use the catalog serving size",
+  "nutritionMissingNutrition": "Nutrition facts are incomplete; missing values will not be estimated.",
+  "nutritionFoodPreview": "Food preview",
+  "nutritionMealTotals": "Meal totals",
+  "nutritionDayTotals": "Daily totals",
+  "nutritionCalculatorUnavailable": "Equation unavailable; enter its required measurements first.",
+  "nutritionSelectMethod": "Select one equation to use",
+  "nutritionMacroPercentWarning": "Percentages should total 100% for a complete distribution.",
+  "nutritionMacroCalorieWarning": "Macro calories do not match the target; review the distribution.",
+  "nutritionExtremeAdjustment": "This is a large adjustment; review it before approval.",
+  "nutritionMethodSnapshotNotice": "This version stores its measurements, equation and results; later measurements do not change it.",
+  "nutritionSavePlan": "Save nutrition plan",
+  "programPdfTitle": "Print plan",
+  "programPdfSubject": "Person details",
+  "programPdfCoach": "Prepared by",
+  "programPdfSections": "Sections to include",
+  "programPdfA4": "A4 page size",
+  "programPdfPortrait": "Portrait",
+  "programPdfLandscape": "Landscape",
+  "programPdfIncludeImages": "Include exercise and food images (may add pages)",
+  "programPdfPreview": "PDF preview",
+  "programPdfSave": "Save PDF",
+  "programPdfPrint": "Print",
+  "programPdfSchedule": "Workout schedule",
+  "programPdfCalculations": "Energy and macro calculations",
+  "programPdfMeals": "Meals and foods",
+  "programPdfMetric": "Metric",
+  "programPdfMealFood": "Meal / food",
+  "programPdfCalories": "Calories",
+  "programPdfSetsReps": "Sets / reps",
+  "programPdfTempoNotes": "Tempo / notes",
+  "programPdfMeasurements": "Measurements used",
+  "nutritionGoalCustom": "Custom goal",
+  "programNoMemberPermission": "You do not have permission to browse members.",
+  "programNoCatalogPermission": "Catalog view permission is required to select exercises and foods.",
+  "programPlanDetails": "Plan details",
+  "programRestDuration": "Warm-up / cardio (minutes)",
+  "programNoMeasurements": "No recent measurements; add one before calculating energy.",
+  "programCurrentMeasurement": "Latest measurement",
+  "programDateRange": "Plan dates",
+  "programMonday": "Monday",
+  "programTuesday": "Tuesday",
+  "programWednesday": "Wednesday",
+  "programThursday": "Thursday",
+  "programFriday": "Friday",
+  "programSaturday": "Saturday",
+  "programSunday": "Sunday",
+  "programGoalHypertrophy": "Hypertrophy",
+  "programGoalStrength": "Strength",
+  "programGoalFatLoss": "Fat loss",
+  "programGoalFitness": "General fitness",
+  "programGoalEndurance": "Endurance",
+  "programGoalCustom": "Custom goal",
+  "programTabProfile": "Person & plan",
+  "programTabSchedule": "Schedule",
+  "programTabCalculator": "Calculations",
+  "programTabMeals": "Meals",
+  "programTabPreview": "Preview",
+  "programClear": "Clear",
+  "programLoadLatestMeasurement": "Use latest measurement",
+  "programNoExercises": "No exercises added for this day",
+  "programDayAdded": "Day added",
+  "programPersonRequired": "Choose a member or create an independent profile first.",
+  "programTitleRequired": "A plan name is required.",
+  "programMeasurementSaved": "Measurement saved as a new record.",
+  "programProfileSaved": "Profile saved.",
+  "programTemplateName": "Template name",
+  "programApplyTemplatePrompt": "Choose a template to apply to this person.",
+  "programVersionCreated": "A new version was saved; the previous version remains available.",
+  "programPersonSearchPermission": "Member search is not available to this account. You can create an independent profile.",
+  "nutritionAge": "Age (years)",
+  "nutritionActivityFactorCustom": "Activity factor",
+  "nutritionMeasuredAt": "Measured on",
+  "nutritionMeasurementSource": "Measurement source",
+  "nutritionMacroPercentProtein": "Protein %",
+  "nutritionMacroPercentCarbs": "Carbohydrates %",
+  "nutritionMacroPercentFat": "Fat %",
+  "nutritionMacroGramsProtein": "Protein (g)",
+  "nutritionMacroGramsCarbs": "Carbohydrates (g)",
+  "nutritionMacroGramsFat": "Fat (g)",
+  "nutritionMacroMismatchConfirm": "The total does not match the calorie target. Save after review?",
+  "nutritionFoodIncompleteWarning": "Nutrition data is incomplete for this item; missing values remain blank.",
+  "nutritionNoMealItems": "Add foods from the library to calculate nutrition.",
+  "programStatusChanged": "Plan status updated.",
+  "programArchiveSuccess": "Plan archived; its history was retained.",
+  "programCopySuccessful": "A new copy is ready to edit.",
+  "programProgramNotFound": "The requested plan could not be found.",
+  "programStatus": "Plan status",
+  "nutritionPlanEndDate": "Plan end date",
+  "nutritionFactorInvalid": "Activity factor must be between 1 and 3.",
+  "nutritionMacroFieldsRequired": "Enter macro targets to calculate and save the plan.",
+  "programWeekFull": "All seven weekdays have already been added.",
+  "programWarmupMinutes": "Warm-up (minutes)",
+  "programCardioMinutes": "Cardio (minutes)",
+  "programDayActions": "Day actions",
+  "programExerciseActions": "Exercise actions",
+  "nutritionFoodUnitGrams": "grams",
+  "nutritionMealActions": "Meal actions",
+  "programChangePerson": "Change person",
+  "programSelectValue": "Select",
+  "programOptional": "Optional",
+  "programTemplateSaved": "Template saved.",
+  "nutritionMealBreakfast": "Breakfast",
+  "nutritionMealSnack": "Snack",
+  "nutritionMealLunch": "Lunch",
+  "nutritionMealPreWorkout": "Pre-workout",
+  "nutritionMealPostWorkout": "Post-workout",
+  "nutritionMealDinner": "Dinner",
+  "programDiscardChanges": "You have unsaved changes. Discard them?",
+  "programBackToEditing": "Continue editing",
+  "programDiscard": "Discard changes",
+  "programPdfStartPosition": "Start position",
+  "programPdfEndPosition": "End position",
+  "programPdfSaved": "PDF saved",
+  "programSaveProfile": "Save person details",
+  "programValidationFailed": "Review the required fields before saving.",
+  "nutritionRemaining": "Remaining",
+  "nutritionEquationFormula": "Equation formula",
+  "nutritionValueSubstitution": "Calculation with entered values",
+  "nutritionEquationSelected": "Selected equation",
+  "storeSectionTitle": "Store",
+  "nutritionLeanMassRequirement": "Lean mass, or body weight with body-fat percentage",
+  "nutritionLeanMassDerived": "Lean-mass calculation",
+  "programWorkoutGoalHint": "Choose the primary goal for this plan. You can choose a different goal when creating a new version.",
+  "programAddRestDay": "Add rest day",
+  "programCopySelectedDay": "Copy selected day",
+  "programDeleteDay": "Remove day from plan",
+  "programScheduleEmptyHint": "Add training and rest days, then select a day to add its exercises and details.",
+  "programScheduledDays": "Scheduled days",
+  "programRestDayHint": "This day is reserved for recovery; exercises and sets are not added.",
+  "nutritionPersonalDetails": "Personal details",
+  "nutritionPersonalDetailsHint": "Sex and date of birth come from the person profile. Review age before calculating if date of birth is unavailable.",
+  "nutritionBodyMeasurements": "Body measurements used",
+  "nutritionBodyMeasurementsHint": "Enter the latest reliable measurement. Saving adds a record dated today and keeps previous measurements.",
+  "nutritionCompareHint": "Select an available equation card to use it. Expand equation details to review the formula and substituted values.",
+  "nutritionEquationDetails": "Equation details",
+  "nutritionMacroEnergyHint": "The calculation uses 4 kcal per gram of protein or carbohydrates and 9 kcal per gram of fat.",
+  "nutritionMealCopy": "Copy last meal",
+  "programHardDelete": "Delete plan permanently",
+  "programHardDeleteConfirm": "This permanently deletes the plan and all of its versions, schedules, exercises or meals. This action cannot be undone.",
+  "programHardDeleteSuccess": "The plan and its versions were permanently deleted.",
+  "permissionHardDelete": "Permanent deletion",
+  "nutritionCaloriesLimitReached": "The calorie target has been reached. No more calories can be added.",
+  "nutritionFoodCaloriesRequired": "Calories cannot be controlled without complete nutrition data for the food.",
+  "nutritionCaloriesWouldExceed": "This quantity would exceed the calorie target. Reduce the quantity or choose another food.",
+  "dashboardTodaySnapshot": "Today at a glance",
+  "programUndo": "Undo",
+  "programRedo": "Redo",
+  "programCollapse": "Collapse",
+  "programExpand": "Expand",
+  "programDecrease": "Decrease quantity",
+  "programIncrease": "Increase quantity",
+  "programRetry": "Retry",
+  "programFoodCount": "Food items",
+  "nutritionMealCount": "Meals",
+  "nutritionFocusMode": "Focus",
+  "nutritionAllMealsMode": "All meals",
+  "nutritionCompactMode": "Overview",
+  "nutritionLibraryTitle": "Food library",
+  "nutritionLibrarySearch": "Search foods",
+  "nutritionFavorites": "Favorites",
+  "nutritionRecent": "Recent",
+  "nutritionFrequent": "Frequent",
+  "nutritionDuplicateFood": "Duplicate food item",
+  "nutritionNoFrequentFoods": "Foods used repeatedly in this plan will appear here.",
+  "programMoveUp": "Move up",
+  "programMoveDown": "Move down",
+  "nutritionFoodBatchAdd": "Add selected",
+  "nutritionNoFavorites": "No favorite foods yet.",
+  "nutritionNoRecentFoods": "Foods you use will appear here.",
+  "nutritionLibraryEmpty": "No foods match this search.",
+  "nutritionLibraryLoadError": "The food library could not be loaded.",
+  "nutritionAddFavorite": "Add to favorites",
+  "nutritionRemoveFavorite": "Remove from favorites",
+  "nutritionMealTiming": "Meal time",
+  "nutritionMealAddAbove": "Add meal above",
+  "nutritionMealAddBelow": "Add meal below",
+  "nutritionMealClear": "Clear meal contents",
+  "nutritionMealMerge": "Merge into another meal",
+  "nutritionMealTemplateSave": "Save as meal template",
+  "nutritionMealTemplateInsert": "Insert meal template",
+  "nutritionMealTemplateSaved": "Meal template saved.",
+  "nutritionMealDeletedUndo": "Meal deleted. You can undo this action.",
+  "nutritionMealClearedUndo": "Meal contents cleared. You can undo this action.",
+  "nutritionFoodDeletedUndo": "Food removed. You can undo this action.",
+  "nutritionNoMealsYet": "No meals in this plan yet.",
+  "nutritionCreateFirstMeal": "Create a meal to start building the daily plan.",
+  "nutritionEmptyMealHint": "Add foods from the library or drop them here.",
+  "nutritionMealEditor": "Meal editor",
+  "nutritionSelectedItems": "Selected items",
+  "nutritionMoveSelected": "Move selected to",
+  "nutritionFoodAlternative": "Alternative",
+  "nutritionFoodAlternativeAdd": "Choose as an alternative",
+  "nutritionCancelAlternative": "Cancel alternative selection",
+  "nutritionFoodActions": "Food actions",
+  "nutritionFoodMoveTo": "Move to",
+  "nutritionFoodCopyTo": "Copy to",
+  "nutritionExpandAll": "Expand all meals",
+  "nutritionCollapseAll": "Collapse all meals",
+  "nutritionClientPlan": "Client nutrition plan",
+  "nutritionProfessionalReport": "Professional nutrition report",
+  "nutritionPlanNoMeals": "No food items are included in this plan.",
+  "nutritionDraftNoMeals": "DRAFT — meal schedule not completed",
+  "nutritionIncompleteDraft": "This plan is incomplete and is saved as a draft.",
+  "nutritionPlanReview": "Plan review",
+  "nutritionReviewChecklist": "Review checklist",
+  "nutritionChecklistPerson": "Beneficiary selected",
+  "nutritionChecklistDetails": "Plan details completed",
+  "nutritionChecklistCalculation": "Calculation method selected",
+  "nutritionChecklistMeals": "At least one food item added",
+  "nutritionVariance": "Variance",
+  "nutritionTargetVersusActual": "Target versus meal totals",
+  "nutritionPdfPreview": "Preview PDF",
+  "nutritionEditStep": "Edit this step",
+  "nutritionPlanSavedSnapshot": "This report uses the selected saved version snapshot.",
+  "nutritionMealTemplates": "Meal templates",
+  "nutritionMealTemplateInserted": "A copy of the meal template was added.",
+  "nutritionHideLibrary": "Hide food library",
+  "nutritionShowLibrary": "Show food library",
+  "nutritionHideMealNavigation": "Hide meal navigation",
+  "nutritionShowMealNavigation": "Show meal navigation",
+  "nutritionRestoreLibraryWidth": "Restore food library width",
+  "nutritionExpandLibrary": "Expand food library",
+  "nutritionRestoreWorkspaceLayout": "Restore default panel layout",
+  "nutritionLibraryGridView": "Grid view",
+  "nutritionLibraryListView": "List view",
+  "workoutClearDay": "Clear training day",
+  "workoutEditStep": "Edit this step",
+  "programConfiguredDays": "Configured days",
+  "programDuplicateExercise": "Duplicate exercise",
+  "programMoveTo": "Move to",
+  "programUnconfiguredDays": "Unconfigured days",
+  "workoutEmptyTrainingDays": "Training days without exercises",
+  "workoutFrequencyMismatch": "Configured training days differ from the planned frequency",
+  "workoutReviewChecklist": "Review plan before publishing",
+  "workoutWarningsDoNotBlock": "Review notices; saving is allowed",
+  "workoutPlannedDays": "Planned training days",
+  "nutritionLibraryFilters": "Food filters"
+}

@@ -1,0 +1,109 @@
+{
+  "capturedAtUtc": "2026-12-06T16:21:43Z",
+  "mode": "Flutter Profile",
+  "command": "flutter drive --profile --no-pub -d windows --driver=test_driver/integration_test.dart --target=integration_test/profile_motion_test.dart",
+  "result": "passed",
+  "environment": {
+    "hardware": "HP ProBook 445 G8 Notebook PC",
+    "os": "Windows 11 Pro",
+    "cpu": "AMD Ryzen 7 5800U with Radeon Graphics",
+    "gpu": "AMD Radeon(TM) Graphics",
+    "physicalMemoryBytes": 33622659072,
+    "resolution": "1920x1080",
+    "devicePixelRatio": 1,
+    "refreshRateHz": 60,
+    "refreshRateSource": "Windows CIM; Flutter frame budget configured at 16670us"
+  },
+  "fixture": {
+    "shell": "Real WorkspaceSidebarHost, command palette, assistant, guide overlay and isolated synthetic page content",
+    "actualApplication": "TopGymApp with in-memory SQLite, 50 synthetic members plus one exact-match member, and Reports capped at 25 rows",
+    "productionDatabaseOpened": false,
+    "syncOutboxTouched": false
+  },
+  "frameBudgetMs": 16.67,
+  "comparisonBaseline": {
+    "source": "docs/reports/profile-motion-2026-12-03-followup.json, latestRerun",
+    "actualApplication": {
+      "frames": 283,
+      "totalFrameP95Ms": 24.521,
+      "totalFrameP99Ms": 38.449,
+      "framesOverBudget": 27,
+      "percentOverBudget": 9.54,
+      "dashboardRouteP95Ms": 32.428,
+      "reportsRouteP95Ms": 24.521,
+      "exactRecordSelectionP95Ms": 25.109
+    },
+    "syntheticSidebarHover": {
+      "frames": 87,
+      "totalFrameP95Ms": 20.863,
+      "framesOverBudget": 15,
+      "workspacePageBuildsDuringHover": 0
+    }
+  },
+  "currentCapture": {
+    "capturedAtUtc": "2026-12-06T16:21:43Z",
+    "syntheticShell": {
+      "memoryRssBytesAtStart": 164184064,
+      "memoryRssBytesAtEnd": 173531136,
+      "memoryRssDeltaBytes": 9347072,
+      "pageBuildCountAfterInitialization": 1,
+      "pageBuildCountAfterHover": 1,
+      "pageBuildsDuringHover": 0,
+      "stages": {
+        "initialization": {"frames": 75, "totalP50Ms": 7.764, "totalP95Ms": 16.785, "totalP99Ms": 111.874, "framesOverBudget": 7, "percentOverBudget": 9.33, "uiBuildP95Ms": 1.268, "rasterCallbackP95Ms": 0.001},
+        "sidebarPinnedExpandCollapse": {"frames": 51, "totalP50Ms": 6.865, "totalP95Ms": 19.665, "totalP99Ms": 23.124, "framesOverBudget": 7, "percentOverBudget": 13.73, "uiBuildP95Ms": 7.565, "rasterCallbackP95Ms": 0.001},
+        "sidebarHoverExpandCollapse": {"frames": 87, "totalP50Ms": 6.278, "totalP95Ms": 18.263, "totalP99Ms": 20.082, "framesOverBudget": 7, "percentOverBudget": 8.05, "uiBuildP95Ms": 6.258, "rasterCallbackP95Ms": 0.001},
+        "routeNavigation": {"frames": 71, "totalP50Ms": 1.954, "totalP95Ms": 7.192, "totalP99Ms": 13.575, "framesOverBudget": 0, "percentOverBudget": 0.0, "uiBuildP95Ms": 5.314, "rasterCallbackP95Ms": 0.001},
+        "commandPaletteOpenSearchClose": {"frames": 64, "totalP50Ms": 2.117, "totalP95Ms": 15.910, "totalP99Ms": 18.351, "framesOverBudget": 3, "percentOverBudget": 4.69, "uiBuildP95Ms": 1.760, "rasterCallbackP95Ms": 0.001},
+        "assistantOpenClose": {"frames": 94, "totalP50Ms": 10.248, "totalP95Ms": 18.188, "totalP99Ms": 21.316, "framesOverBudget": 22, "percentOverBudget": 23.40, "uiBuildP95Ms": 3.700, "rasterCallbackP95Ms": 0.001},
+        "assistantChatScroll": {"frames": 62, "totalP50Ms": 9.516, "totalP95Ms": 16.194, "totalP99Ms": 16.855, "framesOverBudget": 2, "percentOverBudget": 3.23, "uiBuildP95Ms": 1.514, "rasterCallbackP95Ms": 0.001},
+        "guidedSpotlightShowHide": {"frames": 50, "totalP50Ms": 10.258, "totalP95Ms": 16.174, "totalP99Ms": 18.315, "framesOverBudget": 1, "percentOverBudget": 2.0, "uiBuildP95Ms": 0.906, "rasterCallbackP95Ms": 0.001},
+        "launcherAttentionCycle": {"frames": 316, "totalP50Ms": 7.953, "totalP95Ms": 15.989, "totalP99Ms": 17.043, "framesOverBudget": 6, "percentOverBudget": 1.90, "uiBuildP95Ms": 0.716, "rasterCallbackP95Ms": 0.001}
+      }
+    },
+    "actualApplication": {
+      "capturedAtUtc": "2026-12-06T16:21:55Z",
+      "frames": 279,
+      "vsyncOverheadP50Ms": 7.655,
+      "vsyncOverheadP95Ms": 15.609,
+      "vsyncOverheadP99Ms": 16.190,
+      "uiBuildP50Ms": 0.358,
+      "uiBuildP95Ms": 15.342,
+      "uiBuildP99Ms": 38.456,
+      "uiBuildMaxMs": 61.547,
+      "rasterCallbackP50Ms": 0.0,
+      "rasterCallbackP95Ms": 0.001,
+      "rasterCallbackP99Ms": 0.001,
+      "totalFrameSpanP50Ms": 8.895,
+      "totalFrameSpanP95Ms": 25.932,
+      "totalFrameSpanP99Ms": 55.131,
+      "totalFrameSpanMaxMs": 98.922,
+      "framesOverBudget": 30,
+      "percentOverBudget": 10.75,
+      "searchServiceLatencyMs": 1,
+      "recordSelectionWallTimeMs": 112,
+      "stages": {
+        "applicationInitialization": {"frames": 40, "totalP50Ms": 9.112, "totalP95Ms": 59.435, "totalP99Ms": 98.922, "framesOverBudget": 7, "percentOverBudget": 17.50, "uiBuildP95Ms": 23.450, "uiBuildP99Ms": 61.547, "rasterCallbackP95Ms": 0.001},
+        "dashboardChartRenderAndScroll": {"frames": 86, "totalP50Ms": 8.091, "totalP95Ms": 15.931, "totalP99Ms": 16.579, "framesOverBudget": 1, "percentOverBudget": 1.16, "uiBuildP95Ms": 0.630, "rasterCallbackP95Ms": 0.001},
+        "membersRoute": {"frames": 25, "totalP50Ms": 11.057, "totalP95Ms": 18.479, "totalP99Ms": 46.895, "framesOverBudget": 3, "percentOverBudget": 12.0, "uiBuildP95Ms": 3.228, "uiBuildP99Ms": 38.456, "rasterCallbackP95Ms": 0.001},
+        "reportsRoute": {"frames": 25, "totalP50Ms": 10.810, "totalP95Ms": 25.932, "totalP99Ms": 55.131, "framesOverBudget": 3, "percentOverBudget": 12.0, "uiBuildP95Ms": 18.779, "uiBuildP99Ms": 47.941, "rasterCallbackP95Ms": 0.001},
+        "dashboardRoute": {"frames": 45, "totalP50Ms": 11.145, "totalP95Ms": 36.708, "totalP99Ms": 38.490, "framesOverBudget": 9, "percentOverBudget": 20.0, "uiBuildP95Ms": 28.820, "uiBuildP99Ms": 30.959, "rasterCallbackP95Ms": 0.001},
+        "globalRecordSearch": {"frames": 35, "totalP50Ms": 11.811, "totalP95Ms": 17.109, "totalP99Ms": 21.813, "framesOverBudget": 4, "percentOverBudget": 11.43, "uiBuildP95Ms": 3.171, "rasterCallbackP95Ms": 0.001},
+        "exactRecordSelectionNavigation": {"frames": 23, "totalP50Ms": 7.234, "totalP95Ms": 38.307, "totalP99Ms": 41.372, "framesOverBudget": 3, "percentOverBudget": 13.04, "uiBuildP95Ms": 24.095, "uiBuildP99Ms": 33.681, "rasterCallbackP95Ms": 0.001}
+      }
+    }
+  },
+  "interpretation": "Temporary hover continues to cause zero workspace-page builds. Hover p95 is lower than the 2026-12-03 baseline; combined app, Dashboard, Reports and exact-record selection p95 are higher in this sample. Dashboard/Reports/selection include high UI build p95; search service latency is only 1ms, so this run does not point to the query as the main source of selection delay. These results are one profile sample and do not establish stable 60 FPS.",
+  "limitations": {
+    "gpuTimeline": "Not measured. Flutter raster callbacks were 0–0.001ms and are not a GPU timeline or a reliable complete raster-cost measurement.",
+    "longSessionMemoryStability": "Not measured. RSS delta is a short-run before/after observation, not a leak or long-session test.",
+    "productionDataset": "Not measured; the profile used isolated synthetic data and in-memory SQLite.",
+    "refreshRate": "Windows CIM reported 60Hz; no independent display instrumentation was used.",
+    "profileReport": "Driver emitted the JSON timing samples; only the summarized values required for current-vs-baseline comparison are retained here."
+  },
+  "release": {
+    "windowsReleaseBuilt": false,
+    "installed": false,
+    "reason": "This task captured performance only; no release or installation was requested."
+  }
+}

@@ -1,0 +1,65 @@
+{
+    "date":  "2026-11-28",
+    "applicationVersion":  "1.0.47+20261128",
+    "rootCause":  "The image detail card eagerly resolved trainingImageSource and trainingImageLicense through the centralized L10n dispatcher, but the dispatcher did not map the provenance-related trainingImage keys present in the ARB files. Building any linked image card therefore threw an Unknown localized message exception before Image.memory could render.",
+    "fix":  {
+                "file":  "lib/l10n/message_dispatch.g.dart",
+                "addedKeys":  [
+                                  "trainingImageSource",
+                                  "trainingImageSourceUrl",
+                                  "trainingImageLicense",
+                                  "trainingImageLicenseUrl",
+                                  "trainingImageAttribution",
+                                  "trainingImageCredit",
+                                  "trainingImageLicenseUnverified",
+                                  "trainingImageNoLicensedMatch",
+                                  "trainingImageCurationReview",
+                                  "trainingImageProvenance",
+                                  "trainingImageSelectSource"
+                              ]
+            },
+    "databaseAudit":  {
+                          "database":  "%TEMP%\\top-gym-alpha\\top_gym_alpha.sqlite",
+                          "schemaVersion":  17,
+                          "muscles":  {
+                                          "records":  297,
+                                          "withLinkedImages":  297
+                                      },
+                          "exercises":  {
+                                            "records":  1138,
+                                            "withLinkedImages":  1080,
+                                            "startEndPairs":  1061
+                                        },
+                          "foods":  {
+                                        "records":  367,
+                                        "withLinkedImages":  298
+                                    },
+                          "imageFiles":  2370,
+                          "missingImageFiles":  0,
+                          "imageHashMismatches":  0,
+                          "unlinkedRecords":  {
+                                                  "exercises":  58,
+                                                  "foods":  69,
+                                                  "reason":  "No verified, commercially usable exact match was available; bilingual curation notes remain attached."
+                                              },
+                          "sqliteIntegrity":  "ok",
+                          "foreignKeyErrors":  0,
+                          "outboxRows":  110,
+                          "outboxPending":  110,
+                          "outboxChanged":  false,
+                          "supabaseTouched":  false
+                      },
+    "verification":  {
+                         "detailsWidgetTest":  "PASS: muscle map, both exercise images (start/end), and food cover rendered; no broken-image widgets or Flutter exceptions.",
+                         "mediaRepositoryTest":  "PASS: image links, file reads, and role validation.",
+                         "flutterAnalyze":  "PASS: no issues found (67.8 seconds).",
+                         "windowsReleaseBuild":  "PASS: build/windows/x64/runner/Release/TOP-GYM.exe (71.1 seconds).",
+                         "builtExecutableSha256":  "6C394F54A2635B844D09E333F653E308870314F7E0586A0F250CC1A1A7ABC9D4",
+                         "builtAppSoSha256":  "54A33844B2EAE43555C7251E2CFA84378BFD89EE5140D31B9582B03FA80FB7BB",
+                         "stableInstall":  "PASS: installed at 2026-11-28T15:06:39.4287917+02:00; visible Logic Fit window PID 19108.",
+                         "installedExecutableSha256":  "6C394F54A2635B844D09E333F653E308870314F7E0586A0F250CC1A1A7ABC9D4",
+                         "installedAppSoSha256":  "54A33844B2EAE43555C7251E2CFA84378BFD89EE5140D31B9582B03FA80FB7BB",
+                         "rollbackPath":  "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\.rollback\\TOP-GYM-before-training-media-fix-20261128-150237",
+                         "databaseAfterInstall":  "schema 17; integrity ok; foreign keys 0; table counts unchanged; outbox 110/110 pending and operation ID/state digest unchanged."
+                     }
+}

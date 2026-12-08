@@ -1,0 +1,300 @@
+{
+    "knowledgeVersion":  "1.0.67",
+    "applicationVersion":  "1.0.67+20261201",
+    "verifiedRouteCount":  27,
+    "documentedRouteDestinations":  27,
+    "routePurposeCoveragePercent":  100,
+    "navigationGroupCount":  5,
+    "registeredQuickActions":  13,
+    "registeredGuidedWorkflows":  10,
+    "registeredStableGuideTargets":  30,
+    "registeredRecordSearchCategories":  25,
+    "verifiedRegistryCounts":  {
+                                   "navigationGroups":  5,
+                                   "centralRouteDestinations":  27,
+                                   "routePurposeEntries":  27,
+                                   "allowlistedQuickActions":  7,
+                                   "endToEndGuidedWorkflows":  2,
+                                   "stableGuideTargets":  13,
+                                   "recordCategories":  19,
+                                   "registeredGuidedWorkflows":  5
+                               },
+    "recordSearchCoverage":  {
+                                 "status":  "Expanded, partial; 25 registered record entity types (19 existing categories plus 6 Store categories)",
+                                 "categories":  [
+                                                    "member",
+                                                    "plan",
+                                                    "type",
+                                                    "price",
+                                                    "exercise",
+                                                    "food",
+                                                    "expense",
+                                                    "sessionPrice",
+                                                    "workoutPlan",
+                                                    "nutritionPlan",
+                                                    "employee",
+                                                    "report:attendance",
+                                                    "report:sessions",
+                                                    "report:freezes",
+                                                    "report:subscriptions",
+                                                    "report:collections",
+                                                    "report:refunds",
+                                                    "report:adjustments",
+                                                    "report:balances",
+                                                    "storeProduct",
+                                                    "storeCustomer",
+                                                    "storeSupplier",
+                                                    "storeSale",
+                                                    "storePurchase",
+                                                    "storeReturn"
+                                                ],
+                                 "source":  "Existing branch-scoped GymRepository reports, ExpensesRepository, ProgramRepository, TrainingCatalogRepository, SessionsRepository, owner-authorized UsersAccessRepository, and branch/actor-scoped StoreRepository queries.",
+                                 "permissionFiltering":  "Effective route and entity permissions gate category queries; report and employee restrictions remain in place; Store category queries use existing StoreRepository actor/branch guards.",
+                                 "queryBehavior":  "Minimum 2 normalized characters, existing 250 ms debounce, stale results discarded, maximum 10 results with fair category rotation.",
+                                 "personalData":  "Member results show name and membership code only; phone is searchable but not displayed",
+                                 "navigation":  "Stable entity type and ID reach the target screen. Existing details/selectors are used; Store results open existing inspectors. Store exact-record UI verification currently covers products; exact selection tests for all other entities remain outstanding.",
+                                 "notCovered":  [
+                                                    "additional applicable entity categories beyond the current 25; full project discovery remains incomplete",
+                                                    "dedicated exact-record UI verification for every registered entity, report kind, and session-price selection"
+                                                ]
+                             },
+    "inventoryLimits":  {
+                            "routes":  "27 central registered route destinations have reviewed route-level purpose and permission mapping",
+                            "modules":  "The Store module now has route-level contextual knowledge for its nine registered Store routes, six record-search types, five guided registration workflows and six quick actions. This is not a complete functional inventory of Store or the wider application.",
+                            "tabsFieldsButtonsDialogsBusinessRulesAndValidations":  "Store knowledge covers verified route-level sections, information, actions, filters, and major business rules; the project-wide population of all tabs, dialogs, fields, controls, validations and business rules remains uncounted.",
+                            "workflowCompletionCoverage":  "Ten permission-gated guide definitions are registered. Store form-open and repository-save event wiring is covered, but assistant-launch-to-save desktop end-to-end coverage is not complete for every guide.",
+                            "entitySearch":  "25 registered record entity types (19 prior categories plus 6 Store categories). The product-wide applicable entity population is not exhaustively discovered.",
+                            "rolesAndPermissions":  "The central route registry and Store action gates are reused; a complete role/action/branch permission audit remains outstanding."
+                        },
+    "routePermissionSource":  "AppRouteRegistry.permissionCode plus the user\u0027s effective session permission set",
+    "actionPermissionSource":  "AssistantActionRegistry.requiredPermissions plus existing handlers and route guards",
+    "limitations":  [
+                        "Route-purpose coverage is not exhaustive screen, field, dialog, action, validation, role, error, or workflow coverage.",
+                        "Conversation history is retained only in memory for the current application session; restart-persistent conversation archive is not implemented.",
+                        "No cloud AI provider is configured; local deterministic assistance only.",
+                        "Profile-mode performance measurements and complete assistant/security coverage audits have not been performed.",
+                        "Record search has 19 registered entity types; the product-wide entity denominator is not exhaustively discovered, and store records remain uncovered.",
+                        "Record selection tests cover existing-detail paths for member, catalog, expense, exercise/food, programs and employee records plus report row filtering; individual report kinds and session-price highlight need dedicated end-to-end tests.",
+                        "Five workflows are registered: member registration, expense registration, attendance check-in, attendance check-out, and session registration. Remaining applicable workflows are not yet implemented.",
+                        "Explain Element is limited to thirteen registered targets. Product-wide screen, tab, form, field, dialog, chart, table and setting coverage remains outstanding."
+                    ],
+    "regressionFindings":  {
+                               "notificationOverlay":  "Informational notification surface is click-through; OverlayEntry removal is unconditional before dispose so closing an Overlay during toast dismissal does not leave an attached entry.",
+                               "localizationReportsTab":  "Language acceptance now completes through Reports and custom date range. No persistent pointer blocker was reproduced; test ensures the target tab is visible before tapping. AbsorbPointer remains only for intentional Explain Mode target protection and disabled store controls.",
+                               "trainingCatalogTest":  "Responsive catalog CRUD widget test uses an in-memory TrainingImageStorage because filesystem Futures do not complete in fake-async widget-test time. File persistence remains covered by repository/storage tests; no timeout was increased.",
+                               "desktopAcceptanceTest":  "Fixed a time-dependent isolated acceptance fixture: membership start is aligned to the Cairo business date of its simulated 61-minute-old check-in; daily visit KPI assertion uses persisted visits for current Cairo business date. Production attendance rules unchanged. Windows workflow passes."
+                           },
+    "verification":  {
+                         "dartFormat":  "Passed for changed Dart sources and Windows acceptance test.",
+                         "flutterAnalyze":  "Passed: flutter analyze --no-pub, no issues found.",
+                         "assistantRecordSearchTests":  "Passed: 40 focused assistant/Store tests cover route-knowledge parity, Store and Catalog explanations, all six Store category filters and route bindings, branch/actor-scoped Store queries, Store form targets, and exact product detail selection.",
+                         "fullFlutterTestSuite":  "Passed: 289 tests passed, 12 skipped. The 12 skips require isolated historical migration copies, explicit tenant-import/media fixtures, or a local Supabase stack; skipped tests are not counted as passed.",
+                         "windowsDesktopIntegrationTest":  "Passed: isolated Windows alpha desktop acceptance workflow after the test waited for the exact asynchronous catalog price commit. Current source app launch-to-assistant-guide completion is not tested.",
+                         "windowsReleaseBuildForCurrentSource":  "Not run; module-wide assistant/navigation requirements and release gate remain incomplete.",
+                         "previousBaselineReleaseArtifact":  {
+                                                                 "directory":  "build/windows/x64/runner/Release",
+                                                                 "executableSha256":  "977C91BEE903EDFD6E4310AB7852111102545F674AF51BC096CB5508E025CC5E",
+                                                                 "appSoSha256":  "EF26CA934561A7DC3F514698FCA869693FDB6EDA64DB881661D38233406267C6",
+                                                                 "runtimeLibrariesPresent":  [
+                                                                                                 "flutter_windows.dll",
+                                                                                                 "sqlite3.dll",
+                                                                                                 "pdfium.dll"
+                                                                                             ],
+                                                                 "appliesToCurrentSource":  false
+                                                             },
+                         "currentInstalledVersion":  "1.0.65+20261201",
+                         "currentInstalledExecutableSha256":  "D8A43C8D5F436FB5B81211AAE5B40CDE0AEDEF3D24EA591EDD362823D7F4B991",
+                         "installed":  false,
+                         "releaseInstallReason":  "No Release build or installation was performed because the complete approved functional-coverage scope remains incomplete. Installed files and business data were left untouched.",
+                         "databaseMigrations":  0,
+                         "syncOutboxMutations":  0,
+                         "supabaseEnabled":  false,
+                         "performanceProfile":  "Not measured in Flutter profile mode.",
+                         "timings":  {
+                                         "analyzer":  "5.4 seconds (latest flutter analyze --no-pub run).",
+                                         "fullSuite":  "2 minutes 28 seconds; 289 passed, 12 skipped.",
+                                         "windowsDesktopAcceptance":  "1 minute 26 seconds; passed after database-commit wait correction in test.",
+                                         "assistantRecordSearchFocusedTests":  "40 focused assistant and Store tests passed.",
+                                         "profilePerformance":  "Not measured.",
+                                         "assistantWorkflowTests":  "10 tests passed"
+                                     },
+                         "skippedTests":  [
+                                              "alpha_copy_migration_test: no isolated v3 copy",
+                                              "alpha_v16_copy_migration_test: no disposable v15 copy",
+                                              "branch_v7_copy_migration_test: no isolated v6 copy",
+                                              "local_staff_v10_migration_copy_test: no disposable v9 copy",
+                                              "local_supabase_sync_integration_test: no local Supabase test stack/credentials",
+                                              "member_photo_storage_test (member photo migration): no disposable migration copy",
+                                              "member_photo_storage_test (staff photo migration): no disposable migration copy",
+                                              "permission_v11_migration_test: no disposable v10 copy",
+                                              "session_v8_migration_copy_test: no verified v7 backup copy",
+                                              "store_persistence_test: no verified v8 backup copy",
+                                              "tenant_import_integration_test: explicit isolated import paths absent",
+                                              "training_media_import_integration_test: disposable media/database fixture absent"
+                                          ],
+                         "assistantWorkflowTests":  "Passed: 10 assistant/navigation foundation tests, including Arabic/English intents, target registry, permissions and success-event completion."
+                     },
+    "coverageAudit":  {
+                          "status":  "Partial; 19 record entity types plus foundational route/action/workflow registries; exhaustive product inventory remains incomplete",
+                          "verifiedCounts":  {
+                                                 "navigationGroups":  {
+                                                                          "discovered":  5,
+                                                                          "registered":  5,
+                                                                          "documented":  5,
+                                                                          "verified":  5,
+                                                                          "missing":  0,
+                                                                          "scope":  "Existing sidebar groups, not a complete business-module inventory."
+                                                                      },
+                                                 "routeDestinations":  {
+                                                                           "discovered":  27,
+                                                                           "registered":  27,
+                                                                           "documented":  27,
+                                                                           "verified":  27,
+                                                                           "missing":  0,
+                                                                           "scope":  "Route registry parity and route-purpose knowledge only; not every tab, dialog, or workflow."
+                                                                       },
+                                                 "allowlistedActions":  {
+                                                                            "discovered":  13,
+                                                                            "registered":  13,
+                                                                            "documented":  13,
+                                                                            "verified":  13,
+                                                                            "missing":  null,
+                                                                            "scope":  "13 registered allowlisted shortcuts, including six Store actions; not an exhaustive count of every application control or business action."
+                                                                        },
+                                                 "guidedWorkflows":  {
+                                                                         "discovered":  null,
+                                                                         "registered":  10,
+                                                                         "documented":  10,
+                                                                         "verified":  10,
+                                                                         "missing":  null,
+                                                                         "scope":  "Ten permission-gated definitions. Registry permission/target/event gating is tested; all actual workflows are not yet verified end to end."
+                                                                     },
+                                                 "stableGuideTargets":  {
+                                                                            "discovered":  null,
+                                                                            "registered":  30,
+                                                                            "documented":  30,
+                                                                            "verified":  30,
+                                                                            "missing":  null,
+                                                                            "scope":  "30 unique target IDs across registered workflows. Registry IDs and uniqueness are tested; this is not the count of all explainable UI elements."
+                                                                        },
+                                                 "recordSearchCategories":  {
+                                                                                "discovered":  25,
+                                                                                "implemented":  25,
+                                                                                "documented":  25,
+                                                                                "verified":  18,
+                                                                                "missing":  null,
+                                                                                "scope":  "25 registered categories; 18 have category-level query/permission/routing verification (12 prior plus six Store category filters). Exact detail opening is tested for Store products; all-category exact selection is incomplete. Product-wide denominator remains undiscovered."
+                                                                            }
+                                             },
+                          "notExhaustivelyInventoried":  [
+                                                             "business modules beyond existing navigation groups",
+                                                             "tabs and subtabs",
+                                                             "dialogs, drawers, and wizards",
+                                                             "forms and fields",
+                                                             "buttons and contextual actions",
+                                                             "complete role and effective-permission matrix",
+                                                             "business rules and validation rules",
+                                                             "reports and report filters",
+                                                             "known error categories",
+                                                             "all applicable guided workflows",
+                                                             "all explainable UI targets",
+                                                             "searchable business-record categories"
+                                                         ],
+                          "countingPolicy":  "Null missing counts mean the total applicable population has not yet been exhaustively discovered; they are not zero."
+                      },
+    "registeredWorkflowIds":  [
+                                  "member.registration",
+                                  "expense.registration",
+                                  "attendance.checkin",
+                                  "attendance.checkout",
+                                  "session.registration",
+                                  "store.product.registration",
+                                  "store.customer.registration",
+                                  "store.supplier.registration",
+                                  "store.sale.registration",
+                                  "store.purchase.registration"
+                              ],
+    "moduleCompletionMatrix":  {
+                                   "store":  {
+                                                 "status":  "Partially complete; scoped implementation and test evidence recorded",
+                                                 "registeredRoutesWithContextualKnowledge":  9,
+                                                 "recordSearchCategories":  6,
+                                                 "registeredQuickActions":  6,
+                                                 "guidedWorkflows":  5,
+                                                 "guideTargetIds":  [
+                                                                        "store.products.add",
+                                                                        "store.product.name",
+                                                                        "store.product.save",
+                                                                        "store.customers.add",
+                                                                        "store.customer.name",
+                                                                        "store.customer.save",
+                                                                        "store.suppliers.add",
+                                                                        "store.supplier.name",
+                                                                        "store.supplier.save",
+                                                                        "store.sales.add",
+                                                                        "store.invoice.search",
+                                                                        "store.invoice.quantity",
+                                                                        "store.invoice.cash",
+                                                                        "store.invoice.confirm",
+                                                                        "store.invoice.save",
+                                                                        "store.purchases.add",
+                                                                        "store.purchase.supplier"
+                                                                    ],
+                                                 "verified":  [
+                                                                  "route-level bilingual contextual knowledge entries",
+                                                                  "permission and destination filtering for all six Store search categories",
+                                                                  "branch/actor-scoped repository queries with limits",
+                                                                  "exact product result opens existing SKU detail",
+                                                                  "existing forms are opened through registered Store actions",
+                                                                  "Store workflows use existing successful-save events"
+                                                              ],
+                                                 "remaining":  [
+                                                                   "complete per-tab/dialog/field/button/permission/validation inventory",
+                                                                   "exact-record navigation tests for every Store entity",
+                                                                   "return, stock transfer, stock count, and other applicable Store workflows",
+                                                                   "assistant-start-to-save end-to-end test for each guide"
+                                                               ]
+                                             },
+                                   "catalog":  {
+                                                   "status":  "Partially complete; contextual explanation layer verified",
+                                                   "routesWithStructuredKnowledge":  [
+                                                                                         "packages",
+                                                                                         "membershipTypes",
+                                                                                         "prices"
+                                                                                     ],
+                                                   "routesWithStructuredKnowledgeCount":  3,
+                                                   "guidedWorkflows":  0,
+                                                   "searchableTypesAlreadyInRegistry":  [
+                                                                                            "plan",
+                                                                                            "type",
+                                                                                            "price"
+                                                                                        ],
+                                                   "verified":  [
+                                                                    "bilingual sections, fields, actions, filters and rules for the three Catalog routes",
+                                                                    "package/type code validation and duration limits checked against form validators",
+                                                                    "price-history successor/archive rule checked against updatePrice repository behavior"
+                                                                ],
+                                                   "remaining":  [
+                                                                     "all tabs/dialogs and individual buttons/fields are not enumerated",
+                                                                     "no Catalog-specific guided workflow or stable form targets",
+                                                                     "no Catalog Quick Create forms exposed through assistant action registry",
+                                                                     "complete permission matrix and end-to-end record navigation verification"
+                                                                 ]
+                                               }
+                               },
+    "structuredKnowledgeRoutesCount":  12,
+    "structuredKnowledgeRouteIds":  [
+                                        "storeDashboard",
+                                        "storeProducts",
+                                        "storeSales",
+                                        "storePurchases",
+                                        "storeSuppliers",
+                                        "storeInventory",
+                                        "storeCustomers",
+                                        "storeReturns",
+                                        "storeReports",
+                                        "packages",
+                                        "membershipTypes",
+                                        "prices"
+                                    ]
+}

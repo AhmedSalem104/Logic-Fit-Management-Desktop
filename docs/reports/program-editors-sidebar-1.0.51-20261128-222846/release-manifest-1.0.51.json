@@ -1,0 +1,63 @@
+﻿{
+    "product":  "Logic Fit / TOP GYM",
+    "version":  "1.0.51+20261128",
+    "releaseDate":  "2026-11-28",
+    "installedAt":  "2026-11-28T22:32:04.4412818+02:00",
+    "stableExecutable":  "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\TOP-GYM\\TOP-GYM.exe",
+    "executableSha256":  "6078D04240DDC0CDACCB829235290B62C90E0E6A41063C3548409005151FA5DA",
+    "appSoSha256":  "71E4ED580F488B2ED082342B9E4960B68A943E599AE6D3C0917AE2A1B56B29CE",
+    "runtimeBundleSha256":  "4777f3f6f3207e94df8e313f8ec2bc8be3608c9ee7623b36148971b88070ba2f",
+    "runtimeFilesVerified":  25,
+    "rollback":  "dist/.rollback/TOP-GYM-before-1.0.51-20261128-222846",
+    "rollbackFiles":  30,
+    "rollbackHashVerified":  true,
+    "startupCheck":  {
+                         "visible":  true,
+                         "windowTitle":  "Logic Fit",
+                         "processPath":  "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\TOP-GYM\\TOP-GYM.exe"
+                     },
+    "database":  {
+                     "path":  "%TEMP%\\top-gym-alpha\\top_gym_alpha.sqlite",
+                     "backup":  "C:\\Users\\B-SMART\\AppData\\Local\\Temp\\top-gym-alpha\\backups\\top_gym_alpha_pre_install_1.0.51_20261128-222846.sqlite",
+                     "backupSha256":  "5464E0855955CDF398E51E9ED2B228AFE9FFDA2B76E6E10B86F5D3BF77C0E2F2",
+                     "schemaVersion":  18,
+                     "integrity":  "ok",
+                     "foreignKeyViolations":  0,
+                     "members":  205,
+                     "staffAccounts":  2,
+                     "tableCount":  62,
+                     "outboxStates":  {
+                                          "pending":  110
+                                      },
+                     "prePostAllTableFingerprintsMatch":  true
+                 },
+    "checks":  {
+                   "dartFormat":  "PASS",
+                   "flutterAnalyze":  "PASS: no issues",
+                   "programPlanTests":  "PASS: 13 tests",
+                   "windowsReleaseBuild":  "PASS; stopwatch 89.4 seconds",
+                   "installedRuntimeHashes":  "PASS: 25/25 match build",
+                   "installedStartup":  "PASS: Logic Fit window from permanent executable path",
+                   "sqliteAfterInstall":  "PASS: integrity ok, foreign keys clean, all 62 table fingerprints unchanged",
+                   "outbox":  "PASS: 110 pending operations unchanged",
+                   "supabase":  "UNCHANGED; no sync enabled",
+                   "programIndex":  "PASS: responsive DataTable verified",
+                   "sidebarArabicLocale":  "PASS: section and route labels rendered English"
+               },
+    "timing":  {
+                   "repositoryAudit":  "Not separately timed",
+                   "implementation":  "Not separately timed",
+                   "formatting":  "0.18 seconds (tool elapsed)",
+                   "flutterAnalyze":  "7.0 seconds (analyzer output)",
+                   "focusedTests":  "~13 seconds (tool elapsed, 13 passed)",
+                   "windowsBuild":  "89.4 seconds (PowerShell stopwatch)",
+                   "backupRollbackInstallAndStartup":  "~6 seconds across measured commands"
+               },
+    "changedFiles":  [
+                         "lib/features/programs/presentation/program_editor_dialog.dart",
+                         "test/program_plans_test.dart",
+                         "pubspec.yaml"
+                     ],
+    "schemaChanged":  false,
+    "supabaseTouched":  false
+}

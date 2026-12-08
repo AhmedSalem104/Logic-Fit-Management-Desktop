@@ -1,0 +1,16 @@
+﻿{
+    "capturedAt":  "2026-11-28T20:52:04.4805778+02:00",
+    "versionBefore":  "1.0.49+20261128",
+    "versionToInstall":  "1.0.50+20261128",
+    "database":  "C:\\Users\\B-SMART\\AppData\\Local\\Temp\\top-gym-alpha\\backups\\top_gym_alpha_pre_install_1.0.50_20261128-205107.sqlite",
+    "databaseBackupSha256":  "C224310DE7B5B2AC499E8B74D40097CD7792704BA7F96FBDB4B24302849DE28B",
+    "baselineReport":  "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\docs\\reports\\program-workflow-ui-1.0.50-20261128\\database-before-install-20261128-205107.json",
+    "rollback":  "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\.rollback\\TOP-GYM-before-1.0.50-20261128-205107",
+    "rollbackFiles":  30,
+    "rollbackBundleSha256":  "b3e5536c4b58036c1b7e02a916d145593f5f0176b1591f0c5a4606c9fdc8076b",
+    "installedBundleSha256":  "b3e5536c4b58036c1b7e02a916d145593f5f0176b1591f0c5a4606c9fdc8076b",
+    "buildFiles":  25,
+    "buildBundleSha256":  "1afd37cf0b769f9ae517b1065d0e6a667758aa3ad6a98b665b2deb9af808fa70",
+    "buildExeSha256":  "0030A197FC8A65C709F71F4EEC26CCD11842FD858C0F53693CFC7BFF72E77EF3",
+    "buildAppSoSha256":  "ABBB331EA622A394FAC3192BD26A004C6BEF1E5402E33150D4AC1130AD3D17DD"
+}

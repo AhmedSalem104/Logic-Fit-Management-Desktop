@@ -1,0 +1,47 @@
+{
+  "beforeInstall": {
+    "integrity": "ok",
+    "foreignKeyViolations": 0,
+    "schemaVersion": 18,
+    "tableCount": 62,
+    "members": 205,
+    "subscriptions": 259,
+    "payments": 251,
+    "refunds": 3,
+    "attendanceVisits": 434,
+    "auditLogs": 4727,
+    "validPaymentsMinor": 8500968,
+    "validPaymentRows": 251,
+    "refundsMinor": 26000,
+    "refundRows": 3,
+    "outboxRows": 110,
+    "outboxStates": {
+      "pending": 110
+    },
+    "outboxIdentityStateSha256": "1ce08e213d26fc9a92935a0b88e0b944d129d2411aa42e1be8e61482a4b7c65a"
+  },
+  "afterStartup": {
+    "integrity": "ok",
+    "foreignKeyViolations": 0,
+    "schemaVersion": 18,
+    "tableCount": 62,
+    "members": 205,
+    "subscriptions": 259,
+    "payments": 251,
+    "refunds": 3,
+    "attendanceVisits": 434,
+    "auditLogs": 4727,
+    "validPaymentsMinor": 8500968,
+    "validPaymentRows": 251,
+    "refundsMinor": 26000,
+    "refundRows": 3,
+    "outboxRows": 110,
+    "outboxStates": {
+      "pending": 110
+    },
+    "outboxIdentityStateSha256": "1ce08e213d26fc9a92935a0b88e0b944d129d2411aa42e1be8e61482a4b7c65a"
+  },
+  "allTableCountsMatch": true,
+  "financialTotalsMatch": true,
+  "outboxIdentityAndStateMatch": true
+}

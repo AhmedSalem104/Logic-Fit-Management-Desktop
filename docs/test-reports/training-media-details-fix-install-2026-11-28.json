@@ -1,0 +1,55 @@
+{
+    "date":  "2026-11-28",
+    "applicationVersion":  "1.0.47+20261128",
+    "change":  "Installed centralized localization dispatcher mappings required by linked training image detail cards.",
+    "build":  {
+                  "command":  "flutter build windows --release --no-pub --dart-define=TOP_GYM_ALPHA=true",
+                  "result":  "PASS",
+                  "runtimeFiles":  25,
+                  "executableSha256":  "6C394F54A2635B844D09E333F653E308870314F7E0586A0F250CC1A1A7ABC9D4",
+                  "appSoSha256":  "54A33844B2EAE43555C7251E2CFA84378BFD89EE5140D31B9582B03FA80FB7BB"
+              },
+    "priorChecks":  {
+                        "focusedWidgetTest":  "PASS: muscle image, exercise start/end images, food cover; no broken image widget or Flutter exception",
+                        "flutterAnalyze":  "PASS: no issues found (67.8 seconds)",
+                        "windowsReleaseBuild":  "PASS (71.1 seconds)"
+                    },
+    "installation":  {
+                         "status":  "verified",
+                         "stablePath":  "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\TOP-GYM\\TOP-GYM.exe",
+                         "installedAt":  "2026-11-28T15:06:39.4287917+02:00",
+                         "windowTitle":  "Logic Fit",
+                         "processId":  19108,
+                         "hashesMatchBuild":  true,
+                         "buildRuntimeFilesCopied":  25,
+                         "rollbackPath":  "C:\\Users\\B-SMART\\Desktop\\Managment system desktop\\top_gym_app\\dist\\.rollback\\TOP-GYM-before-training-media-fix-20261128-150237",
+                         "rollbackFiles":  30,
+                         "rollbackHashVerified":  true
+                     },
+    "database":  {
+                     "path":  "%TEMP%\\top-gym-alpha\\top_gym_alpha.sqlite",
+                     "schemaVersion":  17,
+                     "integrity":  "ok",
+                     "foreignKeyViolations":  0,
+                     "tableCountsBeforeAndAfterStartupEqual":  true,
+                     "members":  205,
+                     "subscriptions":  259,
+                     "payments":  251,
+                     "refunds":  3,
+                     "attendanceVisits":  434,
+                     "outboxRows":  110,
+                     "outboxPending":  110,
+                     "outboxOperationIdStateDigest":  "f27d960f33301427479bff18fcf16d0e12dfa789b777e5489135bba389695387",
+                     "outboxUnchanged":  true,
+                     "supabaseTouched":  false
+                 },
+    "mediaCoverage":  {
+                          "muscles":  "297/297 with linked images",
+                          "exercises":  "1080/1138; 58 have bilingual curation reasons",
+                          "foods":  "298/367; 69 have bilingual curation reasons",
+                          "storedImageFiles":  2370,
+                          "missingFiles":  0,
+                          "hashMismatches":  0
+                      },
+    "runningState":  "The installed application was left open at the visible Logic Fit window for the user."
+}

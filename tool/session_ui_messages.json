@@ -1,0 +1,16 @@
+{
+  "sessionPaused": ["موقوفة", "Paused"],
+  "sessionDefaultShort": ["الافتراضية", "Default"],
+  "sessionEditPrice": ["تعديل السعر", "Edit price"],
+  "sessionPriceHistoryHint": ["مراجعة الموظف والسعر وتاريخ التغيير", "Review who changed each price and when"],
+  "sessionStatistics": ["تفاصيل المؤشرات والتوزيع", "Detailed metrics and breakdowns"],
+  "sessionDateStaff": ["التاريخ والموظف", "Date & staff"],
+  "sessionActions": ["الإجراءات", "Actions"],
+  "sessionDetails": ["تفاصيل الحصة", "Session details"],
+  "sessionSearch": ["ابحث بالاسم أو الهاتف أو رقم الحصة", "Search name, phone or session ID"],
+  "sessionPeriodLabel": ["الفترة", "Period"],
+  "sessionMoreFilters": ["الباقة والموظف والترتيب", "Package, staff & order"],
+  "sessionOrder": ["الترتيب", "Order"],
+  "sessionVisitorSection": ["بيانات المتدرب — اختيارية", "Visitor details — optional"],
+  "sessionCollectionSection": ["الحصة والتحصيل", "Session & collection"]
+}
